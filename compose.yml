@@ -1,0 +1,73 @@
+# S3aled with Docker. Nothing to edit here: choices go in a file named .env beside this one.
+#   docker compose up -d        start or update
+#   docker compose logs s3aled  read the installation code
+# Guide: https://github.com/Bastian-Noel/S3aled/blob/main/docs/en/install.md
+name: s3aled
+
+services:
+  s3aled:
+    image: ghcr.io/bastian-noel/s3aled:${S3ALED_VERSION:-latest}
+    # Used only when the image cannot be downloaded and the source code is here.
+    build: .
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      PUBLIC_URL: ${PUBLIC_URL:-http://localhost:8080}
+      TRUST_PROXY: ${TRUST_PROXY:-true}
+      # Inside the container, whatever .env says.
+      NODE_ENV: production
+      DEV_MODE: "false"
+      HOST: 0.0.0.0
+      PORT: "8080"
+      DATA_DIR: /data
+      WEB_ROOT: /app/web
+    volumes:
+      - ${S3ALED_DATA:-data}:/data
+    ports:
+      # Only this computer by default. S3ALED_BIND=0.0.0.0 opens it to the network.
+      - "${S3ALED_BIND:-127.0.0.1}:${S3ALED_PORT:-8080}:8080"
+
+  # COMPOSE_PROFILES=https: a certificate for your domain, obtained and renewed automatically.
+  https:
+    image: caddy:2-alpine
+    profiles: [https]
+    restart: unless-stopped
+    command: caddy reverse-proxy --from ${S3ALED_DOMAIN:-localhost} --to s3aled:8080
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - certificates:/data
+    depends_on:
+      - s3aled
+
+  # COMPOSE_PROFILES=tunnel: reachable from the internet without opening a port, through a free Cloudflare account.
+  tunnel:
+    image: cloudflare/cloudflared:latest
+    profiles: [tunnel]
+    restart: unless-stopped
+    command: tunnel --no-autoupdate run
+    environment:
+      TUNNEL_TOKEN: ${TUNNEL_TOKEN:-}
+    depends_on:
+      - s3aled
+
+  # COMPOSE_PROFILES=postgres: for large installations. SQLite, the default, needs nothing.
+  postgres:
+    image: postgres:17-alpine
+    profiles: [postgres]
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: s3aled
+      POSTGRES_USER: s3aled
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-}
+    volumes:
+      - postgres:/var/lib/postgresql/data
+
+volumes:
+  data:
+  certificates:
+  postgres:
