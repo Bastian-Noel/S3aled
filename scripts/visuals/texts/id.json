@@ -1,0 +1,220 @@
+{
+ "tagline": "Kirim dan terima file besar, dari server Anda sendiri.",
+ "chips": [
+  "Dienkripsi di browser",
+  "Lanjut setelah terputus",
+  "14 bahasa"
+ ],
+ "flow": {
+  "title": "Perjalanan sebuah file",
+  "you": "Browser Anda",
+  "youNote": "bagi, enkripsi, lanjutkan",
+  "storage": "Penyimpanan Anda",
+  "storageNote": "S3, R2, dan sejenisnya",
+  "them": "Penerima Anda",
+  "themNote": "buka tautan, tanpa akun",
+  "server": "S3aled",
+  "serverNote": "akun, batas, tautan, log aktivitas",
+  "direct": "File mengambil jalan pintas",
+  "control": "S3aled hanya menandatangani izin"
+ },
+ "crypto": {
+  "title": "Yang tidak pernah dilihat server",
+  "steps": [
+   "File Anda",
+   "Kunci dibuat di browser Anda",
+   "Blok tak terbaca yang disimpan",
+   "Kunci ikut di tautan, setelah #"
+  ],
+  "notes": [
+   "tetap di perangkat Anda",
+   "AES-256-GCM",
+   "di server atau di S3",
+   "tak pernah dikirim ke server"
+  ]
+ },
+ "resume": {
+  "title": "Terputus bukan berarti gagal",
+  "sending": "Mengirim",
+  "cut": "Koneksi putus, menunggu",
+  "resumed": "Lanjut dari titik terakhir",
+  "done": "Terkirim dan dicek"
+ },
+ "receive": {
+  "title": "Dua cara menerima atau membantu",
+  "request": "Permintaan file",
+  "requestNote": "Orang meletakkan file di ruang Anda.",
+  "guest": "Tautan tamu",
+  "guestNote": "Orang tanpa akun mengirim file ke siapa pun yang ia mau.",
+  "you": "Anda",
+  "anyone": "Siapa pun dengan tautan",
+  "recipient": "Penerimanya"
+ },
+ "storage": {
+  "title": "Jika satu penyimpanan penuh, berikutnya mengambil alih",
+  "names": [
+   "Utama",
+   "Kedua",
+   "Arsip"
+  ],
+  "notes": [
+   "Cloudflare R2",
+   "Amazon S3",
+   "Disk server"
+  ],
+  "rule": "Aturan Anda memilih: ukuran, jenis, profil, atau asal"
+ },
+ "install": {
+  "title": "Pilih mesin yang Anda punya",
+  "names": [
+   "Komputer",
+   "Server sewaan",
+   "NAS",
+   "Tanpa Docker"
+  ],
+  "notes": [
+   "satu perintah, lima menit",
+   "domain Anda, termasuk HTTPS",
+   "satu file compose",
+   "Windows, macOS, atau Linux"
+  ]
+ },
+ "licence": {
+  "title": "Yang boleh Anda lakukan dengan S3aled",
+  "groups": [
+   {
+    "name": "Diizinkan, gratis",
+    "rows": [
+     [
+      "Pemakaian pribadi",
+      "Ya"
+     ],
+     [
+      "Perkumpulan, sekolah, layanan publik",
+      "Ya"
+     ],
+     [
+      "Perusahaan, untuk timnya sendiri",
+      "Ya"
+     ],
+     [
+      "Perusahaan, untuk bertukar file dengan klien",
+      "Ya"
+     ],
+     [
+      "Mengubah kode untuk pemakaian ini",
+      "Ya"
+     ],
+     [
+      "Layanan publik gratis tanpa tujuan komersial",
+      "Ya, sebut S3aled dengan tautan"
+     ],
+     [
+      "Menerima donasi tanpa imbalan",
+      "Ya"
+     ]
+    ]
+   },
+   {
+    "name": "Dengan perjanjian gratis: hubungi saya",
+    "rows": [
+     [
+      "Menjual instalasi atau pemeliharaan S3aled",
+      "Perjanjian tertulis, gratis"
+     ]
+    ]
+   },
+   {
+    "name": "Dengan perjanjian, syarat dibicarakan",
+    "rows": [
+     [
+      "Menjual S3aled atau versi yang diubah",
+      "Tertulis, berbayar atau tidak"
+     ],
+     [
+      "Menawarkan layanan berbayar berbasis S3aled",
+      "Tertulis, berbayar atau tidak"
+     ],
+     [
+      "Memasukkannya ke produk atau penawaran komersial",
+      "Tertulis, berbayar atau tidak"
+     ],
+     [
+      "Layanan gratis untuk menarik pelanggan berbayar",
+      "Tertulis, berbayar atau tidak"
+     ],
+     [
+      "Layanan gratis dengan iklan atau opsi berbayar",
+      "Tertulis, berbayar atau tidak"
+     ],
+     [
+      "Layanan gratis yang mempromosikan perusahaan",
+      "Tertulis, berbayar atau tidak"
+     ]
+    ]
+   },
+   {
+    "name": "Jasa saya, dengan penawaran harga",
+    "rows": [
+     [
+      "Instalasi, bantuan, pemeliharaan",
+      "Hubungi saya"
+     ],
+     [
+      "Versi atau fitur khusus",
+      "Hubungi saya"
+     ]
+    ]
+   }
+  ]
+ },
+ "limits": {
+  "title": "Empat batas, tiap satu di dalam sebelumnya",
+  "names": [
+   "Seluruh layanan",
+   "Profil",
+   "Akun",
+   "Transfer"
+  ],
+  "values": [
+   "2 TB",
+   "100 GB per orang",
+   "50 GB untuk Lea",
+   "10 GB, 7 hari"
+  ],
+  "rule": "Yang paling ketat berlaku"
+ },
+ "backup": {
+  "title": "Cadangan yang hanya bisa Anda buka",
+  "steps": [
+   "Database",
+   "Salinan terenkripsi",
+   "Penyimpanan Anda"
+  ],
+  "notes": [
+   "akun, tautan, pengaturan",
+   "tiap hari, disimpan tujuh hari",
+   "server dan yang Anda centang"
+  ],
+  "rule": "Kunci dibuat di browser Anda: simpan jauh dari server"
+ },
+ "status": {
+  "title": "Status proyek",
+  "doneTitle": "Berfungsi",
+  "done": [
+   "Kirim, unduh, lanjutkan",
+   "Enkripsi di browser",
+   "S3, R2, dan disk server",
+   "Akun, domain, login perusahaan",
+   "Peringatan, statistik, cadangan",
+   "14 bahasa"
+  ],
+  "nextTitle": "Lanjutan",
+  "next": [
+   "Versi pertama diterbitkan",
+   "Docker diuji di Linux, macOS, dan NAS",
+   "Terjemahan ditinjau penutur asli",
+   "Audit keamanan pihak luar"
+  ]
+ }
+}

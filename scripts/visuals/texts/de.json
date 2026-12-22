@@ -1,0 +1,220 @@
+{
+ "tagline": "Große Dateien senden und empfangen, vom eigenen Server.",
+ "chips": [
+  "Im Browser verschlüsselt",
+  "Läuft nach Abbruch weiter",
+  "14 Sprachen"
+ ],
+ "flow": {
+  "title": "Der Weg einer Datei",
+  "you": "Ihr Browser",
+  "youNote": "teilt, verschlüsselt, setzt fort",
+  "storage": "Ihr Speicher",
+  "storageNote": "S3, R2 und kompatible",
+  "them": "Ihr Empfänger",
+  "themNote": "öffnet einen Link, ohne Konto",
+  "server": "S3aled",
+  "serverNote": "Konten, Limits, Links, Protokoll",
+  "direct": "Die Dateien nehmen den kurzen Weg",
+  "control": "S3aled signiert nur die Berechtigungen"
+ },
+ "crypto": {
+  "title": "Was der Server nie sieht",
+  "steps": [
+   "Ihre Datei",
+   "Ein Schlüssel aus Ihrem Browser",
+   "Unlesbare Blöcke werden gespeichert",
+   "Der Schlüssel reist im Link, hinter dem #"
+  ],
+  "notes": [
+   "bleibt auf Ihrem Gerät",
+   "AES-256-GCM",
+   "auf dem Server oder in S3",
+   "geht nie an den Server"
+  ]
+ },
+ "resume": {
+  "title": "Ein Abbruch ist kein Fehlschlag",
+  "sending": "Wird gesendet",
+  "cut": "Verbindung weg, wartet",
+  "resumed": "An derselben Stelle weiter",
+  "done": "Gesendet und geprüft"
+ },
+ "receive": {
+  "title": "Zwei Wege zum Empfangen oder Helfen",
+  "request": "Dateianfrage",
+  "requestNote": "Andere legen Dateien in Ihrem Bereich ab.",
+  "guest": "Gastlink",
+  "guestNote": "Jemand ohne Konto sendet Dateien, an wen er will.",
+  "you": "Sie",
+  "anyone": "Wer den Link hat",
+  "recipient": "Dessen Empfänger"
+ },
+ "storage": {
+  "title": "Ist ein Speicher voll, übernimmt der nächste",
+  "names": [
+   "Haupt",
+   "Zweiter",
+   "Archiv"
+  ],
+  "notes": [
+   "Cloudflare R2",
+   "Amazon S3",
+   "Serverfestplatte"
+  ],
+  "rule": "Ihre Regeln wählen: Größe, Typ, Profil oder Herkunft"
+ },
+ "install": {
+  "title": "Nehmen Sie Ihren Rechner",
+  "names": [
+   "Ein Computer",
+   "Ein Mietserver",
+   "Ein NAS",
+   "Ohne Docker"
+  ],
+  "notes": [
+   "ein Befehl, fünf Minuten",
+   "Ihre Domain, mit HTTPS",
+   "eine Compose-Datei",
+   "Windows, macOS oder Linux"
+  ]
+ },
+ "licence": {
+  "title": "Was Sie mit S3aled tun dürfen",
+  "groups": [
+   {
+    "name": "Erlaubt, kostenlos",
+    "rows": [
+     [
+      "Private Nutzung",
+      "Ja"
+     ],
+     [
+      "Verein, Schule, öffentliche Stelle",
+      "Ja"
+     ],
+     [
+      "Unternehmen, für eigene Teams",
+      "Ja"
+     ],
+     [
+      "Unternehmen, für Dateiaustausch mit Kunden",
+      "Ja"
+     ],
+     [
+      "Den Code für diese Zwecke ändern",
+      "Ja"
+     ],
+     [
+      "Kostenloser öffentlicher Dienst ohne Gewinnziel",
+      "Ja, mit Nennung und Link"
+     ],
+     [
+      "Spenden ohne Gegenleistung annehmen",
+      "Ja"
+     ]
+    ]
+   },
+   {
+    "name": "Gratis-Vereinbarung: Kontakt aufnehmen",
+    "rows": [
+     [
+      "Installation oder Wartung von S3aled verkaufen",
+      "Schriftlich, kostenlos"
+     ]
+    ]
+   },
+   {
+    "name": "Vereinbarung, Bedingungen offen",
+    "rows": [
+     [
+      "S3aled oder eine geänderte Version verkaufen",
+      "Schriftlich, ggf. bezahlt"
+     ],
+     [
+      "Einen Bezahldienst auf Basis von S3aled anbieten",
+      "Schriftlich, ggf. bezahlt"
+     ],
+     [
+      "Teil eines kommerziellen Produkts oder Angebots",
+      "Schriftlich, ggf. bezahlt"
+     ],
+     [
+      "Gratisdienst, um zahlende Kunden zu gewinnen",
+      "Schriftlich, ggf. bezahlt"
+     ],
+     [
+      "Gratisdienst mit Werbung oder Bezahloptionen",
+      "Schriftlich, ggf. bezahlt"
+     ],
+     [
+      "Gratisdienst, der für ein Unternehmen wirbt",
+      "Schriftlich, ggf. bezahlt"
+     ]
+    ]
+   },
+   {
+    "name": "Meine Leistungen, auf Angebot",
+    "rows": [
+     [
+      "Installation, Hilfe, Wartung",
+      "Anfragen"
+     ],
+     [
+      "Angepasste Version oder Funktion",
+      "Anfragen"
+     ]
+    ]
+   }
+  ]
+ },
+ "limits": {
+  "title": "Vier Limits, jedes innerhalb des vorigen",
+  "names": [
+   "Der ganze Dienst",
+   "Das Profil",
+   "Das Konto",
+   "Übertragung"
+  ],
+  "values": [
+   "2 TB",
+   "100 GB pro Person",
+   "50 GB für Lea",
+   "10 GB, 7 Tage"
+  ],
+  "rule": "Das engste gilt"
+ },
+ "backup": {
+  "title": "Ein Backup, das nur Sie öffnen können",
+  "steps": [
+   "Die Datenbank",
+   "Verschlüsselte Kopie",
+   "Ihre Speicher"
+  ],
+  "notes": [
+   "Konten, Links, Einstellungen",
+   "täglich, sieben Tage behalten",
+   "der Server und die angekreuzten"
+  ],
+  "rule": "Der Schlüssel entsteht im Browser: getrennt vom Server aufbewahren"
+ },
+ "status": {
+  "title": "Projektstand",
+  "doneTitle": "Funktioniert",
+  "done": [
+   "Senden, Herunterladen, Fortsetzen",
+   "Verschlüsselung im Browser",
+   "S3, R2 und Serverfestplatte",
+   "Konten, Domains, Firmenanmeldung",
+   "Warnungen, Statistiken, Backups",
+   "14 Sprachen"
+  ],
+  "nextTitle": "Danach",
+  "next": [
+   "Erste veröffentlichte Version",
+   "Docker-Test auf Linux, macOS und NAS",
+   "Von Muttersprachlern geprüfte Texte",
+   "Externes Sicherheitsaudit"
+  ]
+ }
+}

@@ -1,0 +1,220 @@
+{
+ "tagline": "Send and receive large files, from your own server.",
+ "chips": [
+  "Encrypted in the browser",
+  "Resumes after a cut",
+  "14 languages"
+ ],
+ "flow": {
+  "title": "How a file travels",
+  "you": "Your browser",
+  "youNote": "splits, encrypts, resumes",
+  "storage": "Your storage",
+  "storageNote": "S3, R2 and compatible",
+  "them": "Your recipient",
+  "themNote": "opens a link, no account",
+  "server": "S3aled",
+  "serverNote": "accounts, limits, links, activity log",
+  "direct": "The files take the short road",
+  "control": "S3aled only signs the permissions"
+ },
+ "crypto": {
+  "title": "What the server never sees",
+  "steps": [
+   "Your file",
+   "A key made in your browser",
+   "Unreadable blocks are stored",
+   "The key travels in the link, after the #"
+  ],
+  "notes": [
+   "stays on your device",
+   "AES-256-GCM",
+   "on the server or in S3",
+   "never sent to the server"
+  ]
+ },
+ "resume": {
+  "title": "A cut is not a failure",
+  "sending": "Sending",
+  "cut": "Connection lost, waiting",
+  "resumed": "Resumed where it stopped",
+  "done": "Sent and verified"
+ },
+ "receive": {
+  "title": "Two ways to receive or lend a hand",
+  "request": "File request",
+  "requestNote": "People drop their files into your space.",
+  "guest": "Guest link",
+  "guestNote": "Someone without an account sends files to whoever they want.",
+  "you": "You",
+  "anyone": "Anyone with the link",
+  "recipient": "Their recipient"
+ },
+ "storage": {
+  "title": "When one storage is full, the next takes over",
+  "names": [
+   "Main",
+   "Second",
+   "Archive"
+  ],
+  "notes": [
+   "Cloudflare R2",
+   "Amazon S3",
+   "Server disk"
+  ],
+  "rule": "Your rules choose: size, type, profile or origin"
+ },
+ "install": {
+  "title": "Pick the machine you have",
+  "names": [
+   "A computer",
+   "A rented server",
+   "A NAS",
+   "Without Docker"
+  ],
+  "notes": [
+   "one command, five minutes",
+   "your domain, HTTPS included",
+   "one compose file",
+   "Windows, macOS or Linux"
+  ]
+ },
+ "licence": {
+  "title": "What you may do with S3aled",
+  "groups": [
+   {
+    "name": "Allowed, free of charge",
+    "rows": [
+     [
+      "Personal use",
+      "Yes"
+     ],
+     [
+      "Association, school, public service",
+      "Yes"
+     ],
+     [
+      "Company, for its own teams",
+      "Yes"
+     ],
+     [
+      "Company, to exchange files with its clients",
+      "Yes"
+     ],
+     [
+      "Changing the code for these uses",
+      "Yes"
+     ],
+     [
+      "Free service open to the public, no commercial aim",
+      "Yes, naming S3aled with a link"
+     ],
+     [
+      "Receiving donations with nothing in return",
+      "Yes"
+     ]
+    ]
+   },
+   {
+    "name": "With a free agreement: contact me",
+    "rows": [
+     [
+      "Selling the installation or maintenance of S3aled",
+      "Written agreement, free"
+     ]
+    ]
+   },
+   {
+    "name": "With an agreement, terms to discuss",
+    "rows": [
+     [
+      "Selling S3aled or a modified version",
+      "Written agreement, paid or not"
+     ],
+     [
+      "Offering a paid service based on S3aled",
+      "Written agreement, paid or not"
+     ],
+     [
+      "Including it in a commercial product or offer",
+      "Written agreement, paid or not"
+     ],
+     [
+      "Free service used to attract paying customers",
+      "Written agreement, paid or not"
+     ],
+     [
+      "Free service with ads or paid options",
+      "Written agreement, paid or not"
+     ],
+     [
+      "Free service promoting a company",
+      "Written agreement, paid or not"
+     ]
+    ]
+   },
+   {
+    "name": "My services, on quotation",
+    "rows": [
+     [
+      "Installation, help, maintenance",
+      "Contact me"
+     ],
+     [
+      "Custom version or feature",
+      "Contact me"
+     ]
+    ]
+   }
+  ]
+ },
+ "limits": {
+  "title": "Four limits, each inside the one before",
+  "names": [
+   "The whole service",
+   "The profile",
+   "The account",
+   "The transfer"
+  ],
+  "values": [
+   "2 TB",
+   "100 GB per person",
+   "50 GB for Lea",
+   "10 GB, 7 days"
+  ],
+  "rule": "The narrowest one wins"
+ },
+ "backup": {
+  "title": "A backup only you can open",
+  "steps": [
+   "The database",
+   "Encrypted copy",
+   "Your storages"
+  ],
+  "notes": [
+   "accounts, links, settings",
+   "each day, seven days kept",
+   "the server and those you tick"
+  ],
+  "rule": "The key is made in your browser: keep it away from the server"
+ },
+ "status": {
+  "title": "Project status",
+  "doneTitle": "Working",
+  "done": [
+   "Sending, downloading, resuming",
+   "Encryption in the browser",
+   "S3, R2 and server disk",
+   "Accounts, domains, company sign-in",
+   "Alerts, statistics, backups",
+   "14 languages"
+  ],
+  "nextTitle": "Next",
+  "next": [
+   "First published version",
+   "Docker tested on Linux, macOS and NAS",
+   "Translations reviewed by native speakers",
+   "Outside security audit"
+  ]
+ }
+}

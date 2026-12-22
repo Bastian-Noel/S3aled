@@ -1,0 +1,220 @@
+{
+ "tagline": "Envíe y reciba archivos grandes desde su propio servidor.",
+ "chips": [
+  "Cifrado en el navegador",
+  "Sigue tras un corte",
+  "14 idiomas"
+ ],
+ "flow": {
+  "title": "El recorrido de un archivo",
+  "you": "Su navegador",
+  "youNote": "divide, cifra, reanuda",
+  "storage": "Su almacenamiento",
+  "storageNote": "S3, R2 y compatibles",
+  "them": "Su destinatario",
+  "themNote": "abre un enlace, sin cuenta",
+  "server": "S3aled",
+  "serverNote": "cuentas, límites, enlaces, registro",
+  "direct": "Los archivos van por el camino corto",
+  "control": "S3aled solo firma las autorizaciones"
+ },
+ "crypto": {
+  "title": "Lo que el servidor nunca ve",
+  "steps": [
+   "Su archivo",
+   "Una clave creada en su navegador",
+   "Se guardan bloques ilegibles",
+   "La clave va en el enlace, tras el #"
+  ],
+  "notes": [
+   "se queda en su equipo",
+   "AES-256-GCM",
+   "en el servidor o en S3",
+   "nunca se envía al servidor"
+  ]
+ },
+ "resume": {
+  "title": "Un corte no es un fallo",
+  "sending": "Envío en curso",
+  "cut": "Sin conexión, en espera",
+  "resumed": "Sigue donde se quedó",
+  "done": "Enviado y verificado"
+ },
+ "receive": {
+  "title": "Dos formas de recibir o de echar una mano",
+  "request": "Solicitud de archivos",
+  "requestNote": "Recibe en su espacio los archivos de cada uno.",
+  "guest": "Enlace de invitado",
+  "guestNote": "Alguien sin cuenta envía archivos a quien quiera.",
+  "you": "Usted",
+  "anyone": "Quien tenga el enlace",
+  "recipient": "El destinatario"
+ },
+ "storage": {
+  "title": "Si un almacenamiento se llena, el siguiente toma el relevo",
+  "names": [
+   "Principal",
+   "Segundo",
+   "Archivo"
+  ],
+  "notes": [
+   "Cloudflare R2",
+   "Amazon S3",
+   "Disco del servidor"
+  ],
+  "rule": "Sus reglas eligen: tamaño, tipo, perfil u origen"
+ },
+ "install": {
+  "title": "Use la máquina que ya tiene",
+  "names": [
+   "Un ordenador",
+   "Un servidor alquilado",
+   "Un NAS",
+   "Sin Docker"
+  ],
+  "notes": [
+   "un comando, cinco minutos",
+   "su dominio, HTTPS incluido",
+   "un solo archivo compose",
+   "Windows, macOS o Linux"
+  ]
+ },
+ "limits": {
+  "title": "Cuatro límites, cada uno dentro del anterior",
+  "names": [
+   "Todo el servicio",
+   "El perfil",
+   "La cuenta",
+   "El envío"
+  ],
+  "values": [
+   "2 TB",
+   "100 GB por persona",
+   "50 GB para Lea",
+   "10 GB, 7 días"
+  ],
+  "rule": "Gana el más estricto"
+ },
+ "backup": {
+  "title": "Una copia de seguridad que solo usted puede abrir",
+  "steps": [
+   "La base de datos",
+   "Copia cifrada",
+   "Sus almacenamientos"
+  ],
+  "notes": [
+   "cuentas, enlaces, ajustes",
+   "cada día, se guardan siete",
+   "el servidor y los que usted marque"
+  ],
+  "rule": "La clave se crea en su navegador: guárdela lejos del servidor"
+ },
+ "status": {
+  "title": "Estado del proyecto",
+  "doneTitle": "Funciona",
+  "done": [
+   "Envío, descarga, reanudación",
+   "Cifrado en el navegador",
+   "S3, R2 y disco del servidor",
+   "Cuentas, dominios, acceso de empresa",
+   "Alertas, estadísticas, copias",
+   "14 idiomas"
+  ],
+  "nextTitle": "Próximamente",
+  "next": [
+   "Primera versión publicada",
+   "Docker probado en Linux, macOS y NAS",
+   "Traducciones revisadas por nativos",
+   "Auditoría de seguridad externa"
+  ]
+ },
+ "licence": {
+  "title": "Lo que puede hacer con S3aled",
+  "groups": [
+   {
+    "name": "Permitido, gratis",
+    "rows": [
+     [
+      "Uso personal",
+      "Sí"
+     ],
+     [
+      "Asociación, escuela, servicio público",
+      "Sí"
+     ],
+     [
+      "Empresa, para sus equipos",
+      "Sí"
+     ],
+     [
+      "Empresa, para intercambiar archivos con sus clientes",
+      "Sí"
+     ],
+     [
+      "Modificar el código para estos usos",
+      "Sí"
+     ],
+     [
+      "Servicio gratuito abierto al público, sin fin comercial",
+      "Sí, citando S3aled con un enlace"
+     ],
+     [
+      "Recibir donaciones sin contrapartida",
+      "Sí"
+     ]
+    ]
+   },
+   {
+    "name": "Con acuerdo gratuito: contactarme",
+    "rows": [
+     [
+      "Vender la instalación o el mantenimiento de S3aled",
+      "Acuerdo escrito, gratis"
+     ]
+    ]
+   },
+   {
+    "name": "Con acuerdo, condiciones por hablar",
+    "rows": [
+     [
+      "Vender S3aled o una versión modificada",
+      "Acuerdo escrito, de pago o no"
+     ],
+     [
+      "Ofrecer un servicio de pago basado en S3aled",
+      "Acuerdo escrito, de pago o no"
+     ],
+     [
+      "Integrarlo en un producto u oferta comercial",
+      "Acuerdo escrito, de pago o no"
+     ],
+     [
+      "Servicio gratuito usado como gancho comercial",
+      "Acuerdo escrito, de pago o no"
+     ],
+     [
+      "Servicio gratuito con publicidad u opciones de pago",
+      "Acuerdo escrito, de pago o no"
+     ],
+     [
+      "Servicio gratuito que promociona una empresa",
+      "Acuerdo escrito, de pago o no"
+     ]
+    ]
+   },
+   {
+    "name": "Mis servicios, con presupuesto",
+    "rows": [
+     [
+      "Instalación, ayuda, mantenimiento",
+      "Contactarme"
+     ],
+     [
+      "Versión o función a medida",
+      "Contactarme"
+     ]
+    ]
+   }
+  ]
+ }
+}

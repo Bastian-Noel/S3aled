@@ -1,0 +1,220 @@
+{
+ "tagline": "Grote bestanden versturen en ontvangen, vanaf je eigen server.",
+ "chips": [
+  "Versleuteld in de browser",
+  "Hervat na onderbreking",
+  "14 talen"
+ ],
+ "flow": {
+  "title": "De weg van een bestand",
+  "you": "Je browser",
+  "youNote": "splitst, versleutelt, hervat",
+  "storage": "Je opslag",
+  "storageNote": "S3, R2 en compatibel",
+  "them": "Je ontvanger",
+  "themNote": "opent een link, geen account",
+  "server": "S3aled",
+  "serverNote": "accounts, limieten, links, logboek",
+  "direct": "De bestanden nemen de korte weg",
+  "control": "S3aled ondertekent alleen de toestemmingen"
+ },
+ "crypto": {
+  "title": "Wat de server nooit ziet",
+  "steps": [
+   "Je bestand",
+   "Een sleutel uit je browser",
+   "Onleesbare blokken worden opgeslagen",
+   "De sleutel reist in de link, na het #"
+  ],
+  "notes": [
+   "blijft op je apparaat",
+   "AES-256-GCM",
+   "op de server of in S3",
+   "gaat nooit naar de server"
+  ]
+ },
+ "resume": {
+  "title": "Onderbreking is geen mislukking",
+  "sending": "Versturen",
+  "cut": "Verbinding weg, wachten",
+  "resumed": "Verder waar het stopte",
+  "done": "Klaar en gecontroleerd"
+ },
+ "receive": {
+  "title": "Twee manieren om te ontvangen of te helpen",
+  "request": "Bestandsverzoek",
+  "requestNote": "Anderen zetten bestanden in jouw ruimte.",
+  "guest": "Gastlink",
+  "guestNote": "Iemand zonder account stuurt bestanden naar wie die wil.",
+  "you": "Jij",
+  "anyone": "Wie de link heeft",
+  "recipient": "Diens ontvanger"
+ },
+ "storage": {
+  "title": "Is een opslag vol, dan neemt de volgende het over",
+  "names": [
+   "Hoofd",
+   "Tweede",
+   "Archief"
+  ],
+  "notes": [
+   "Cloudflare R2",
+   "Amazon S3",
+   "Serverschijf"
+  ],
+  "rule": "Je regels kiezen: grootte, type, profiel of herkomst"
+ },
+ "install": {
+  "title": "Kies de machine die je hebt",
+  "names": [
+   "Een computer",
+   "Een huurserver",
+   "Een NAS",
+   "Zonder Docker"
+  ],
+  "notes": [
+   "één commando, vijf minuten",
+   "je domein, HTTPS inbegrepen",
+   "één compose-bestand",
+   "Windows, macOS of Linux"
+  ]
+ },
+ "licence": {
+  "title": "Wat je met S3aled mag doen",
+  "groups": [
+   {
+    "name": "Toegestaan, gratis",
+    "rows": [
+     [
+      "Persoonlijk gebruik",
+      "Ja"
+     ],
+     [
+      "Vereniging, school, openbare dienst",
+      "Ja"
+     ],
+     [
+      "Bedrijf, voor eigen teams",
+      "Ja"
+     ],
+     [
+      "Bedrijf, om bestanden met klanten te delen",
+      "Ja"
+     ],
+     [
+      "De code aanpassen voor dit gebruik",
+      "Ja"
+     ],
+     [
+      "Gratis openbare dienst zonder winstoogmerk",
+      "Ja, met naam en link"
+     ],
+     [
+      "Donaties ontvangen zonder tegenprestatie",
+      "Ja"
+     ]
+    ]
+   },
+   {
+    "name": "Gratis overeenkomst: neem contact op",
+    "rows": [
+     [
+      "Installatie of onderhoud van S3aled verkopen",
+      "Schriftelijk, gratis"
+     ]
+    ]
+   },
+   {
+    "name": "Overeenkomst, voorwaarden in overleg",
+    "rows": [
+     [
+      "S3aled of een aangepaste versie verkopen",
+      "Schriftelijk, betaald of niet"
+     ],
+     [
+      "Een betaalde dienst op basis van S3aled aanbieden",
+      "Schriftelijk, betaald of niet"
+     ],
+     [
+      "Opnemen in een commercieel product of aanbod",
+      "Schriftelijk, betaald of niet"
+     ],
+     [
+      "Gratis dienst om betalende klanten te trekken",
+      "Schriftelijk, betaald of niet"
+     ],
+     [
+      "Gratis dienst met advertenties of betaalde opties",
+      "Schriftelijk, betaald of niet"
+     ],
+     [
+      "Gratis dienst die een bedrijf promoot",
+      "Schriftelijk, betaald of niet"
+     ]
+    ]
+   },
+   {
+    "name": "Mijn diensten, op offerte",
+    "rows": [
+     [
+      "Installatie, hulp, onderhoud",
+      "Neem contact op"
+     ],
+     [
+      "Versie of functie op maat",
+      "Neem contact op"
+     ]
+    ]
+   }
+  ]
+ },
+ "limits": {
+  "title": "Vier limieten, elk binnen de vorige",
+  "names": [
+   "De hele dienst",
+   "Het profiel",
+   "Het account",
+   "De overdracht"
+  ],
+  "values": [
+   "2 TB",
+   "100 GB per persoon",
+   "50 GB voor Lea",
+   "10 GB, 7 dagen"
+  ],
+  "rule": "De strengste geldt"
+ },
+ "backup": {
+  "title": "Een back-up die alleen jij kunt openen",
+  "steps": [
+   "De database",
+   "Versleutelde kopie",
+   "Je opslaglocaties"
+  ],
+  "notes": [
+   "accounts, links, instellingen",
+   "elke dag, zeven dagen bewaard",
+   "de server en wat je aanvinkt"
+  ],
+  "rule": "De sleutel komt uit je browser: bewaar hem niet op de server"
+ },
+ "status": {
+  "title": "Projectstatus",
+  "doneTitle": "Werkt",
+  "done": [
+   "Versturen, downloaden, hervatten",
+   "Versleuteling in de browser",
+   "S3, R2 en serverschijf",
+   "Accounts, domeinen, bedrijfslogin",
+   "Waarschuwingen, statistieken, back-ups",
+   "14 talen"
+  ],
+  "nextTitle": "Hierna",
+  "next": [
+   "Eerste gepubliceerde versie",
+   "Docker getest op Linux, macOS en NAS",
+   "Vertalingen nagekeken door moedertaalsprekers",
+   "Externe beveiligingsaudit"
+  ]
+ }
+}
