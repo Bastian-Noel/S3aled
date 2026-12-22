@@ -1,0 +1,35 @@
+# Copies docs/ to the wiki of the project. The first time, create any page in the Wiki tab: GitHub makes the wiki then.
+name: Wiki
+
+on:
+  push:
+    branches: [main]
+    paths: ["docs/**", "scripts/wiki.mjs"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  wiki:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/wiki.mjs
+      - name: Publish
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          if ! git clone -q "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY.wiki.git" published; then
+            echo "::notice::No wiki yet: create a first page in the Wiki tab."
+            exit 0
+          fi
+          rm -f published/*.md
+          cp wiki/*.md published/
+          cd published
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -qm "Follow docs/ at ${GITHUB_SHA::7}"
+          git push -q

@@ -1,0 +1,82 @@
+# A tag « v1.2.3 » checks the code, publishes the image and the files to install without Docker, and writes the release notes from CHANGELOG.md.
+name: Release
+
+on:
+  push:
+    tags: ["v*.*.*"]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    uses: ./.github/workflows/verify.yml
+
+  notes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: The tag, package.json and CHANGELOG.md name the same version
+        run: node scripts/release-notes.mjs "$GITHUB_REF_NAME"
+
+  image:
+    needs: [verify, notes]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-qemu-action@v3
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - uses: docker/metadata-action@v5
+        id: meta
+        with:
+          images: ghcr.io/${{ github.repository_owner }}/s3aled
+          tags: |
+            type=semver,pattern={{version}}
+            type=semver,pattern={{major}}.{{minor}}
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          platforms: linux/amd64,linux/arm64
+          push: true
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+  release:
+    needs: image
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile && pnpm build && pnpm bundle
+      - name: Pack the program, and a Windows folder that includes Node.js
+        run: |
+          tar -czf s3aled.tar.gz -C release .
+          curl -fsSL https://nodejs.org/dist/latest-v22.x/SHASUMS256.txt -o node-sums
+          mkdir win-x64 && curl -fsSL https://nodejs.org/dist/latest-v22.x/win-x64/node.exe -o win-x64/node.exe
+          grep ' win-x64/node.exe$' node-sums | sha256sum -c -
+          mv release S3aled && cp win-x64/node.exe S3aled/ && rm S3aled/start.sh
+          zip -qr s3aled-windows.zip S3aled
+          sha256sum s3aled.tar.gz s3aled-windows.zip > SHA256SUMS
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node scripts/release-notes.mjs "$GITHUB_REF_NAME" > notes.md
+          gh release create "$GITHUB_REF_NAME" --title "$GITHUB_REF_NAME" --notes-file notes.md s3aled.tar.gz s3aled-windows.zip SHA256SUMS compose.yml
