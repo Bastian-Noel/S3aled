@@ -1,0 +1,23 @@
+{
+  "name": "@s3aled/download-client",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "dependencies": {
+    "@s3aled/client-core": "workspace:*",
+    "@s3aled/crypto": "workspace:*",
+    "hash-wasm": "^4.12.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "lint": "eslint src --ext .ts"
+  }
+}
