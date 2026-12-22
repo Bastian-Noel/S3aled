@@ -1,0 +1,30 @@
+{
+  "name": "@s3aled/api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "lint": "eslint src --ext .ts"
+  },
+  "dependencies": {
+    "@fastify/cors": "^10.0.2",
+    "@s3aled/auth": "workspace:*",
+    "@s3aled/config": "workspace:*",
+    "@s3aled/contracts": "workspace:*",
+    "@s3aled/db": "workspace:*",
+    "@s3aled/domain": "workspace:*",
+    "@s3aled/observability": "workspace:*",
+    "@s3aled/storage": "workspace:*",
+    "@scure/bip39": "^2.2.0",
+    "fastify": "^5.2.1",
+    "js-yaml": "^4.3.0",
+    "nodemailer": "^7.0.5",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/nodemailer": "^7.0.1"
+  }
+}
