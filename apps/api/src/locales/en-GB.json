@@ -1,0 +1,7 @@
+{
+ "Cette adresse est bloquée quelque temps. Si la personne ne reconnaît pas ces essais, changez son mot de passe.": "This address is blocked for a while. If the person does not recognise these attempts, change their password.",
+ "Superadministrateur initialisé": "Super administrator initialised",
+ "Demande de suppression annulée": "Deletion request cancelled",
+ "<p>Bonjour,</p><p><strong>{{senderName}}</strong>{{senderContact}} partage avec vous : <strong>{{filesSummary}}</strong>.</p><p>{{message}}</p><p>Télécharger les fichiers :<br><a href=\"{{transferUrl}}\">{{transferUrl}}</a></p><p>Le lien fonctionne jusqu’au {{expiresAt}}. {{accessNote}}</p><p style=\"color:#667;font-size:13px\">Vous recevez ce message parce que {{senderName}} a indiqué votre adresse dans {{appName}}. Si vous n’attendiez rien, ignorez-le.</p>": "<p>Hello,</p><p><strong>{{senderName}}</strong>{{senderContact}} is sharing with you: <strong>{{filesSummary}}</strong>.</p><p>{{message}}</p><p>Download the files:<br><a href=\"{{transferUrl}}\">{{transferUrl}}</a></p><p>The link works until {{expiresAt}}. {{accessNote}}</p><p style=\"colour:#667;font-size:13px\">You are receiving this message because {{senderName}} entered your address in {{appName}}. If you weren’t expecting anything, ignore it.</p>",
+ "nom de l’organisme ou de la personne responsable": "name of the responsible organisation or person"
+}

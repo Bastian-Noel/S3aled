@@ -1,0 +1,16 @@
+{
+ "Envoi annulé. Renvoyez la même sélection pour reprendre là où il s’est arrêté.": "Upload cancelled. Send the same selection again to pick up where it left off.",
+ "Connexion annulée.": "Sign-in cancelled.",
+ "Le serveur d’e-mail refuse l’adresse de l’expéditeur ou du destinataire. L’expéditeur doit être autorisé chez votre fournisseur.": "The email server rejected the sender’s or recipient’s address. The sender must be authorised with your provider.",
+ "Votre adresse est gérée par votre organisation. Demandez à un administrateur de la changer.": "Your address is managed by your organisation. Ask an administrator to change it.",
+ "Annulée": "Cancelled",
+ "Centre d’administration": "Administration centre",
+ "Personnalisation": "Customisation",
+ "Connectez-vous avec un compte administrateur autorisé.": "Sign in with an authorised administrator account.",
+ "Personnaliser": "Customise",
+ "Autorisation maximale": "Maximum authorisation",
+ "Le service SMTP ou la personnalisation des notifications est désactivé par l’administration.": "The SMTP service or notification customisation has been turned off by the administrators.",
+ "Les couleurs distinguent les mots ; les tirets font partie de la phrase.": "Colours tell the words apart; the hyphens are part of the passphrase.",
+ "Demande annulée. Votre compte reste ouvert.": "Request cancelled. Your account stays open.",
+ "Minimum appliqué lorsque le détail est inférieur au seuil configuré.": "Minimum applied when the itemised total is below the configured threshold."
+}
