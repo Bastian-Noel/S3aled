@@ -1,0 +1,28 @@
+{
+  "name": "@s3aled/web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc -p tsconfig.json && vite build",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "lint": "eslint src --ext .ts,.tsx"
+  },
+  "dependencies": {
+    "@s3aled/client-core": "workspace:*",
+    "@s3aled/contracts": "workspace:*",
+    "@s3aled/crypto": "workspace:*",
+    "@s3aled/download-client": "workspace:*",
+    "@s3aled/upload-client": "workspace:*",
+    "@vitejs/plugin-react": "^4.3.4",
+    "qrcode.react": "^4.2.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "vite": "^6.0.5"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2"
+  }
+}
