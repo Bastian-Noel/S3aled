@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 7,
+  "branding": {
+    "appName": "S3aled",
+    "defaultTheme": "herbier",
+    "logoMode": "DEFAULT",
+    "logoUrl": null,
+    "faviconMode": "LOGO",
+    "faviconUrl": null
+  },
+  "pwa": {
+    "enabled": false,
+    "appName": "S3aled",
+    "shortName": "S3aled",
+    "description": "Partage de fichiers sécurisé",
+    "display": "standalone",
+    "orientation": "any",
+    "backgroundColor": "#f5f3ed",
+    "themeColor": "#20251f",
+    "iconSource": "LOGO",
+    "iconUrl": null,
+    "installPromptEnabled": true,
+    "offlineShellEnabled": true
+  },
+  "featureFlags": {
+    "uploadsEnabled": true,
+    "transfersEnabled": true,
+    "publicDownloadsEnabled": true,
+    "fileRequestsEnabled": true,
+    "publicFileRequestSubmissionsEnabled": true,
+    "guestPassesEnabled": true,
+    "publicGuestPassClaimsEnabled": true,
+    "passwordManagementEnabled": true,
+    "financialSystemV2Enforcement": false
+  },
+  "uploadPolicy": {
+    "fileFilterMode": "BLOCK",
+    "allowedExtensions": [],
+    "blockedExtensions": [
+      ".exe",
+      ".dll",
+      ".bat",
+      ".cmd",
+      ".scr",
+      ".com",
+      ".msi"
+    ],
+    "allowedMimeTypes": [],
+    "blockedMimeTypes": [
+      "application/x-msdownload",
+      "application/x-dosexec"
+    ],
+    "maxFileNameLength": 255,
+    "maxRelativePathDepth": 32,
+    "allowRelativePaths": true,
+    "requireCostEstimateForAccountUploads": true,
+    "encryptionPolicy": "ALLOWED",
+    "integrityPolicy": "REQUIRED",
+    "requiredIntegrityMode": null,
+    "zipEnabled": true,
+    "maxZipSourceFiles": 10000
+  },
+  "sharingPolicy": {
+    "allowUnlimitedDownloads": true,
+    "downloadSessionTtlMinutes": 60,
+    "publicLinkFormat": "WORDS",
+    "allowEmailVerification": true,
+    "allowLinkEmails": true
+  },
+  "userCustomization": {
+    "allowedLocales": ["en", "en-GB", "fr", "fr-CA", "es", "es-419", "pt", "pt-PT", "de", "it", "nl", "ru", "el", "id", "hi", "bn", "zh-Hans", "ja", "ko"],
+    "allowedThemes": [
+      "herbier",
+      "brume",
+      "peche",
+      "lilas"
+    ],
+    "allowTimezoneChange": true,
+    "allowCompactTables": true,
+    "allowNotificationPreferences": true
+  },
+  "interfacePolicy": {
+    "defaultAuthenticatedPage": "UPLOAD",
+    "navigation": [
+      {
+        "id": "UPLOAD",
+        "visible": true
+      },
+      {
+        "id": "TRANSFERS",
+        "visible": true
+      },
+      {
+        "id": "RECEIVE",
+        "visible": true
+      },
+      {
+        "id": "ACCOUNT",
+        "visible": true
+      }
+    ],
+    "allowDragAndDrop": true,
+    "allowClipboardPaste": false,
+    "allowUserTableDensityChoice": true
+  },
+  "operations": {
+    "maintenanceMode": false,
+    "maintenanceMessage": "Maintenance en cours",
+    "maintenanceIntervalMinutes": 5,
+    "notificationBatchSize": 50,
+    "auditRetentionDays": 365
+  },
+  "globalLimitCeilings": {
+    "storageQuotaBytes": 1099511627776,
+    "maxFileSizeBytes": 536870912000,
+    "maxTransferBytes": 214748364800,
+    "maxFilesPerTransfer": 1000,
+    "maxActiveUploads": 100000,
+    "maxActiveTransfers": 1000000,
+    "maxActiveFileRequests": 1000000,
+    "maxActiveGuestPasses": 1000000,
+    "maxShareExpiryDays": 730,
+    "maxDownloadsPerTransfer": null,
+    "monthlyCreditLimitMicros": null,
+    "maxCreditHoldMicros": null,
+    "canCreateFileRequests": true,
+    "canCreateGuestPasses": true,
+    "canUseEncryption": true,
+    "canDisableIntegrity": true,
+    "canRequestLimitIncrease": true,
+    "canUseUnlimitedDownloads": true,
+    "canRotateShareTokens": true,
+    "canChangePassword": true
+  },
+  "defaultTransferLimits": {
+    "storageQuotaBytes": 1099511627776,
+    "maxFileSizeBytes": 536870912000,
+    "maxTransferBytes": 214748364800,
+    "maxFilesPerTransfer": 1000,
+    "maxActiveUploads": 20,
+    "maxActiveTransfers": 100,
+    "maxActiveFileRequests": 50,
+    "maxActiveGuestPasses": 50,
+    "maxShareExpiryDays": 730,
+    "maxDownloadsPerTransfer": 1000,
+    "monthlyCreditLimitMicros": null,
+    "maxCreditHoldMicros": null,
+    "canCreateFileRequests": true,
+    "canCreateGuestPasses": true,
+    "canUseEncryption": true,
+    "canDisableIntegrity": false,
+    "canRequestLimitIncrease": true,
+    "canUseUnlimitedDownloads": true,
+    "canRotateShareTokens": true,
+    "canChangePassword": true
+  },
+  "defaultPreferences": {
+    "locale": "en",
+    "timezone": "Europe/Paris",
+    "theme": "herbier",
+    "compactTables": false,
+    "transferDefaults": {
+      "expiryDays": 7,
+      "maxDownloads": 10,
+      "integrityMode": "sha256",
+      "encryptionEnabled": false,
+      "zipSuggestionEnabled": true
+    },
+    "notifyOnUpload": true,
+    "notifyOnDownload": false
+  },
+  "defaultFinancialProfile": {
+    "fundingMode": "TRACK_ONLY",
+    "enforcementMode": "NONE",
+    "unlimitedUsagePolicy": "UNMETERED_BLOCKING_DISABLED",
+    "providerCostVisibility": "HIDDEN"
+  },
+  "creditAutomation": {
+    "allowLimitRequests": true,
+    "alertEnabled": true,
+    "alertThresholdsPercent": [
+      80,
+      100
+    ]
+  },
+  "smtp": {
+    "enabled": false,
+    "providerId": "custom-smtp",
+    "modeId": "smtp",
+    "transport": "SMTP",
+    "host": "",
+    "port": 587,
+    "secure": false,
+    "tlsMode": "STARTTLS",
+    "requireTls": true,
+    "rejectUnauthorized": true,
+    "allowPrivateNetwork": false,
+    "authType": "PLAIN",
+    "username": "",
+    "passwordConfigured": false,
+    "oauthConfigured": false,
+    "customCaConfigured": false,
+    "clientCertificateConfigured": false,
+    "fromName": "S3aled",
+    "fromEmail": "",
+    "replyTo": "",
+    "clientHostname": "",
+    "pool": true,
+    "maxConnections": 2,
+    "maxMessagesPerConnection": 100,
+    "connectionTimeoutMs": 10000
+  },
+  "security": {
+    "sessionTtlHours": 168,
+    "idleSessionTtlMinutes": 1440,
+    "maxActiveSessionsPerUser": 10,
+    "sessionLimitMode": "REVOKE_OLDEST",
+    "guestClaimTtlMinutes": 30,
+    "uploadSessionTtlHours": 168,
+    "passwordResetTtlMinutes": 30,
+    "maxLoginAttempts": 8,
+    "loginWindowMinutes": 15,
+    "maxConcurrentDownloadsPerTransfer": 8,
+    "publicMutationLimitPerMinute": 120,
+    "downloadStartLimitPerMinute": 30,
+    "passwordResetLimitPerHour": 5,
+    "passwordMode": "PASSPHRASE",
+    "minAccountPasswordLength": 12,
+    "maxAccountPasswordLength": 1024,
+    "requirePasswordUppercase": false,
+    "requirePasswordLowercase": false,
+    "requirePasswordNumber": false,
+    "requirePasswordSymbol": false,
+    "forbidUsernameInPassword": true,
+    "forcePasswordChangeForNewUsers": false,
+    "forcePasswordChangeOnAdminReset": true,
+    "passphraseMinimumLength": 20,
+    "passphraseMaximumLength": 1024,
+    "passphraseMinimumWords": 4,
+    "passphraseMaximumWords": 10,
+    "passphraseDefaultWords": 5,
+    "passphraseDictionaries": [
+      "FR",
+      "EN"
+    ],
+    "passphraseSeparator": "-",
+    "customPassphraseWords": []
+  },
+  "retention": {
+    "orphanCleanupEnabled": true,
+    "orphanScanIntervalMinutes": 60,
+    "transferFullDetailRetentionDays": 30,
+    "transferCostHistoryRetentionDays": 365,
+    "receivedFilesGraceDays": 7,
+    "closedLinkRetentionDays": 30,
+    "technicalRecordRetentionDays": 30
+  },
+  "creditCatalog": {
+    "enabled": true,
+    "currency": "EUR",
+    "displayMode": "TOKENS",
+    "tokenName": "jeton",
+    "tokenSymbol": "J",
+    "microsPerToken": 10000,
+    "fixedTransferMicros": 0,
+    "uploadGiBMicros": 15000,
+    "downloadGiBMicros": 10000,
+    "storageGiBMonthMicros": 20000,
+    "classAOperationsPerMillionMicros": 4500000,
+    "classBOperationsPerMillionMicros": 360000,
+    "unlimitedDownloadEstimateCount": 100,
+    "publicLinkUnlimitedReserveCount": 10,
+    "downloadDiscountTiers": [
+      {
+        "minDownloads": 10,
+        "discountBps": 500
+      },
+      {
+        "minDownloads": 100,
+        "discountBps": 1500
+      }
+    ],
+    "earlyDeletionRefundEnabled": true,
+    "earlyDeletionRefundRateBps": 10000,
+    "minimumRefundMicros": 0,
+    "minimumChargeMicros": 0
+  },
+  "brandingAssets": {
+    "logo": {
+      "mime": "image/svg+xml",
+      "dataBase64": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgcng9IjI4IiBmaWxsPSIjMjAyNTFmIi8+PHBhdGggZmlsbD0iI2Y1ZjNlZCIgZD0iTTMyIDMyaDI0djI0SDMyem00MCAwaDI0djI0SDcyek0zMiA3MmgyNHYyNEgzMnptNDAgMGgyNHYyNEg3MnoiLz48L3N2Zz4="
+    },
+    "favicon": {
+      "mime": "image/svg+xml",
+      "dataBase64": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMyMDI1MWYiLz48cGF0aCBmaWxsPSIjZjVmM2VkIiBkPSJNMTYgMTZoMTJ2MTJIMTZ6bTIwIDBoMTJ2MTJIMzZ6TTE2IDM2aDEydjEySDE2em0yMCAwaDEydjEySDM2eiIvPjwvc3ZnPg=="
+    },
+    "pwa": {
+      "mime": "image/svg+xml",
+      "dataBase64": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgcng9IjI4IiBmaWxsPSIjMjAyNTFmIi8+PHBhdGggZmlsbD0iI2Y1ZjNlZCIgZD0iTTMyIDMyaDI0djI0SDMyem00MCAwaDI0djI0SDcyek0zMiA3MmgyNHYyNEgzMnptNDAgMGgyNHYyNEg3MnoiLz48L3N2Zz4="
+    }
+  }
+}

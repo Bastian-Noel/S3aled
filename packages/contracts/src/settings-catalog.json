@@ -1,0 +1,4451 @@
+{
+  "version": 1,
+  "defaultsSource": "settings-defaults.json",
+  "locales": [
+    "fr"
+  ],
+  "fallbackLocale": "fr",
+  "tabs": [
+    {
+      "id": "admin.identity",
+      "scope": "admin",
+      "order": 10,
+      "label": {
+        "fr": "Identité et installation"
+      },
+      "description": {
+        "fr": "Nom, logo, favicon, thème et application installée."
+      },
+      "groups": [
+        "admin.identity.identity",
+        "admin.identity.pwa"
+      ]
+    },
+    {
+      "id": "admin.communications",
+      "scope": "admin",
+      "order": 20,
+      "label": {
+        "fr": "Communications"
+      },
+      "description": {
+        "fr": "SMTP, fournisseurs et modèles de messages."
+      },
+      "groups": [
+        "admin.communications.communications",
+        "admin.communications.smtp"
+      ]
+    },
+    {
+      "id": "admin.interface",
+      "scope": "admin",
+      "order": 30,
+      "label": {
+        "fr": "Interface utilisateur"
+      },
+      "description": {
+        "fr": "Navigation, affichage et informations visibles."
+      },
+      "groups": [
+        "admin.interface.interface",
+        "admin.interface.customization"
+      ]
+    },
+    {
+      "id": "admin.transfers",
+      "scope": "admin",
+      "order": 40,
+      "label": {
+        "fr": "Envois et partages"
+      },
+      "description": {
+        "fr": "Fichiers, ZIP, chiffrement, intégrité et liens."
+      },
+      "groups": [
+        "admin.transfers.transfers",
+        "admin.transfers.uploadPolicy",
+        "admin.transfers.sharingPolicy"
+      ]
+    },
+    {
+      "id": "admin.billing",
+      "scope": "admin",
+      "order": 50,
+      "label": {
+        "fr": "Crédits et tarification"
+      },
+      "description": {
+        "fr": "Coûts, réservations, remises et remboursements."
+      },
+      "groups": [
+        "admin.billing.billing",
+        "admin.billing.creditCatalog"
+      ]
+    },
+    {
+      "id": "admin.security",
+      "scope": "admin",
+      "order": 60,
+      "label": {
+        "fr": "Sécurité"
+      },
+      "description": {
+        "fr": "Sessions, mots de passe et limitation des abus."
+      },
+      "groups": [
+        "admin.security.security"
+      ]
+    },
+    {
+      "id": "admin.operations",
+      "scope": "admin",
+      "order": 70,
+      "label": {
+        "fr": "Opérations et rétention"
+      },
+      "description": {
+        "fr": "Maintenance, nettoyage et conservation de l’historique."
+      },
+      "groups": [
+        "admin.operations.operations",
+        "admin.operations.retention",
+        "admin.operations.features"
+      ]
+    },
+    {
+      "id": "admin.profiles",
+      "scope": "admin",
+      "order": 80,
+      "label": {
+        "fr": "Profils de comptes"
+      },
+      "description": {
+        "fr": "Valeurs par défaut et limites réutilisables."
+      },
+      "groups": [
+        "admin.profiles.profiles"
+      ]
+    },
+    {
+      "id": "admin.storage",
+      "scope": "admin",
+      "order": 90,
+      "label": {
+        "fr": "Limites globales"
+      },
+      "description": {
+        "fr": "Bornes maximales applicables à tous les profils."
+      },
+      "groups": [
+        "admin.storage.storage"
+      ]
+    },
+    {
+      "id": "profile.limits",
+      "scope": "profile",
+      "order": 10,
+      "label": {
+        "fr": "Limites"
+      },
+      "description": {
+        "fr": "Quota, taille, durée et activité du profil."
+      },
+      "groups": [
+        "profile.storage",
+        "profile.activity"
+      ]
+    },
+    {
+      "id": "profile.uploads",
+      "scope": "profile",
+      "order": 20,
+      "label": {
+        "fr": "Dépôt"
+      },
+      "description": {
+        "fr": "Fichiers, arborescence et traitement local."
+      },
+      "groups": [
+        "profile.uploadPolicy"
+      ]
+    },
+    {
+      "id": "profile.sharing",
+      "scope": "profile",
+      "order": 30,
+      "label": {
+        "fr": "Partage"
+      },
+      "description": {
+        "fr": "Téléchargements, expiration et liens."
+      },
+      "groups": [
+        "profile.receiving",
+        "profile.permissions",
+        "profile.sharingPolicy"
+      ]
+    },
+    {
+      "id": "profile.credits",
+      "scope": "profile",
+      "order": 40,
+      "label": {
+        "fr": "Crédits et quotas"
+      },
+      "description": {
+        "fr": "Dépense, réserve et demandes de crédits."
+      },
+      "groups": [
+        "profile.credits",
+        "profile.creditPolicy"
+      ]
+    },
+    {
+      "id": "profile.interface",
+      "scope": "profile",
+      "order": 50,
+      "label": {
+        "fr": "Interface"
+      },
+      "description": {
+        "fr": "Navigation et informations proposées au profil."
+      },
+      "groups": [
+        "profile.interface"
+      ]
+    },
+    {
+      "id": "profile.customization",
+      "scope": "profile",
+      "order": 60,
+      "label": {
+        "fr": "Compte et notifications"
+      },
+      "description": {
+        "fr": "Changement de mot de passe et préférences autorisées."
+      },
+      "groups": [
+        "profile.customization"
+      ]
+    },
+    {
+      "id": "profile.automations",
+      "scope": "profile",
+      "order": 70,
+      "label": {
+        "fr": "Automatisations"
+      },
+      "description": {
+        "fr": "Règles et alertes du profil."
+      },
+      "groups": []
+    },
+    {
+      "id": "user.account",
+      "scope": "user",
+      "order": 10,
+      "label": {
+        "fr": "Compte"
+      },
+      "description": {
+        "fr": "Identité et sécurité du compte."
+      },
+      "groups": [
+        "user.account"
+      ]
+    },
+    {
+      "id": "user.preferences",
+      "scope": "user",
+      "order": 20,
+      "label": {
+        "fr": "Préférences"
+      },
+      "description": {
+        "fr": "Langue, fuseau horaire et thème."
+      },
+      "groups": [
+        "user.preferences"
+      ]
+    },
+    {
+      "id": "user.notifications",
+      "scope": "user",
+      "order": 30,
+      "label": {
+        "fr": "Notifications"
+      },
+      "description": {
+        "fr": "Événements pour lesquels l’utilisateur souhaite être averti."
+      },
+      "groups": [
+        "user.notifications"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "admin.identity.identity",
+      "tabId": "admin.identity",
+      "order": 0,
+      "label": {
+        "fr": "Identité"
+      },
+      "description": {
+        "fr": "Nom, thème par défaut, logo et favicon de l’instance."
+      },
+      "parameters": [
+        "branding.appName",
+        "branding.defaultTheme",
+        "branding.logo",
+        "branding.favicon",
+        "pwa.enabled"
+      ]
+    },
+    {
+      "id": "admin.identity.pwa",
+      "tabId": "admin.identity",
+      "order": 1,
+      "label": {
+        "fr": "Application installable (PWA)"
+      },
+      "description": {
+        "fr": "Comportement de l’application une fois installée sur un appareil."
+      },
+      "parameters": [
+        "pwa.manifest",
+        "pwa.appName",
+        "pwa.backgroundColor",
+        "pwa.description",
+        "pwa.display",
+        "pwa.iconSource",
+        "pwa.iconUrl",
+        "pwa.installPromptEnabled",
+        "pwa.offlineShellEnabled",
+        "pwa.orientation",
+        "pwa.shortName",
+        "pwa.themeColor"
+      ]
+    },
+    {
+      "id": "admin.communications.communications",
+      "tabId": "admin.communications",
+      "order": 2,
+      "label": {
+        "fr": "Communications"
+      },
+      "description": {
+        "fr": "Activation des e-mails et adresse d’expédition."
+      },
+      "parameters": [
+        "smtp.enabled",
+        "smtp.sender"
+      ]
+    },
+    {
+      "id": "admin.communications.smtp",
+      "tabId": "admin.communications",
+      "order": 3,
+      "label": {
+        "fr": "E-mail et SMTP"
+      },
+      "description": {
+        "fr": "Connexion au serveur d’envoi d’e-mails."
+      },
+      "parameters": [
+        "smtp.connection",
+        "smtp.connectionTimeoutMs",
+        "smtp.fromName",
+        "smtp.host",
+        "smtp.maxConnections",
+        "smtp.password",
+        "smtp.pool",
+        "smtp.port",
+        "smtp.secure",
+        "smtp.username"
+      ]
+    },
+    {
+      "id": "admin.operations.operations",
+      "tabId": "admin.operations",
+      "order": 4,
+      "label": {
+        "fr": "Exploitation"
+      },
+      "description": {
+        "fr": "Oubli des détails, historique et nettoyage du stockage."
+      },
+      "parameters": [
+        "retention.shareDetailsDays",
+        "retention.shareHistoryDays",
+        "retention.receivedFilesGrace",
+        "retention.closedLinks",
+        "retention.technicalRecords",
+        "retention.orphanCleanup",
+        "retention.orphanScanInterval"
+      ]
+    },
+    {
+      "id": "admin.security.security",
+      "tabId": "admin.security",
+      "order": 5,
+      "label": {
+        "fr": "Sécurité"
+      },
+      "description": {
+        "fr": "Sessions, mots de passe et limites anti-abus."
+      },
+      "parameters": [
+        "security.sessions",
+        "security.sessionTtlHours",
+        "security.idleSessionTtlMinutes",
+        "security.maxActiveSessionsPerUser",
+        "security.passwordPolicy",
+        "security.forbidUsernameInPassword",
+        "security.forcePasswordChangeForNewUsers",
+        "security.forcePasswordChangeOnAdminReset",
+        "security.guestClaimTtlMinutes",
+        "security.loginWindowMinutes",
+        "security.maxAccountPasswordLength",
+        "security.maxConcurrentDownloadsPerTransfer",
+        "security.maxLoginAttempts",
+        "security.minAccountPasswordLength",
+        "security.passwordResetLimitPerHour",
+        "security.passwordResetTtlMinutes",
+        "security.passwordMode",
+        "security.passphraseDefaultWords",
+        "security.passphraseDictionaries",
+        "security.passphraseMaximumLength",
+        "security.passphraseMaximumWords",
+        "security.passphraseMinimumLength",
+        "security.passphraseMinimumWords",
+        "security.passphraseSeparator",
+        "security.requirePasswordLowercase",
+        "security.requirePasswordNumber",
+        "security.requirePasswordSymbol",
+        "security.requirePasswordUppercase",
+        "security.sessionLimitMode",
+        "security.uploadSessionTtlHours",
+        "security.publicMutationLimitPerMinute",
+        "security.downloadStartLimitPerMinute"
+      ]
+    },
+    {
+      "id": "admin.transfers.transfers",
+      "tabId": "admin.transfers",
+      "order": 6,
+      "label": {
+        "fr": "Envois et partages"
+      },
+      "description": {
+        "fr": "Règles communes des envois et des liens partagés."
+      },
+      "parameters": [
+        "uploadPolicy.files",
+        "uploadPolicy.processing",
+        "sharingPolicy.downloads",
+        "sharingPolicy.links",
+        "uploadPolicy.fileFilterMode",
+        "uploadPolicy.allowedExtensions",
+        "uploadPolicy.blockedExtensions",
+        "uploadPolicy.allowedMimeTypes",
+        "uploadPolicy.blockedMimeTypes",
+        "uploadPolicy.allowRelativePaths",
+        "uploadPolicy.encryptionPolicy",
+        "uploadPolicy.integrityPolicy",
+        "uploadPolicy.requiredIntegrityMode",
+        "uploadPolicy.zipEnabled",
+        "uploadPolicy.maxZipSourceFiles",
+        "sharingPolicy.allowUnlimitedDownloads"
+      ]
+    },
+    {
+      "id": "admin.billing.billing",
+      "tabId": "admin.billing",
+      "order": 7,
+      "label": {
+        "fr": "Tarification et crédits"
+      },
+      "description": {
+        "fr": "Unité affichée et présentation des coûts."
+      },
+      "parameters": [
+        "creditCatalog.display",
+        "creditCatalog.currency"
+      ]
+    },
+    {
+      "id": "admin.interface.interface",
+      "tabId": "admin.interface",
+      "order": 8,
+      "label": {
+        "fr": "Interface utilisateur"
+      },
+      "description": {
+        "fr": "Navigation et moyens d’ajout de fichiers proposés."
+      },
+      "parameters": [
+        "interfacePolicy.navigation",
+        "interfacePolicy.pickers.drop",
+        "interfacePolicy.pickers.clipboard"
+      ]
+    },
+    {
+      "id": "admin.profiles.profiles",
+      "tabId": "admin.profiles",
+      "order": 9,
+      "label": {
+        "fr": "Profils de comptes"
+      },
+      "description": {
+        "fr": "Limites appliquées aux profils qui ne les personnalisent pas."
+      },
+      "parameters": [
+        "defaultTransferLimits"
+      ]
+    },
+    {
+      "id": "admin.transfers.uploadPolicy",
+      "tabId": "admin.transfers",
+      "order": 11,
+      "label": {
+        "fr": "Politique de dépôt"
+      },
+      "description": {
+        "fr": "Contraintes vérifiées avant et pendant l’envoi."
+      },
+      "parameters": [
+        "uploadPolicy.maxFileNameLength",
+        "uploadPolicy.maxRelativePathDepth"
+      ]
+    },
+    {
+      "id": "admin.transfers.sharingPolicy",
+      "tabId": "admin.transfers",
+      "order": 12,
+      "label": {
+        "fr": "Politique de partage"
+      },
+      "description": {
+        "fr": "Forme des liens, e-mails et comportement des téléchargements publics."
+      },
+      "parameters": [
+        "sharingPolicy.downloadSessionTtlMinutes",
+        "sharingPolicy.publicLinkFormat",
+        "sharingPolicy.allowEmailVerification",
+        "sharingPolicy.allowLinkEmails"
+      ]
+    },
+    {
+      "id": "admin.billing.creditCatalog",
+      "tabId": "admin.billing",
+      "order": 13,
+      "label": {
+        "fr": "Tarification et crédits"
+      },
+      "description": {
+        "fr": "Tarifs, remises, alertes et remboursements."
+      },
+      "parameters": [
+        "creditCatalog.allowLimitRequests",
+        "creditCatalog.alertEnabled",
+        "creditCatalog.alertThresholdsPercent",
+        "creditCatalog.classAOperationsPerMillionMicros",
+        "creditCatalog.classBOperationsPerMillionMicros",
+        "creditCatalog.downloadDiscountTiers",
+        "creditCatalog.downloadGiBMicros",
+        "creditCatalog.earlyDeletionRefundEnabled",
+        "creditCatalog.earlyDeletionRefundRateBps",
+        "creditCatalog.fixedTransferMicros",
+        "creditCatalog.minimumChargeMicros",
+        "creditCatalog.minimumRefundMicros",
+        "creditCatalog.microsPerToken",
+        "creditCatalog.publicLinkUnlimitedReserveCount",
+        "creditCatalog.storageGiBMonthMicros",
+        "creditCatalog.tokenName",
+        "creditCatalog.tokenSymbol",
+        "creditCatalog.unlimitedDownloadEstimateCount",
+        "creditCatalog.uploadGiBMicros"
+      ]
+    },
+    {
+      "id": "admin.operations.retention",
+      "tabId": "admin.operations",
+      "order": 14,
+      "label": {
+        "fr": "Rétention et nettoyage"
+      },
+      "description": {
+        "fr": "Conservation du journal, maintenance et notifications."
+      },
+      "parameters": [
+        "retention.auditRetentionDays",
+        "retention.maintenanceIntervalMinutes",
+        "retention.maintenanceMessage",
+        "retention.maintenanceMode",
+        "retention.notificationBatchSize"
+      ]
+    },
+    {
+      "id": "admin.interface.customization",
+      "tabId": "admin.interface",
+      "order": 15,
+      "label": {
+        "fr": "Compte et notifications"
+      },
+      "description": {
+        "fr": "Options de sécurité du compte, changement de mot de passe et notifications."
+      },
+      "parameters": [
+        "customization.allowNotificationPreferences",
+        "customization.allowTimezoneChange",
+        "customization.allowedThemes",
+        "features.passwordManagementEnabled"
+      ]
+    },
+    {
+      "id": "admin.storage.storage",
+      "tabId": "admin.storage",
+      "order": 16,
+      "label": {
+        "fr": "Stockage"
+      },
+      "description": {
+        "fr": "Plafonds globaux qu’aucun profil ne peut dépasser."
+      },
+      "parameters": [
+        "storage.maxActiveTransfers",
+        "storage.maxActiveUploads",
+        "storage.maxCreditHoldMicros",
+        "storage.maxFileSizeBytes",
+        "storage.maxFilesPerTransfer",
+        "storage.maxShareExpiryDays",
+        "storage.maxTransferBytes",
+        "storage.monthlyCreditLimitMicros",
+        "storage.canRequestLimitIncrease",
+        "storage.canRotateShareTokens",
+        "storage.storageQuotaBytes"
+      ]
+    },
+    {
+      "id": "profile.storage",
+      "tabId": "profile.limits",
+      "order": 17,
+      "label": {
+        "fr": "Stockage et tailles"
+      },
+      "description": {
+        "fr": "Quotas de stockage, fichiers et envois."
+      },
+      "parameters": [
+        "storageQuotaBytes",
+        "maxFileSizeBytes",
+        "maxTransferBytes",
+        "maxFilesPerTransfer"
+      ]
+    },
+    {
+      "id": "profile.activity",
+      "tabId": "profile.limits",
+      "order": 18,
+      "label": {
+        "fr": "Activité et durée"
+      },
+      "description": {
+        "fr": "Sessions d’envoi, partages actifs, téléchargements et expiration."
+      },
+      "parameters": [
+        "maxActiveUploads",
+        "maxActiveTransfers",
+        "maxShareExpiryDays",
+        "maxDownloadsPerTransfer"
+      ]
+    },
+    {
+      "id": "profile.credits",
+      "tabId": "profile.credits",
+      "order": 19,
+      "label": {
+        "fr": "Crédits"
+      },
+      "description": {
+        "fr": "Dépense et réserve disponibles pour ce profil."
+      },
+      "parameters": [
+        "fundingMode",
+        "monthlyCreditLimitMicros",
+        "maxCreditHoldMicros"
+      ]
+    },
+    {
+      "id": "profile.permissions",
+      "tabId": "profile.sharing",
+      "order": 20,
+      "label": {
+        "fr": "Autorisations"
+      },
+      "description": {
+        "fr": "Fonctions autorisées après application des règles globales."
+      },
+      "parameters": [
+        "canRequestLimitIncrease",
+        "canRotateShareTokens"
+      ]
+    },
+    {
+      "id": "user.account",
+      "tabId": "user.account",
+      "order": 21,
+      "label": {
+        "fr": "Compte"
+      },
+      "description": {
+        "fr": "Identité du compte et changement de mot de passe."
+      },
+      "parameters": [
+        "displayName",
+        "email",
+        "passwordRotation"
+      ]
+    },
+    {
+      "id": "user.preferences",
+      "tabId": "user.preferences",
+      "order": 22,
+      "label": {
+        "fr": "Préférences"
+      },
+      "description": {
+        "fr": "Langue, fuseau horaire et thème."
+      },
+      "parameters": [
+        "locale",
+        "theme",
+        "timezone"
+      ]
+    },
+    {
+      "id": "user.notifications",
+      "tabId": "user.notifications",
+      "order": 23,
+      "label": {
+        "fr": "Notifications"
+      },
+      "description": {
+        "fr": "Événements pour lesquels l’utilisateur souhaite être averti."
+      },
+      "parameters": [
+        "notifyOnUpload",
+        "notifyOnDownload"
+      ]
+    },
+    {
+      "id": "profile.interface",
+      "tabId": "profile.interface",
+      "order": 10,
+      "label": {
+        "fr": "Interface utilisateur"
+      },
+      "description": {
+        "fr": "Éléments de l'interface et options d'affichage pour ce profil."
+      },
+      "parameters": [
+        "profile.interfacePolicy.navigation",
+        "profile.interfacePolicy.allowDragAndDrop",
+        "profile.interfacePolicy.allowClipboardPaste"
+      ]
+    },
+    {
+      "id": "profile.uploadPolicy",
+      "tabId": "profile.uploads",
+      "order": 10,
+      "label": {
+        "fr": "Dépôt et partage"
+      },
+      "description": {
+        "fr": "Règles de dépôt de fichiers et de partage applicables à ce profil."
+      },
+      "parameters": [
+        "profile.uploadPolicy.fileFilterMode",
+        "profile.uploadPolicy.allowedExtensions",
+        "profile.uploadPolicy.blockedExtensions",
+        "profile.uploadPolicy.allowedMimeTypes",
+        "profile.uploadPolicy.blockedMimeTypes",
+        "profile.uploadPolicy.allowRelativePaths",
+        "profile.uploadPolicy.encryptionPolicy",
+        "profile.uploadPolicy.integrityPolicy",
+        "canDisableIntegrity",
+        "profile.uploadPolicy.requiredIntegrityMode",
+        "profile.uploadPolicy.zipEnabled",
+        "profile.uploadPolicy.maxZipSourceFiles",
+        "profile.sharingPolicy.allowUnlimitedDownloads",
+        "profile.uploadPolicy.maxFileNameLength",
+        "profile.uploadPolicy.maxRelativePathDepth"
+      ]
+    },
+    {
+      "id": "profile.sharingPolicy",
+      "tabId": "profile.sharing",
+      "order": 20,
+      "label": {
+        "fr": "Politique de partage"
+      },
+      "description": {
+        "fr": "Règles de partage et de téléchargement pour les comptes de ce profil."
+      },
+      "parameters": [
+        "profile.sharingPolicy.publicLinkFormat",
+        "profile.sharingPolicy.downloadSessionTtlMinutes",
+        "profile.sharingPolicy.allowEmailVerification",
+        "profile.sharingPolicy.allowLinkEmails"
+      ]
+    },
+    {
+      "id": "profile.creditPolicy",
+      "tabId": "profile.credits",
+      "order": 20,
+      "label": {
+        "fr": "Politique de crédits"
+      },
+      "description": {
+        "fr": "Règles de gestion des crédits pour les comptes de ce profil."
+      },
+      "parameters": [
+        "profile.creditAutomation.allowLimitRequests",
+        "profile.creditAutomation.alertEnabled",
+        "profile.creditAutomation.alertThresholdsPercent"
+      ]
+    },
+    {
+      "id": "profile.customization",
+      "tabId": "profile.customization",
+      "order": 10,
+      "label": {
+        "fr": "Compte et notifications"
+      },
+      "description": {
+        "fr": "Options de mot de passe, changement de fuseau horaire et préférences de notification du compte."
+      },
+      "parameters": [
+        "profile.userCustomization.allowNotificationPreferences",
+        "profile.userCustomization.allowTimezoneChange",
+        "profile.userCustomization.allowedThemes",
+        "profile.featureFlags.passwordManagementEnabled"
+      ]
+    },
+    {
+      "id": "profile.receiving",
+      "tabId": "profile.sharing",
+      "order": 19,
+      "label": {
+        "fr": "Réception et liens invités"
+      },
+      "description": {
+        "fr": "Qui peut demander des fichiers ou prêter un envoi, et combien de liens restent ouverts."
+      },
+      "parameters": [
+        "canCreateFileRequests",
+        "maxActiveFileRequests",
+        "canCreateGuestPasses",
+        "maxActiveGuestPasses"
+      ]
+    },
+    {
+      "id": "admin.operations.features",
+      "tabId": "admin.operations",
+      "order": 15,
+      "label": {
+        "fr": "Fonctions ouvertes"
+      },
+      "description": {
+        "fr": "Coupe une fonction pour tout le monde, sans fermer le service."
+      },
+      "parameters": [
+        "features.uploadsEnabled",
+        "features.transfersEnabled",
+        "features.publicDownloadsEnabled",
+        "features.fileRequestsEnabled",
+        "features.publicFileRequestSubmissionsEnabled",
+        "features.guestPassesEnabled",
+        "features.publicGuestPassClaimsEnabled"
+      ]
+    }
+  ],
+  "parameters": [
+    {
+      "id": "branding.appName",
+      "scope": "admin",
+      "groupId": "admin.identity.identity",
+      "section": "identity",
+      "sourceGroupId": "identity",
+      "path": "branding.appName",
+      "type": "string",
+      "component": "generic",
+      "text": {
+        "fr": {
+          "title": "Nom de l’application",
+          "description": "Nom public de l’application affiché dans l’en-tête, les e-mails et les métadonnées de la plateforme.",
+          "tooltip": "Exemple : 'S3aled Vault' ou 'Partage Fichiers Entreprise'."
+        }
+      }
+    },
+    {
+      "id": "branding.defaultTheme",
+      "scope": "admin",
+      "groupId": "admin.identity.identity",
+      "section": "identity",
+      "sourceGroupId": "identity",
+      "path": "branding.defaultTheme",
+      "type": "theme",
+      "component": "palette",
+      "text": {
+        "fr": {
+          "title": "Thème par défaut",
+          "description": "Thème graphique appliqué par défaut aux nouveaux utilisateurs et aux visiteurs anonymes.",
+          "tooltip": "Choix possibles : Herbier (nature), Brume (sombre neutre), Pêche (chaleureux), Lilas (moderne)."
+        }
+      }
+    },
+    {
+      "id": "branding.logo",
+      "scope": "admin",
+      "groupId": "admin.identity.identity",
+      "section": "identity",
+      "sourceGroupId": "identity",
+      "path": "branding.logoMode",
+      "type": "asset",
+      "component": "asset-picker",
+      "text": {
+        "fr": {
+          "title": "Logo",
+          "description": "Image du logo d’entreprise affichée dans la barre de navigation et sur les pages publiques.",
+          "tooltip": "Formats recommandés : SVG ou PNG avec fond transparent (hauteur max 48px)."
+        }
+      }
+    },
+    {
+      "id": "branding.favicon",
+      "scope": "admin",
+      "groupId": "admin.identity.identity",
+      "section": "identity",
+      "sourceGroupId": "identity",
+      "path": "branding.faviconMode",
+      "type": "asset",
+      "component": "asset-picker",
+      "text": {
+        "fr": {
+          "title": "Favicon",
+          "description": "Icône de favori affichée dans les onglets des navigateurs web.",
+          "tooltip": "Formats recommandés : ICO, PNG 32x32 ou SVG."
+        }
+      }
+    },
+    {
+      "id": "pwa.enabled",
+      "scope": "admin",
+      "groupId": "admin.identity.identity",
+      "section": "identity",
+      "sourceGroupId": "identity",
+      "path": "pwa.enabled",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Support PWA",
+          "description": "Active le support de l’application Web progressive (PWA) installable sur appareil mobile ou ordinateur.",
+          "tooltip": "Permet l’installation directe sur l’écran d’accueil sans passer par un store d’applications."
+        }
+      }
+    },
+    {
+      "id": "pwa.manifest",
+      "scope": "admin",
+      "groupId": "admin.identity.pwa",
+      "section": "identity",
+      "sourceGroupId": "pwa",
+      "path": "pwa",
+      "type": "object",
+      "component": "pwa",
+      "text": {
+        "fr": {
+          "title": "Manifest PWA",
+          "description": "Configuration avancée du fichier manifest PWA (nom court, couleurs de thème, icônes d’installation).",
+          "tooltip": "Contrôle la présentation lors du lancement en mode autonome."
+        }
+      }
+    },
+    {
+      "id": "smtp.enabled",
+      "scope": "admin",
+      "groupId": "admin.communications.communications",
+      "section": "communications",
+      "sourceGroupId": "communications",
+      "path": "smtp.enabled",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Envoi d’e-mails",
+          "description": "Active ou désactive le service d’envoi d’e-mails (réinitialisation de mots de passe, notifications).",
+          "tooltip": "Nécessite la configuration valide d’un serveur SMTP ci-dessous."
+        }
+      }
+    },
+    {
+      "id": "smtp.connection",
+      "scope": "admin",
+      "groupId": "admin.communications.smtp",
+      "section": "communications",
+      "sourceGroupId": "smtp",
+      "path": "smtp",
+      "type": "object",
+      "component": "smtp",
+      "text": {
+        "fr": {
+          "title": "Connexion SMTP",
+          "description": "Paramètres de connexion au serveur de messagerie SMTP (hôte, port, identifiants, sécurité).",
+          "tooltip": "Exemples d’hôtes : smtp.gmail.com (port 587 TLS), mail.entreprise.com (port 465 SSL)."
+        }
+      }
+    },
+    {
+      "id": "smtp.sender",
+      "scope": "admin",
+      "groupId": "admin.communications.communications",
+      "section": "communications",
+      "sourceGroupId": "communications",
+      "path": "smtp.fromEmail",
+      "type": "email",
+      "text": {
+        "fr": {
+          "title": "Adresse d’expédition",
+          "description": "Adresse e-mail utilisée comme expéditeur des notifications.",
+          "tooltip": "Utilisez une adresse de votre domaine authentifiée (SPF/DKIM) pour éviter les spams."
+        }
+      }
+    },
+    {
+      "id": "retention.shareDetailsDays",
+      "scope": "admin",
+      "groupId": "admin.operations.operations",
+      "section": "operations",
+      "sourceGroupId": "operations",
+      "path": "retention.transferFullDetailRetentionDays",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Oubli des détails d’un partage",
+          "description": "Jours après la fin d’un partage avant d’effacer noms de fichiers et métadonnées.",
+          "tooltip": "Seuls le coût et les volumes restent, pour la facturation et les statistiques."
+        }
+      }
+    },
+    {
+      "id": "retention.shareHistoryDays",
+      "scope": "admin",
+      "groupId": "admin.operations.operations",
+      "section": "operations",
+      "sourceGroupId": "operations",
+      "path": "retention.transferCostHistoryRetentionDays",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Suppression de l’historique",
+          "description": "Jours après l’oubli des détails avant de supprimer totalement la trace du partage.",
+          "tooltip": "Au-delà, le partage disparaît aussi des statistiques de coût."
+        }
+      }
+    },
+    {
+      "id": "retention.receivedFilesGrace",
+      "scope": "admin",
+      "groupId": "admin.operations.operations",
+      "section": "operations",
+      "sourceGroupId": "operations",
+      "path": "retention.receivedFilesGraceDays",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Fichiers reçus après la fin d’une demande",
+          "description": "Jours pendant lesquels les fichiers reçus restent téléchargeables une fois la demande expirée.",
+          "tooltip": "Ce délai compte dans le coût de stockage de la demande. Il est fixé à la création : le changer ne touche pas les demandes existantes. 0 : suppression dès l’expiration."
+        }
+      }
+    },
+    {
+      "id": "retention.closedLinks",
+      "scope": "admin",
+      "groupId": "admin.operations.operations",
+      "section": "operations",
+      "sourceGroupId": "operations",
+      "path": "retention.closedLinkRetentionDays",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Liens de réception terminés",
+          "description": "Jours pendant lesquels une demande expirée ou un lien invité utilisé, révoqué ou expiré reste dans la liste.",
+          "tooltip": "Ensuite le lien est supprimé, avec les noms et adresses e-mail des expéditeurs. Une demande supprimée par son propriétaire part au nettoyage suivant."
+        }
+      }
+    },
+    {
+      "id": "retention.technicalRecords",
+      "scope": "admin",
+      "groupId": "admin.operations.operations",
+      "section": "operations",
+      "sourceGroupId": "operations",
+      "path": "retention.technicalRecordRetentionDays",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Données techniques",
+          "description": "Jours de conservation des sessions fermées, envois terminés, devis, réservations closes et e-mails envoyés.",
+          "tooltip": "Ces données ne sont visibles nulle part. Ce qui sert au coût d’un partage est gardé aussi longtemps que son détail."
+        }
+      }
+    },
+    {
+      "id": "security.sessions",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security",
+      "type": "object",
+      "text": {
+        "fr": {
+          "title": "Sessions et accès",
+          "description": "Durée de vie des sessions connectées et des liens temporaires.",
+          "tooltip": "Une session plus courte réduit le risque en cas d’appareil partagé, au prix de reconnexions plus fréquentes."
+        }
+      }
+    },
+    {
+      "id": "uploadPolicy.files",
+      "scope": "admin",
+      "groupId": "admin.transfers.transfers",
+      "section": "transfers",
+      "sourceGroupId": "transfers",
+      "path": "uploadPolicy",
+      "type": "object",
+      "text": {
+        "fr": {
+          "title": "Fichiers et arborescences",
+          "description": "Noms, dossiers et types de fichiers acceptés.",
+          "tooltip": "Ces règles sont vérifiées dans le navigateur puis à nouveau par le serveur."
+        }
+      }
+    },
+    {
+      "id": "uploadPolicy.processing",
+      "scope": "admin",
+      "groupId": "admin.transfers.transfers",
+      "section": "transfers",
+      "sourceGroupId": "transfers",
+      "path": "uploadPolicy",
+      "type": "object",
+      "text": {
+        "fr": {
+          "title": "ZIP, chiffrement et intégrité",
+          "description": "Traitements appliqués dans le navigateur avant l’envoi.",
+          "tooltip": "Ils consomment du temps et de la mémoire sur l’appareil de l’utilisateur."
+        }
+      }
+    },
+    {
+      "id": "sharingPolicy.downloads",
+      "scope": "admin",
+      "groupId": "admin.transfers.transfers",
+      "section": "transfers",
+      "sourceGroupId": "transfers",
+      "path": "sharingPolicy",
+      "type": "object",
+      "text": {
+        "fr": {
+          "title": "Téléchargements",
+          "description": "Limites et durée des sessions de téléchargement public.",
+          "tooltip": "Chaque ouverture de téléchargement est comptée et facturée une seule fois."
+        }
+      }
+    },
+    {
+      "id": "sharingPolicy.links",
+      "scope": "admin",
+      "groupId": "admin.transfers.transfers",
+      "section": "transfers",
+      "sourceGroupId": "transfers",
+      "path": "sharingPolicy",
+      "type": "object",
+      "text": {
+        "fr": {
+          "title": "Modification des liens",
+          "description": "Ce qu’un propriétaire peut changer après la création d’un lien.",
+          "tooltip": "Renouveler un lien invalide l’ancienne adresse."
+        }
+      }
+    },
+    {
+      "id": "creditCatalog.display",
+      "scope": "admin",
+      "groupId": "admin.billing.billing",
+      "section": "billing",
+      "sourceGroupId": "billing",
+      "path": "creditCatalog.displayMode",
+      "type": "select",
+      "text": {
+        "fr": {
+          "title": "Mode d'affichage",
+          "description": "Choisissez comment les montants apparaissent dans l'application.",
+          "tooltip": "• Jetons : montants dans une unité personnalisée.\n• Devise : montants en euros, dollars…\n• Masqué : aucun montant n’est affiché."
+        }
+      },
+      "options": [
+        {
+          "value": "TOKENS",
+          "label": {
+            "fr": "Jetons (unité personnalisée)"
+          }
+        },
+        {
+          "value": "CURRENCY",
+          "label": {
+            "fr": "Devise (EUR, USD…)"
+          }
+        },
+        {
+          "value": "HIDDEN",
+          "label": {
+            "fr": "Masqué (aucun montant affiché)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "creditCatalog.currency",
+      "scope": "admin",
+      "groupId": "admin.billing.billing",
+      "section": "billing",
+      "sourceGroupId": "billing",
+      "path": "creditCatalog.currency",
+      "type": "select",
+      "text": {
+        "fr": {
+          "title": "Devise",
+          "description": "La devise dans laquelle tous les prix sont saisis et calculés.",
+          "tooltip": "Les prix ci-dessous sont toujours dans cette devise, même quand les montants sont affichés en jetons ou masqués. Changer de devise ne convertit pas les prix déjà saisis."
+        }
+      },
+      "options": [
+        {
+          "value": "EUR",
+          "label": {
+            "fr": "Euro (€) · EUR"
+          }
+        },
+        {
+          "value": "USD",
+          "label": {
+            "fr": "Dollar américain ($) · USD"
+          }
+        },
+        {
+          "value": "GBP",
+          "label": {
+            "fr": "Livre sterling (£) · GBP"
+          }
+        },
+        {
+          "value": "CHF",
+          "label": {
+            "fr": "Franc suisse (CHF) · CHF"
+          }
+        },
+        {
+          "value": "CAD",
+          "label": {
+            "fr": "Dollar canadien ($ CA) · CAD"
+          }
+        },
+        {
+          "value": "AUD",
+          "label": {
+            "fr": "Dollar australien ($ AU) · AUD"
+          }
+        },
+        {
+          "value": "JPY",
+          "label": {
+            "fr": "Yen (¥) · JPY"
+          }
+        },
+        {
+          "value": "SEK",
+          "label": {
+            "fr": "Couronne suédoise (kr) · SEK"
+          }
+        },
+        {
+          "value": "NOK",
+          "label": {
+            "fr": "Couronne norvégienne (kr) · NOK"
+          }
+        },
+        {
+          "value": "DKK",
+          "label": {
+            "fr": "Couronne danoise (kr) · DKK"
+          }
+        },
+        {
+          "value": "PLN",
+          "label": {
+            "fr": "Złoty (zł) · PLN"
+          }
+        },
+        {
+          "value": "CZK",
+          "label": {
+            "fr": "Couronne tchèque (Kč) · CZK"
+          }
+        },
+        {
+          "value": "XOF",
+          "label": {
+            "fr": "Franc CFA (F CFA) · XOF"
+          }
+        },
+        {
+          "value": "MAD",
+          "label": {
+            "fr": "Dirham marocain (DH) · MAD"
+          }
+        }
+      ]
+    },
+    {
+      "id": "interfacePolicy.navigation",
+      "scope": "admin",
+      "groupId": "admin.interface.interface",
+      "section": "interface",
+      "sourceGroupId": "interface",
+      "path": "interfacePolicy.navigation",
+      "type": "navigation",
+      "component": "navigation",
+      "text": {
+        "fr": {
+          "title": "Navigation",
+          "description": "Ordre et visibilité des entrées du menu principal.",
+          "tooltip": "Une entrée masquée reste accessible par son adresse si le profil y a droit."
+        }
+      }
+    },
+    {
+      "id": "interfacePolicy.pickers.drop",
+      "scope": "admin",
+      "groupId": "admin.interface.interface",
+      "section": "interface",
+      "sourceGroupId": "interface",
+      "path": "interfacePolicy.allowDragAndDrop",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Glisser-déposer",
+          "description": "Autorise le dépôt de fichiers par glisser-déposer sur la page d’envoi.",
+          "tooltip": "Le bouton « Choisir des fichiers » reste toujours disponible."
+        }
+      }
+    },
+    {
+      "id": "interfacePolicy.pickers.clipboard",
+      "scope": "admin",
+      "groupId": "admin.interface.interface",
+      "section": "interface",
+      "sourceGroupId": "interface",
+      "path": "interfacePolicy.allowClipboardPaste",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Coller depuis le presse-papiers",
+          "description": "Autorise l’ajout de fichiers ou captures avec Ctrl/⌘ + V.",
+          "tooltip": "Pratique pour les captures d’écran ; sans effet sur mobile."
+        }
+      }
+    },
+    {
+      "id": "uploadPolicy.fileFilterMode",
+      "scope": "admin",
+      "groupId": "admin.transfers.transfers",
+      "section": "transfers",
+      "sourceGroupId": "transfers",
+      "path": "uploadPolicy.fileFilterMode",
+      "type": "select",
+      "text": {
+        "fr": {
+          "title": "Mode de filtrage des fichiers",
+          "description": "Mode de filtrage des fichiers téléversés par l’application.",
+          "tooltip": "• Aucun filtrage : tous les fichiers sont acceptés.\n• Autoriser uniquement la liste : seules les extensions et types MIME listés passent.\n• Bloquer uniquement la liste : les extensions et types MIME listés sont refusés."
+        }
+      },
+      "options": [
+        {
+          "value": "DISABLED",
+          "label": {
+            "fr": "Aucun filtrage"
+          }
+        },
+        {
+          "value": "ALLOW",
+          "label": {
+            "fr": "Autoriser uniquement la liste"
+          }
+        },
+        {
+          "value": "BLOCK",
+          "label": {
+            "fr": "Bloquer uniquement la liste"
+          }
+        }
+      ]
+    },
+    {
+      "id": "uploadPolicy.allowedExtensions",
+      "scope": "admin",
+      "groupId": "admin.transfers.transfers",
+      "section": "transfers",
+      "sourceGroupId": "transfers",
+      "path": "uploadPolicy.allowedExtensions",
+      "type": "list",
+      "text": {
+        "fr": {
+          "title": "Extensions autorisées",
+          "description": "Extensions acceptées quand le filtrage est sur « Autoriser uniquement la liste ».",
+          "tooltip": "Exemple : ['.pdf', '.docx', '.png', '.zip']. Saisissez les extensions séparées par des virgules."
+        }
+      }
+    },
+    {
+      "id": "uploadPolicy.blockedExtensions",
+      "scope": "admin",
+      "groupId": "admin.transfers.transfers",
+      "section": "transfers",
+      "sourceGroupId": "transfers",
+      "path": "uploadPolicy.blockedExtensions",
+      "type": "list",
+      "text": {
+        "fr": {
+          "title": "Extensions bloquées",
+          "description": "Extensions refusées quand le filtrage est sur « Bloquer uniquement la liste ».",
+          "tooltip": "Exemple : ['.exe', '.bat', '.cmd', '.scr', '.msi', '.sh', '.vbs'] pour des raisons de sécurité."
+        }
+      }
+    },
+    {
+      "id": "uploadPolicy.allowedMimeTypes",
+      "scope": "admin",
+      "groupId": "admin.transfers.transfers",
+      "section": "transfers",
+      "sourceGroupId": "transfers",
+      "path": "uploadPolicy.allowedMimeTypes",
+      "type": "list",
+      "text": {
+        "fr": {
+          "title": "Types MIME autorisés",
+          "description": "Types MIME acceptés quand le filtrage est sur « Autoriser uniquement la liste ».",
+          "tooltip": "Exemple : ['application/pdf', 'image/png', 'image/jpeg']. Prise en charge des jokers (ex: 'image/*')."
+        }
+      }
+    },
+    {
+      "id": "uploadPolicy.blockedMimeTypes",
+      "scope": "admin",
+      "groupId": "admin.transfers.transfers",
+      "section": "transfers",
+      "sourceGroupId": "transfers",
+      "path": "uploadPolicy.blockedMimeTypes",
+      "type": "list",
+      "text": {
+        "fr": {
+          "title": "Types MIME bloqués",
+          "description": "Types MIME refusés quand le filtrage est sur « Bloquer uniquement la liste ».",
+          "tooltip": "Exemple : ['application/x-msdownload', 'application/x-dosexec']."
+        }
+      }
+    },
+    {
+      "id": "uploadPolicy.allowRelativePaths",
+      "scope": "admin",
+      "groupId": "admin.transfers.transfers",
+      "section": "transfers",
+      "sourceGroupId": "transfers",
+      "path": "uploadPolicy.allowRelativePaths",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Arborescences",
+          "description": "Autorise les utilisateurs à conserver la structure des dossiers lors du téléversement.",
+          "tooltip": "Si activé, l’arborescence des sous-dossiers est préservée dans l’envoi."
+        }
+      }
+    },
+    {
+      "id": "uploadPolicy.encryptionPolicy",
+      "scope": "admin",
+      "groupId": "admin.transfers.transfers",
+      "section": "transfers",
+      "sourceGroupId": "transfers",
+      "path": "uploadPolicy.encryptionPolicy",
+      "type": "select",
+      "text": {
+        "fr": {
+          "title": "Politique de chiffrement local",
+          "description": "Politique de chiffrement côté client (AES-256-GCM) avant envoi des fichiers.",
+          "tooltip": "• Activé : chacun choisit de chiffrer ou non ses fichiers.\n• Obligatoire : chaque envoi est chiffré dans le navigateur avant de partir.\n• Désactivé : le chiffrement n’est pas proposé."
+        }
+      },
+      "options": [
+        {
+          "value": "FORBIDDEN",
+          "label": {
+            "fr": "Désactivé"
+          }
+        },
+        {
+          "value": "ALLOWED",
+          "label": {
+            "fr": "Activé"
+          }
+        },
+        {
+          "value": "REQUIRED",
+          "label": {
+            "fr": "Obligatoire"
+          }
+        }
+      ]
+    },
+    {
+      "id": "uploadPolicy.integrityPolicy",
+      "scope": "admin",
+      "groupId": "admin.transfers.transfers",
+      "section": "transfers",
+      "sourceGroupId": "transfers",
+      "path": "uploadPolicy.integrityPolicy",
+      "type": "select",
+      "text": {
+        "fr": {
+          "title": "Politique de contrôle d'intégrité",
+          "description": "Politique de vérification d’intégrité des données téléversées.",
+          "tooltip": "• Activé : le contrôle d’intégrité est facultatif.\n• Obligatoire : une empreinte est toujours calculée puis vérifiée.\n• Désactivé : aucune vérification d’intégrité."
+        }
+      },
+      "options": [
+        {
+          "value": "FORBIDDEN",
+          "label": {
+            "fr": "Désactivé"
+          }
+        },
+        {
+          "value": "ALLOWED",
+          "label": {
+            "fr": "Activé"
+          }
+        },
+        {
+          "value": "REQUIRED",
+          "label": {
+            "fr": "Obligatoire"
+          }
+        }
+      ]
+    },
+    {
+      "id": "uploadPolicy.requiredIntegrityMode",
+      "scope": "admin",
+      "groupId": "admin.transfers.transfers",
+      "section": "transfers",
+      "sourceGroupId": "transfers",
+      "path": "uploadPolicy.requiredIntegrityMode",
+      "type": "select|null",
+      "nullable": true,
+      "text": {
+        "fr": {
+          "title": "Algorithme d'intégrité imposé",
+          "description": "Algorithme d’intégrité requis lorsque la politique exige un contrôle d’intégrité.",
+          "tooltip": "• SHA256 : sécurité cryptographique maximale (SHA-256 complet).\n• CRC32C : contrôle ultra-rapide optimisé pour le haut débit.\n• Aucune sélection : laisse le choix de l’algorithme à l’utilisateur."
+        }
+      },
+      "options": [
+        {
+          "value": "",
+          "label": {
+            "fr": "Selon le choix"
+          }
+        },
+        {
+          "value": "sha256",
+          "label": {
+            "fr": "SHA-256"
+          }
+        },
+        {
+          "value": "crc32c",
+          "label": {
+            "fr": "CRC32C"
+          }
+        }
+      ]
+    },
+    {
+      "id": "uploadPolicy.zipEnabled",
+      "scope": "admin",
+      "groupId": "admin.transfers.transfers",
+      "section": "transfers",
+      "sourceGroupId": "transfers",
+      "path": "uploadPolicy.zipEnabled",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Forcer le ZIP",
+          "description": "Exige que tous les fichiers d’un transfert soient automatiquement regroupés dans une archive ZIP unique.",
+          "tooltip": "• Activé : l’ensemble des fichiers est automatiquement compressé en un fichier .zip avant envoi.\n• Désactivé : les fichiers sont téléversés individuellement."
+        }
+      }
+    },
+    {
+      "id": "uploadPolicy.maxZipSourceFiles",
+      "scope": "admin",
+      "groupId": "admin.transfers.transfers",
+      "section": "transfers",
+      "sourceGroupId": "transfers",
+      "path": "uploadPolicy.maxZipSourceFiles",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Fichiers maximum dans un ZIP",
+          "description": "Nombre maximal de fichiers pouvant être inclus au sein d’une même archive ZIP.",
+          "tooltip": "Exemple : 10000 fichiers max par archive ZIP. Limite les ressources mémoire utilisées par le navigateur."
+        }
+      }
+    },
+    {
+      "id": "sharingPolicy.allowUnlimitedDownloads",
+      "scope": "admin",
+      "groupId": "admin.transfers.transfers",
+      "section": "transfers",
+      "sourceGroupId": "transfers",
+      "path": "sharingPolicy.allowUnlimitedDownloads",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Téléchargements illimités",
+          "description": "Autorise la création de liens de partage sans limite du nombre de téléchargements.",
+          "tooltip": "Si désactivé, tout lien de partage doit impérativement définir un nombre maximal de téléchargements."
+        }
+      }
+    },
+    {
+      "id": "security.sessionTtlHours",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.sessionTtlHours",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Durée maximale de session",
+          "description": "Durée de vie maximale d’une session utilisateur authentifiée (en heures).",
+          "tooltip": "Exemple : 720 heures (30 jours). Après cette durée, l’utilisateur doit se re-connecter."
+        }
+      }
+    },
+    {
+      "id": "security.idleSessionTtlMinutes",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.idleSessionTtlMinutes",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Inactivité maximale",
+          "description": "Délai d’inactivité après lequel une session est automatiquement fermée (en minutes).",
+          "tooltip": "Exemple : 1440 minutes (24 heures d’inactivité sans action de l’utilisateur)."
+        }
+      }
+    },
+    {
+      "id": "security.maxActiveSessionsPerUser",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.maxActiveSessionsPerUser",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Sessions par utilisateur",
+          "description": "Nombre maximal de sessions actives simultanées autorisées pour un même compte utilisateur.",
+          "tooltip": "Exemple : 5 sessions simultanées (ordinateur bureau, mobile, tablette, etc.)."
+        }
+      }
+    },
+    {
+      "id": "security.passwordPolicy",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security",
+      "type": "object",
+      "text": {
+        "fr": {
+          "title": "Politique des mots de passe",
+          "description": "Règles de création et de renouvellement des mots de passe.",
+          "tooltip": "S’applique aux nouveaux mots de passe ; les mots de passe existants restent valides jusqu’au prochain changement."
+        }
+      }
+    },
+    {
+      "id": "retention.orphanCleanup",
+      "scope": "admin",
+      "groupId": "admin.operations.operations",
+      "section": "operations",
+      "sourceGroupId": "operations",
+      "path": "retention.orphanCleanupEnabled",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Nettoyage des orphelins",
+          "description": "Supprime les objets du stockage qui ne correspondent plus à aucun fichier.",
+          "tooltip": "Récupère l’espace laissé par des envois interrompus ou annulés."
+        }
+      }
+    },
+    {
+      "id": "retention.orphanScanInterval",
+      "scope": "admin",
+      "groupId": "admin.operations.operations",
+      "section": "operations",
+      "sourceGroupId": "operations",
+      "path": "retention.orphanScanIntervalMinutes",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Fréquence du nettoyage",
+          "description": "Intervalle, en minutes, entre deux recherches d’objets orphelins.",
+          "tooltip": "Une recherche parcourt le bucket : évitez des valeurs trop basses sur de gros volumes."
+        }
+      }
+    },
+    {
+      "id": "defaultTransferLimits",
+      "scope": "admin",
+      "groupId": "admin.profiles.profiles",
+      "section": "profiles",
+      "sourceGroupId": "profiles",
+      "path": "defaultTransferLimits",
+      "type": "limits",
+      "text": {
+        "fr": {
+          "title": "Valeurs par défaut des profils",
+          "description": "Limites appliquées à un profil tant qu’il ne les personnalise pas.",
+          "tooltip": "Ne peuvent pas dépasser les plafonds globaux."
+        }
+      }
+    },
+    {
+      "id": "features.passwordManagementEnabled",
+      "scope": "admin",
+      "groupId": "admin.interface.customization",
+      "section": "customization",
+      "sourceGroupId": "features",
+      "path": "featureFlags.passwordManagementEnabled",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Gestion du mot de passe",
+          "description": "Autorise le changement de mot de passe depuis l’espace personnel et la réinitialisation par e-mail.",
+          "tooltip": "• Activé : autorise les utilisateurs à modifier leur mot de passe depuis leur compte personnel et à demander une réinitialisation par e-mail.\n• Désactivé : verrouille toute modification ou réinitialisation de mot de passe."
+        }
+      }
+    },
+    {
+      "id": "uploadPolicy.maxFileNameLength",
+      "scope": "admin",
+      "groupId": "admin.transfers.uploadPolicy",
+      "section": "transfers",
+      "sourceGroupId": "uploadPolicy",
+      "path": "uploadPolicy.maxFileNameLength",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Longueur maximale du nom de fichier",
+          "description": "Longueur maximale du nom de fichier (en nombre de caractères).",
+          "tooltip": "Valeur standard : 255 caractères. Limite minimale : 16, maximale : 1024."
+        }
+      }
+    },
+    {
+      "id": "uploadPolicy.maxRelativePathDepth",
+      "scope": "admin",
+      "groupId": "admin.transfers.uploadPolicy",
+      "section": "transfers",
+      "sourceGroupId": "uploadPolicy",
+      "path": "uploadPolicy.maxRelativePathDepth",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Profondeur maximale des dossiers",
+          "description": "Profondeur maximale des sous-dossiers lors du dépôt d’une arborescence de répertoires.",
+          "tooltip": "Exemple : 32 niveaux de sous-dossiers. Évite les récursions abusives ou infinies."
+        }
+      }
+    },
+    {
+      "id": "sharingPolicy.publicLinkFormat",
+      "scope": "admin",
+      "groupId": "admin.transfers.sharingPolicy",
+      "section": "transfers",
+      "sourceGroupId": "sharingPolicy",
+      "path": "sharingPolicy.publicLinkFormat",
+      "type": "select",
+      "text": {
+        "fr": {
+          "title": "Forme des liens",
+          "description": "Comment s’écrit la partie personnalisée des nouveaux liens (partages, demandes, liens invités).",
+          "tooltip": "• Mots : cinq mots lisibles, faciles à dicter.\n• Code court : 12 lettres et chiffres par groupes de quatre, sans caractères qui se confondent (0/o, 1/l).\nLes deux sont aussi difficiles à deviner. Les liens déjà créés ne changent pas."
+        }
+      },
+      "options": [
+        {
+          "value": "WORDS",
+          "label": {
+            "fr": "Mots (lune-cadre-orage-velours-pilote)"
+          }
+        },
+        {
+          "value": "CODE",
+          "label": {
+            "fr": "Code court (k7m2-x9qa-3fhp)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sharingPolicy.allowEmailVerification",
+      "scope": "admin",
+      "groupId": "admin.transfers.sharingPolicy",
+      "section": "transfers",
+      "sourceGroupId": "sharingPolicy",
+      "path": "sharingPolicy.allowEmailVerification",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Réserver un lien à des adresses e-mail",
+          "description": "Permet de réserver une demande de fichiers ou un lien invité à des adresses choisies.",
+          "tooltip": "La personne reçoit un code à 6 chiffres sur son adresse avant d’ouvrir le lien. Demande un service d’e-mail actif ; sans lui, l’option n’est pas proposée."
+        }
+      }
+    },
+    {
+      "id": "sharingPolicy.allowLinkEmails",
+      "scope": "admin",
+      "groupId": "admin.transfers.sharingPolicy",
+      "section": "transfers",
+      "sourceGroupId": "sharingPolicy",
+      "path": "sharingPolicy.allowLinkEmails",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Envoyer un lien par e-mail",
+          "description": "Permet à l’application d’envoyer elle-même un partage, une demande de fichiers ou un lien invité à ses destinataires, et les accusés de réception.",
+          "tooltip": "Jusqu’à 20 adresses par lien et 100 e-mails par compte et par jour. Demande un service d’e-mail actif ; sans lui, l’option n’est pas proposée."
+        }
+      }
+    },
+    {
+      "id": "sharingPolicy.downloadSessionTtlMinutes",
+      "scope": "admin",
+      "groupId": "admin.transfers.sharingPolicy",
+      "section": "transfers",
+      "sourceGroupId": "sharingPolicy",
+      "path": "sharingPolicy.downloadSessionTtlMinutes",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Durée d’une session de téléchargement",
+          "description": "Durée de validité d’un jeton de session de téléchargement public (en minutes).",
+          "tooltip": "Exemple : 60 minutes (1 heure). Une fois ce délai écoulé, le téléchargement doit être réinitialisé."
+        }
+      }
+    },
+    {
+      "id": "creditCatalog.allowLimitRequests",
+      "scope": "admin",
+      "groupId": "admin.billing.creditCatalog",
+      "section": "billing",
+      "sourceGroupId": "creditCatalog",
+      "path": "creditAutomation.allowLimitRequests",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Demandes d'augmentation de limite autorisées",
+          "description": "Autorise les membres du profil à soumettre des demandes d'augmentation de leurs limites.",
+          "tooltip": "Autorise les membres du profil à soumettre des demandes d'augmentation de leurs limites."
+        }
+      }
+    },
+    {
+      "id": "creditCatalog.alertEnabled",
+      "scope": "admin",
+      "groupId": "admin.billing.creditCatalog",
+      "section": "billing",
+      "sourceGroupId": "creditCatalog",
+      "path": "creditAutomation.alertEnabled",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Alertes de crédit activées",
+          "description": "Envoie une notification lorsque le solde de crédits passe sous un seuil configuré.",
+          "tooltip": "Envoie une notification lorsque le solde de crédits passe sous un seuil configuré."
+        }
+      }
+    },
+    {
+      "id": "creditCatalog.alertThresholdsPercent",
+      "scope": "admin",
+      "groupId": "admin.billing.creditCatalog",
+      "section": "billing",
+      "sourceGroupId": "creditCatalog",
+      "path": "creditAutomation.alertThresholdsPercent",
+      "type": "list",
+      "text": {
+        "fr": {
+          "title": "Seuils d'alerte (en %)",
+          "description": "Liste de pourcentages du quota mensuel déclenchant chacun une alerte (ex. : 50, 80, 100).",
+          "tooltip": "Liste de pourcentages du quota mensuel déclenchant chacun une alerte (ex. : 50, 80, 100)."
+        }
+      }
+    },
+    {
+      "id": "creditCatalog.classAOperationsPerMillionMicros",
+      "scope": "admin",
+      "groupId": "admin.billing.creditCatalog",
+      "section": "billing",
+      "sourceGroupId": "creditCatalog",
+      "path": "creditCatalog.classAOperationsPerMillionMicros",
+      "type": "money",
+      "text": {
+        "fr": {
+          "title": "Opérations d’écriture (par million)",
+          "description": "Coût de 1 million d’opérations de classe A (PUT, multipart) chez le fournisseur S3.",
+          "tooltip": "Un envoi multipart compte une opération par partie, plus deux."
+        }
+      }
+    },
+    {
+      "id": "creditCatalog.classBOperationsPerMillionMicros",
+      "scope": "admin",
+      "groupId": "admin.billing.creditCatalog",
+      "section": "billing",
+      "sourceGroupId": "creditCatalog",
+      "path": "creditCatalog.classBOperationsPerMillionMicros",
+      "type": "money",
+      "text": {
+        "fr": {
+          "title": "Opérations de lecture (par million)",
+          "description": "Coût de 1 million d’opérations de classe B (GET).",
+          "tooltip": "Chaque téléchargement d’un fichier compte une opération."
+        }
+      }
+    },
+    {
+      "id": "creditCatalog.downloadDiscountTiers",
+      "scope": "admin",
+      "groupId": "admin.billing.creditCatalog",
+      "section": "billing",
+      "sourceGroupId": "creditCatalog",
+      "path": "creditCatalog.downloadDiscountTiers",
+      "type": "list",
+      "text": {
+        "fr": {
+          "title": "Remises par volume de téléchargement",
+          "description": "Réductions appliquées selon le nombre de téléchargements prévus.",
+          "tooltip": "Paliers croissants : par exemple 10 téléchargements et plus = −10 %."
+        }
+      }
+    },
+    {
+      "id": "creditCatalog.downloadGiBMicros",
+      "scope": "admin",
+      "groupId": "admin.billing.creditCatalog",
+      "section": "billing",
+      "sourceGroupId": "creditCatalog",
+      "path": "creditCatalog.downloadGiBMicros",
+      "type": "money",
+      "text": {
+        "fr": {
+          "title": "Téléchargement par Gio",
+          "description": "Coût de sortie de 1 Gio téléchargé.",
+          "tooltip": "Multiplié par le nombre de téléchargements prévus dans l’estimation."
+        }
+      }
+    },
+    {
+      "id": "creditCatalog.earlyDeletionRefundEnabled",
+      "scope": "admin",
+      "groupId": "admin.billing.creditCatalog",
+      "section": "billing",
+      "sourceGroupId": "creditCatalog",
+      "path": "creditCatalog.earlyDeletionRefundEnabled",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Remboursement en cas de suppression anticipée",
+          "description": "Rembourse la part de stockage non utilisée quand un partage est supprimé avant son échéance.",
+          "tooltip": "Le montant est calculé avec le taux et le minimum ci-dessous."
+        }
+      }
+    },
+    {
+      "id": "creditCatalog.earlyDeletionRefundRateBps",
+      "scope": "admin",
+      "groupId": "admin.billing.creditCatalog",
+      "section": "billing",
+      "sourceGroupId": "creditCatalog",
+      "path": "creditCatalog.earlyDeletionRefundRateBps",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Taux de remboursement",
+          "description": "Part du stockage restant remboursée, en points de base (10 000 = 100 %).",
+          "tooltip": "Exemple : 8 000 rembourse 80 % du stockage non consommé."
+        }
+      }
+    },
+    {
+      "id": "creditCatalog.fixedTransferMicros",
+      "scope": "admin",
+      "groupId": "admin.billing.creditCatalog",
+      "section": "billing",
+      "sourceGroupId": "creditCatalog",
+      "path": "creditCatalog.fixedTransferMicros",
+      "type": "money",
+      "text": {
+        "fr": {
+          "title": "Frais fixes par envoi",
+          "description": "Montant ajouté à chaque partage, quelle que soit sa taille.",
+          "tooltip": "Couvre les coûts de traitement indépendants du volume."
+        }
+      }
+    },
+    {
+      "id": "creditCatalog.minimumChargeMicros",
+      "scope": "admin",
+      "groupId": "admin.billing.creditCatalog",
+      "section": "billing",
+      "sourceGroupId": "creditCatalog",
+      "path": "creditCatalog.minimumChargeMicros",
+      "type": "money",
+      "text": {
+        "fr": {
+          "title": "Facturation minimale",
+          "description": "Montant plancher d’un partage.",
+          "tooltip": "Un petit fichier coûte au moins ce montant."
+        }
+      }
+    },
+    {
+      "id": "creditCatalog.minimumRefundMicros",
+      "scope": "admin",
+      "groupId": "admin.billing.creditCatalog",
+      "section": "billing",
+      "sourceGroupId": "creditCatalog",
+      "path": "creditCatalog.minimumRefundMicros",
+      "type": "money",
+      "text": {
+        "fr": {
+          "title": "Remboursement minimal",
+          "description": "En dessous de ce montant, aucun remboursement n’est émis.",
+          "tooltip": "Évite des micro-remboursements sans intérêt."
+        }
+      }
+    },
+    {
+      "id": "creditCatalog.microsPerToken",
+      "scope": "admin",
+      "groupId": "admin.billing.creditCatalog",
+      "section": "billing",
+      "sourceGroupId": "creditCatalog",
+      "path": "creditCatalog.microsPerToken",
+      "type": "money",
+      "text": {
+        "fr": {
+          "title": "Valeur d’un jeton",
+          "description": "Ce que vaut un jeton dans la devise choisie. Exemple : 0,01 € → 100 jetons pour 1 €.",
+          "tooltip": "Les prix restent saisis dans la devise ; les montants affichés sont simplement divisés par cette valeur."
+        }
+      }
+    },
+    {
+      "id": "creditCatalog.publicLinkUnlimitedReserveCount",
+      "scope": "admin",
+      "groupId": "admin.billing.creditCatalog",
+      "section": "billing",
+      "sourceGroupId": "creditCatalog",
+      "path": "creditCatalog.publicLinkUnlimitedReserveCount",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Réserve pour lien de dépôt illimité",
+          "description": "Nombre d’envois réservés d’avance pour un lien de dépôt sans limite d’utilisations.",
+          "tooltip": "Plus la valeur est haute, plus la réserve bloquée sur le solde est importante."
+        }
+      }
+    },
+    {
+      "id": "creditCatalog.storageGiBMonthMicros",
+      "scope": "admin",
+      "groupId": "admin.billing.creditCatalog",
+      "section": "billing",
+      "sourceGroupId": "creditCatalog",
+      "path": "creditCatalog.storageGiBMonthMicros",
+      "type": "money",
+      "text": {
+        "fr": {
+          "title": "Stockage par Gio et par mois",
+          "description": "Coût de conservation de 1 Gio pendant 30 jours.",
+          "tooltip": "Proratisé selon la durée d’expiration choisie."
+        }
+      }
+    },
+    {
+      "id": "creditCatalog.tokenName",
+      "scope": "admin",
+      "groupId": "admin.billing.creditCatalog",
+      "section": "billing",
+      "sourceGroupId": "creditCatalog",
+      "path": "creditCatalog.tokenName",
+      "type": "string",
+      "text": {
+        "fr": {
+          "title": "Nom du jeton",
+          "description": "Nom affiché de l’unité de crédit (ex. « crédits »).",
+          "tooltip": "Utilisé dans les soldes et estimations."
+        }
+      }
+    },
+    {
+      "id": "creditCatalog.tokenSymbol",
+      "scope": "admin",
+      "groupId": "admin.billing.creditCatalog",
+      "section": "billing",
+      "sourceGroupId": "creditCatalog",
+      "path": "creditCatalog.tokenSymbol",
+      "type": "string",
+      "text": {
+        "fr": {
+          "title": "Symbole du jeton",
+          "description": "Symbole court affiché après les montants (ex. « cr »).",
+          "tooltip": "1 à 4 caractères recommandés."
+        }
+      }
+    },
+    {
+      "id": "creditCatalog.unlimitedDownloadEstimateCount",
+      "scope": "admin",
+      "groupId": "admin.billing.creditCatalog",
+      "section": "billing",
+      "sourceGroupId": "creditCatalog",
+      "path": "creditCatalog.unlimitedDownloadEstimateCount",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Téléchargements estimés si illimité",
+          "description": "Nombre de téléchargements supposé pour estimer un lien sans limite.",
+          "tooltip": "Sert à réserver un coût réaliste avant l’envoi."
+        }
+      }
+    },
+    {
+      "id": "creditCatalog.uploadGiBMicros",
+      "scope": "admin",
+      "groupId": "admin.billing.creditCatalog",
+      "section": "billing",
+      "sourceGroupId": "creditCatalog",
+      "path": "creditCatalog.uploadGiBMicros",
+      "type": "money",
+      "text": {
+        "fr": {
+          "title": "Envoi par Gio",
+          "description": "Coût d’entrée de 1 Gio envoyé.",
+          "tooltip": "Souvent nul chez les fournisseurs S3, à ajuster selon vos coûts réels."
+        }
+      }
+    },
+    {
+      "id": "security.forbidUsernameInPassword",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.forbidUsernameInPassword",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Interdire l’identifiant dans le mot de passe",
+          "description": "Refuse les mots de passe contenant l’identifiant ou le nom de l’utilisateur.",
+          "tooltip": "Empêche les mots de passe prévisibles comme « alice2026 »."
+        }
+      }
+    },
+    {
+      "id": "security.forcePasswordChangeForNewUsers",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.forcePasswordChangeForNewUsers",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Changement imposé à la première connexion",
+          "description": "Oblige chaque nouveau compte à choisir son propre mot de passe.",
+          "tooltip": "• Activé : le mot de passe initial transmis par l’administrateur ne sert qu’une fois.\n• Désactivé : l’utilisateur peut conserver le mot de passe fourni."
+        }
+      }
+    },
+    {
+      "id": "security.forcePasswordChangeOnAdminReset",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.forcePasswordChangeOnAdminReset",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Changement imposé après réinitialisation",
+          "description": "Oblige l’utilisateur à remplacer un mot de passe réinitialisé par un administrateur.",
+          "tooltip": "Recommandé : l’administrateur ne devrait jamais connaître le mot de passe durable d’un utilisateur."
+        }
+      }
+    },
+    {
+      "id": "security.guestClaimTtlMinutes",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.guestClaimTtlMinutes",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Durée d’utilisation d’un passe invité",
+          "description": "Temps, en minutes, dont dispose un invité pour déposer ses fichiers après avoir réclamé son passe.",
+          "tooltip": "Passé ce délai, la réclamation expire et l’invité ne peut plus déposer avec ce passe."
+        }
+      }
+    },
+    {
+      "id": "security.loginWindowMinutes",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.loginWindowMinutes",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Fenêtre de comptage des connexions",
+          "description": "Période, en minutes, sur laquelle les tentatives de connexion échouées sont comptées.",
+          "tooltip": "Combinée au nombre maximal de tentatives : par exemple 5 échecs en 15 minutes bloquent temporairement le compte."
+        }
+      }
+    },
+    {
+      "id": "security.maxAccountPasswordLength",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.maxAccountPasswordLength",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Longueur maximale du mot de passe",
+          "description": "Nombre maximal de caractères d’un mot de passe classique.",
+          "tooltip": "Gardez une valeur haute (≥ 64) pour ne pas pénaliser les gestionnaires de mots de passe."
+        }
+      }
+    },
+    {
+      "id": "security.maxConcurrentDownloadsPerTransfer",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.maxConcurrentDownloadsPerTransfer",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Téléchargements simultanés par lien",
+          "description": "Nombre de téléchargements pouvant être en cours en même temps sur un même lien.",
+          "tooltip": "Limite l’abus d’un lien diffusé largement sans bloquer un destinataire légitime."
+        }
+      }
+    },
+    {
+      "id": "security.maxLoginAttempts",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.maxLoginAttempts",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Tentatives de connexion maximales",
+          "description": "Nombre d’échecs autorisés avant un blocage temporaire.",
+          "tooltip": "Protège contre les attaques par force brute. Une valeur trop basse peut bloquer des utilisateurs distraits."
+        }
+      }
+    },
+    {
+      "id": "security.minAccountPasswordLength",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.minAccountPasswordLength",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Longueur minimale du mot de passe",
+          "description": "Nombre minimal de caractères d’un mot de passe classique.",
+          "tooltip": "Le NIST recommande au moins 8, idéalement 12 ou plus."
+        }
+      }
+    },
+    {
+      "id": "security.passwordResetLimitPerHour",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.passwordResetLimitPerHour",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Réinitialisations par heure",
+          "description": "Nombre maximal de demandes de réinitialisation de mot de passe par heure.",
+          "tooltip": "Évite l’envoi massif d’e-mails de réinitialisation vers une même adresse."
+        }
+      }
+    },
+    {
+      "id": "security.passwordResetTtlMinutes",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.passwordResetTtlMinutes",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Validité du lien de réinitialisation",
+          "description": "Durée, en minutes, pendant laquelle un lien de réinitialisation reste utilisable.",
+          "tooltip": "Un lien court limite le risque si la boîte e-mail est compromise."
+        }
+      }
+    },
+    {
+      "id": "security.passwordMode",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.passwordMode",
+      "type": "select",
+      "text": {
+        "fr": {
+          "title": "Mode d'authentification par mot de passe",
+          "description": "Exigences du format des mots de passe autorisés sur la plateforme.",
+          "tooltip": "• Phrase de passe : plusieurs mots (ex. « voiture-bleue-soleil-pomme »).\n• Mot de passe classique : majuscules, minuscules, chiffres et symboles.\n• Au choix : chacun utilise l’une ou l’autre forme."
+        }
+      },
+      "options": [
+        {
+          "value": "PASSPHRASE",
+          "label": {
+            "fr": "Phrase de passe"
+          }
+        },
+        {
+          "value": "CLASSIC",
+          "label": {
+            "fr": "Mot de passe classique"
+          }
+        },
+        {
+          "value": "BOTH",
+          "label": {
+            "fr": "Au choix"
+          }
+        }
+      ]
+    },
+    {
+      "id": "security.passphraseDefaultWords",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.passphraseDefaultWords",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Mots par défaut (phrase de passe)",
+          "description": "Nombre de mots proposés par le générateur de phrases de passe.",
+          "tooltip": "4 à 6 mots offrent un bon compromis entre sécurité et mémorisation."
+        }
+      }
+    },
+    {
+      "id": "security.passphraseDictionaries",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.passphraseDictionaries",
+      "type": "list",
+      "text": {
+        "fr": {
+          "title": "Dictionnaires de phrases de passe",
+          "description": "Langues de mots utilisées par le générateur.",
+          "tooltip": "Utilisez la langue de vos utilisateurs pour des phrases plus faciles à retenir."
+        }
+      }
+    },
+    {
+      "id": "security.passphraseMaximumLength",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.passphraseMaximumLength",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Longueur maximale (phrase de passe)",
+          "description": "Nombre maximal de caractères d’une phrase générée.",
+          "tooltip": "Certains gestionnaires ou systèmes tiers tronquent les secrets trop longs."
+        }
+      }
+    },
+    {
+      "id": "security.passphraseMaximumWords",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.passphraseMaximumWords",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Mots maximum (phrase de passe)",
+          "description": "Nombre maximal de mots que l’utilisateur peut demander.",
+          "tooltip": "Borne haute du curseur affiché dans le générateur."
+        }
+      }
+    },
+    {
+      "id": "security.passphraseMinimumLength",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.passphraseMinimumLength",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Longueur minimale (phrase de passe)",
+          "description": "Nombre minimal de caractères d’une phrase générée.",
+          "tooltip": "Une phrase trop courte est rejetée et régénérée."
+        }
+      }
+    },
+    {
+      "id": "security.passphraseMinimumWords",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.passphraseMinimumWords",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Mots minimum (phrase de passe)",
+          "description": "Nombre minimal de mots d’une phrase générée.",
+          "tooltip": "Borne basse du curseur affiché dans le générateur."
+        }
+      }
+    },
+    {
+      "id": "security.passphraseSeparator",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.passphraseSeparator",
+      "type": "string",
+      "text": {
+        "fr": {
+          "title": "Séparateur de mots",
+          "description": "Caractère(s) placé(s) entre les mots d’une phrase de passe (1 à 4).",
+          "tooltip": "Exemple : « - » donne « soleil-rivière-papier-nuage »."
+        }
+      }
+    },
+    {
+      "id": "security.requirePasswordLowercase",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.requirePasswordLowercase",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Exiger une minuscule",
+          "description": "Le mot de passe doit contenir au moins une lettre minuscule (a-z).",
+          "tooltip": "Les règles de composition aident peu face à la longueur ; préférez une longueur minimale élevée."
+        }
+      }
+    },
+    {
+      "id": "security.requirePasswordNumber",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.requirePasswordNumber",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Exiger un chiffre",
+          "description": "Le mot de passe doit contenir au moins un chiffre (0-9).",
+          "tooltip": "Les règles de composition aident peu face à la longueur ; préférez une longueur minimale élevée."
+        }
+      }
+    },
+    {
+      "id": "security.requirePasswordSymbol",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.requirePasswordSymbol",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Exiger un symbole",
+          "description": "Le mot de passe doit contenir au moins un caractère spécial (!@#…).",
+          "tooltip": "Les règles de composition aident peu face à la longueur ; préférez une longueur minimale élevée."
+        }
+      }
+    },
+    {
+      "id": "security.requirePasswordUppercase",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.requirePasswordUppercase",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Exiger une majuscule",
+          "description": "Le mot de passe doit contenir au moins une lettre majuscule (A-Z).",
+          "tooltip": "Les règles de composition aident peu face à la longueur ; préférez une longueur minimale élevée."
+        }
+      }
+    },
+    {
+      "id": "security.sessionLimitMode",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.sessionLimitMode",
+      "type": "select",
+      "text": {
+        "fr": {
+          "title": "Comportement au plafond de sessions",
+          "description": "Comportement adopté lorsque le nombre maximal de sessions d’un utilisateur est atteint.",
+          "tooltip": "• Fermer la plus ancienne : la session la plus ancienne se ferme pour laisser entrer la nouvelle.\n• Refuser la nouvelle connexion : il faut d’abord se déconnecter ailleurs."
+        }
+      },
+      "options": [
+        {
+          "value": "REVOKE_OLDEST",
+          "label": {
+            "fr": "Fermer la plus ancienne"
+          }
+        },
+        {
+          "value": "REJECT_NEW",
+          "label": {
+            "fr": "Refuser la nouvelle connexion"
+          }
+        }
+      ]
+    },
+    {
+      "id": "security.uploadSessionTtlHours",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.uploadSessionTtlHours",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Validité d’une session d’envoi",
+          "description": "Durée, en heures, pendant laquelle un envoi interrompu peut être repris.",
+          "tooltip": "Au-delà, les parties déjà envoyées sont nettoyées et l’envoi doit recommencer."
+        }
+      }
+    },
+    {
+      "id": "retention.auditRetentionDays",
+      "scope": "admin",
+      "groupId": "admin.operations.retention",
+      "section": "retention",
+      "sourceGroupId": "retention",
+      "path": "operations.auditRetentionDays",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Conservation du journal d’audit",
+          "description": "Nombre de jours pendant lesquels les événements d’audit sont conservés.",
+          "tooltip": "Vérifiez vos obligations légales avant de réduire cette durée."
+        }
+      }
+    },
+    {
+      "id": "retention.maintenanceIntervalMinutes",
+      "scope": "admin",
+      "groupId": "admin.operations.retention",
+      "section": "retention",
+      "sourceGroupId": "retention",
+      "path": "operations.maintenanceIntervalMinutes",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Fréquence de maintenance",
+          "description": "Intervalle, en minutes, entre deux passes de nettoyage automatique.",
+          "tooltip": "Nettoie les envois expirés, les sessions obsolètes et les fichiers orphelins."
+        }
+      }
+    },
+    {
+      "id": "retention.maintenanceMessage",
+      "scope": "admin",
+      "groupId": "admin.operations.retention",
+      "section": "retention",
+      "sourceGroupId": "retention",
+      "path": "operations.maintenanceMessage",
+      "type": "string",
+      "text": {
+        "fr": {
+          "title": "Message de maintenance",
+          "description": "Texte affiché aux utilisateurs pendant le mode maintenance (500 caractères max).",
+          "tooltip": "Indiquez la durée prévue et un moyen de contact."
+        }
+      }
+    },
+    {
+      "id": "retention.maintenanceMode",
+      "scope": "admin",
+      "groupId": "admin.operations.retention",
+      "section": "retention",
+      "sourceGroupId": "retention",
+      "path": "operations.maintenanceMode",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Mode maintenance",
+          "description": "Bloque toutes les actions modifiantes des utilisateurs et affiche le message de maintenance.",
+          "tooltip": "• Activé : envois, créations de liens et modifications de compte sont refusés (erreur 503).\n• Désactivé : fonctionnement normal."
+        }
+      }
+    },
+    {
+      "id": "retention.notificationBatchSize",
+      "scope": "admin",
+      "groupId": "admin.operations.retention",
+      "section": "retention",
+      "sourceGroupId": "retention",
+      "path": "operations.notificationBatchSize",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Taille des lots de notifications",
+          "description": "Nombre de notifications envoyées par passe de traitement.",
+          "tooltip": "Augmentez si la file d’attente s’allonge ; diminuez si votre fournisseur e-mail limite le débit."
+        }
+      }
+    },
+    {
+      "id": "smtp.connectionTimeoutMs",
+      "scope": "admin",
+      "groupId": "admin.communications.smtp",
+      "section": "communications",
+      "sourceGroupId": "smtp",
+      "path": "smtp.connectionTimeoutMs",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Délai de connexion SMTP",
+          "description": "Temps d’attente maximal, en millisecondes, pour joindre le serveur SMTP.",
+          "tooltip": "10 000 ms convient dans la plupart des cas."
+        }
+      }
+    },
+    {
+      "id": "smtp.fromName",
+      "scope": "admin",
+      "groupId": "admin.communications.smtp",
+      "section": "communications",
+      "sourceGroupId": "smtp",
+      "path": "smtp.fromName",
+      "type": "string",
+      "text": {
+        "fr": {
+          "title": "Nom d’expéditeur",
+          "description": "Nom affiché à côté de l’adresse d’expédition.",
+          "tooltip": "Exemple : « Partage de fichiers — Équipe IT »."
+        }
+      }
+    },
+    {
+      "id": "smtp.host",
+      "scope": "admin",
+      "groupId": "admin.communications.smtp",
+      "section": "communications",
+      "sourceGroupId": "smtp",
+      "path": "smtp.host",
+      "type": "string",
+      "text": {
+        "fr": {
+          "title": "Serveur SMTP",
+          "description": "Adresse du serveur SMTP sortant (nom d’hôte ou IP).",
+          "tooltip": "Exemple : smtp.partenaire.fr ou mail.mon-domaine.com."
+        }
+      }
+    },
+    {
+      "id": "smtp.maxConnections",
+      "scope": "admin",
+      "groupId": "admin.communications.smtp",
+      "section": "communications",
+      "sourceGroupId": "smtp",
+      "path": "smtp.maxConnections",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Connexions SMTP simultanées",
+          "description": "Nombre maximal de connexions ouvertes en même temps vers le serveur SMTP.",
+          "tooltip": "Évite de dépasser les limites de débit de votre fournisseur."
+        }
+      }
+    },
+    {
+      "id": "smtp.password",
+      "scope": "admin",
+      "groupId": "admin.communications.smtp",
+      "section": "communications",
+      "sourceGroupId": "smtp",
+      "path": "smtp.password",
+      "type": "secret",
+      "text": {
+        "fr": {
+          "title": "Mot de passe SMTP",
+          "description": "Secret d’authentification auprès du serveur SMTP.",
+          "tooltip": "Stocké chiffré ; laissez vide pour conserver la valeur actuelle."
+        }
+      },
+      "component": "smtp"
+    },
+    {
+      "id": "smtp.pool",
+      "scope": "admin",
+      "groupId": "admin.communications.smtp",
+      "section": "communications",
+      "sourceGroupId": "smtp",
+      "path": "smtp.pool",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Réutiliser les connexions",
+          "description": "Garde des connexions SMTP ouvertes pour envoyer plusieurs messages à la suite.",
+          "tooltip": "Accélère les envois groupés ; désactivez si votre fournisseur coupe les connexions longues."
+        }
+      }
+    },
+    {
+      "id": "smtp.port",
+      "scope": "admin",
+      "groupId": "admin.communications.smtp",
+      "section": "communications",
+      "sourceGroupId": "smtp",
+      "path": "smtp.port",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Port SMTP",
+          "description": "Port du serveur d’envoi (587 STARTTLS, 465 TLS, 25 non chiffré).",
+          "tooltip": "Le port 587 avec STARTTLS est le plus courant."
+        }
+      }
+    },
+    {
+      "id": "smtp.secure",
+      "scope": "admin",
+      "groupId": "admin.communications.smtp",
+      "section": "communications",
+      "sourceGroupId": "smtp",
+      "path": "smtp.secure",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "TLS dès la connexion",
+          "description": "Ouvre directement une connexion chiffrée (port 465).",
+          "tooltip": "• Activé : TLS implicite (465).\n• Désactivé : STARTTLS négocié après connexion (587)."
+        }
+      }
+    },
+    {
+      "id": "smtp.username",
+      "scope": "admin",
+      "groupId": "admin.communications.smtp",
+      "section": "communications",
+      "sourceGroupId": "smtp",
+      "path": "smtp.username",
+      "type": "string",
+      "text": {
+        "fr": {
+          "title": "Identifiant SMTP",
+          "description": "Nom d’utilisateur pour l’authentification SMTP.",
+          "tooltip": "Souvent l’adresse e-mail complète ou une clé fournie par le service."
+        }
+      }
+    },
+    {
+      "id": "pwa.appName",
+      "scope": "admin",
+      "groupId": "admin.identity.pwa",
+      "section": "identity",
+      "sourceGroupId": "pwa",
+      "path": "pwa.appName",
+      "type": "string",
+      "text": {
+        "fr": {
+          "title": "Nom de l’application installée",
+          "description": "Nom complet affiché lors de l’installation et dans le lanceur.",
+          "tooltip": "Exemple : « S3aled — Partage sécurisé »."
+        }
+      }
+    },
+    {
+      "id": "pwa.backgroundColor",
+      "scope": "admin",
+      "groupId": "admin.identity.pwa",
+      "section": "identity",
+      "sourceGroupId": "pwa",
+      "path": "pwa.backgroundColor",
+      "type": "color",
+      "text": {
+        "fr": {
+          "title": "Couleur de fond au lancement",
+          "description": "Couleur de l’écran de démarrage de l’application installée.",
+          "tooltip": "Choisissez la couleur de fond principale de votre thème."
+        }
+      }
+    },
+    {
+      "id": "pwa.description",
+      "scope": "admin",
+      "groupId": "admin.identity.pwa",
+      "section": "identity",
+      "sourceGroupId": "pwa",
+      "path": "pwa.description",
+      "type": "string",
+      "text": {
+        "fr": {
+          "title": "Description de l’application",
+          "description": "Texte présenté par le navigateur lors de la proposition d’installation.",
+          "tooltip": "Une phrase suffit."
+        }
+      }
+    },
+    {
+      "id": "pwa.display",
+      "scope": "admin",
+      "groupId": "admin.identity.pwa",
+      "section": "identity",
+      "sourceGroupId": "pwa",
+      "path": "pwa.display",
+      "type": "select",
+      "text": {
+        "fr": {
+          "title": "Mode d'affichage PWA",
+          "description": "Aspect visuel de l'application lorsqu'elle est installée sur un appareil.",
+          "tooltip": "• Autonome (standalone) : apparence d'application native sans barre de navigateur.\n• Interface minimale (minimal-ui) : conserve les boutons de navigation de base.\n• Plein écran (fullscreen) : occupe l'intégralité de l'écran.\n• Navigateur (browser) : ouverture dans un onglet classique."
+        }
+      },
+      "options": [
+        {
+          "value": "standalone",
+          "label": {
+            "fr": "Application (sans barre du navigateur)"
+          }
+        },
+        {
+          "value": "minimal-ui",
+          "label": {
+            "fr": "Interface minimale"
+          }
+        },
+        {
+          "value": "fullscreen",
+          "label": {
+            "fr": "Plein écran"
+          }
+        },
+        {
+          "value": "browser",
+          "label": {
+            "fr": "Onglet de navigateur"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pwa.iconSource",
+      "scope": "admin",
+      "groupId": "admin.identity.pwa",
+      "section": "identity",
+      "sourceGroupId": "pwa",
+      "path": "pwa.iconSource",
+      "type": "select",
+      "text": {
+        "fr": {
+          "title": "Source de l'icône PWA",
+          "description": "Origine de l'icône affichée sur l'écran d'accueil lors de l'installation.",
+          "tooltip": "• Logo : réutilise le logo principal de l’application.\n• Favicon : réutilise le favicon du site.\n• Fichier téléversé : image dédiée envoyée par l’administrateur.\n• URL distante : lien direct vers une image externe."
+        }
+      },
+      "options": [
+        {
+          "value": "LOGO",
+          "label": {
+            "fr": "Logo"
+          }
+        },
+        {
+          "value": "FAVICON",
+          "label": {
+            "fr": "Favicon"
+          }
+        },
+        {
+          "value": "UPLOAD",
+          "label": {
+            "fr": "Fichier téléversé"
+          }
+        },
+        {
+          "value": "URL",
+          "label": {
+            "fr": "URL distante"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pwa.iconUrl",
+      "scope": "admin",
+      "groupId": "admin.identity.pwa",
+      "section": "identity",
+      "sourceGroupId": "pwa",
+      "path": "pwa.iconUrl",
+      "type": "url",
+      "text": {
+        "fr": {
+          "title": "Icône de l’application",
+          "description": "Adresse de l’icône carrée utilisée lors de l’installation.",
+          "tooltip": "Format PNG 512 × 512 recommandé."
+        }
+      },
+      "nullable": true
+    },
+    {
+      "id": "pwa.installPromptEnabled",
+      "scope": "admin",
+      "groupId": "admin.identity.pwa",
+      "section": "identity",
+      "sourceGroupId": "pwa",
+      "path": "pwa.installPromptEnabled",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Proposer l’installation",
+          "description": "Affiche un bouton « Installer » quand le navigateur le permet.",
+          "tooltip": "Sans effet sur les navigateurs qui ne gèrent pas l’installation (Safari iOS : menu Partager)."
+        }
+      }
+    },
+    {
+      "id": "pwa.offlineShellEnabled",
+      "scope": "admin",
+      "groupId": "admin.identity.pwa",
+      "section": "identity",
+      "sourceGroupId": "pwa",
+      "path": "pwa.offlineShellEnabled",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Interface hors connexion",
+          "description": "Met en cache l’interface pour l’ouvrir sans réseau.",
+          "tooltip": "Les envois et téléchargements nécessitent toujours une connexion."
+        }
+      }
+    },
+    {
+      "id": "pwa.orientation",
+      "scope": "admin",
+      "groupId": "admin.identity.pwa",
+      "section": "identity",
+      "sourceGroupId": "pwa",
+      "path": "pwa.orientation",
+      "type": "select",
+      "text": {
+        "fr": {
+          "title": "Orientation de l'application PWA",
+          "description": "Verrouillage de l'orientation de l'écran lors de l'utilisation de la PWA.",
+          "tooltip": "• Libre (any) : s'adapte automatiquement à la rotation de l'appareil.\n• Portrait : verrouille l'affichage en mode vertical.\n• Paysage (landscape) : verrouille l'affichage en mode horizontal."
+        }
+      },
+      "options": [
+        {
+          "value": "any",
+          "label": {
+            "fr": "Libre"
+          }
+        },
+        {
+          "value": "portrait",
+          "label": {
+            "fr": "Portrait"
+          }
+        },
+        {
+          "value": "landscape",
+          "label": {
+            "fr": "Paysage"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pwa.shortName",
+      "scope": "admin",
+      "groupId": "admin.identity.pwa",
+      "section": "identity",
+      "sourceGroupId": "pwa",
+      "path": "pwa.shortName",
+      "type": "string",
+      "text": {
+        "fr": {
+          "title": "Nom court",
+          "description": "Nom affiché sous l’icône sur l’écran d’accueil.",
+          "tooltip": "12 caractères maximum recommandés."
+        }
+      }
+    },
+    {
+      "id": "pwa.themeColor",
+      "scope": "admin",
+      "groupId": "admin.identity.pwa",
+      "section": "identity",
+      "sourceGroupId": "pwa",
+      "path": "pwa.themeColor",
+      "type": "color",
+      "text": {
+        "fr": {
+          "title": "Couleur de la barre système",
+          "description": "Couleur de la barre d’état et de la barre de titre de l’application installée.",
+          "tooltip": "Assurez un bon contraste avec le texte blanc ou noir du système."
+        }
+      }
+    },
+    {
+      "id": "customization.allowNotificationPreferences",
+      "scope": "admin",
+      "groupId": "admin.interface.customization",
+      "section": "interface",
+      "sourceGroupId": "customization",
+      "path": "customization.allowNotificationPreferences",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Préférences de notifications",
+          "description": "Autorise les comptes à personnaliser leurs préférences de réception de notifications.",
+          "tooltip": "Permet de choisir d’être notifié lors des téléchargements ou des fins de validité."
+        }
+      }
+    },
+    {
+      "id": "customization.allowTimezoneChange",
+      "scope": "admin",
+      "groupId": "admin.interface.customization",
+      "section": "interface",
+      "sourceGroupId": "customization",
+      "path": "customization.allowTimezoneChange",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Changement de fuseau horaire",
+          "description": "Autorise les comptes à ajuster leur fuseau horaire d’affichage.",
+          "tooltip": "Ajuste l’affichage des horodatages selon le fuseau horaire choisi par l’utilisateur."
+        }
+      }
+    },
+    {
+      "id": "customization.allowedThemes",
+      "scope": "admin",
+      "groupId": "admin.interface.customization",
+      "section": "interface",
+      "sourceGroupId": "customization",
+      "path": "customization.allowedThemes",
+      "type": "list",
+      "text": {
+        "fr": {
+          "title": "Thèmes autorisés",
+          "description": "Liste des thèmes visuels mis à disposition des utilisateurs.",
+          "tooltip": "Sélectionnez parmi les thèmes disponibles : Herbier, Brume, Pêche, Lilas."
+        }
+      }
+    },
+    {
+      "id": "storage.maxActiveTransfers",
+      "scope": "admin",
+      "groupId": "admin.storage.storage",
+      "section": "storage",
+      "sourceGroupId": "storage",
+      "path": "globalLimitCeilings.maxActiveTransfers",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Plafond de liens actifs",
+          "description": "Nombre maximal de transferts actifs qu’un profil peut autoriser.",
+          "tooltip": "Aucun profil ne peut dépasser ce plafond, même personnalisé."
+        }
+      }
+    },
+    {
+      "id": "storage.maxActiveUploads",
+      "scope": "admin",
+      "groupId": "admin.storage.storage",
+      "section": "storage",
+      "sourceGroupId": "storage",
+      "path": "globalLimitCeilings.maxActiveUploads",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Plafond d’envois simultanés",
+          "description": "Nombre maximal d’envois en cours qu’un profil peut autoriser.",
+          "tooltip": "Aucun profil ne peut dépasser ce plafond, même personnalisé."
+        }
+      }
+    },
+    {
+      "id": "storage.maxCreditHoldMicros",
+      "scope": "admin",
+      "groupId": "admin.storage.storage",
+      "section": "storage",
+      "sourceGroupId": "storage",
+      "path": "globalLimitCeilings.maxCreditHoldMicros",
+      "type": "money",
+      "text": {
+        "fr": {
+          "title": "Plafond de réservation de crédits",
+          "description": "Montant maximal pouvant être réservé pour un envoi en cours.",
+          "tooltip": "La réservation est libérée ou ajustée à la fin de l’envoi."
+        }
+      },
+      "nullable": true
+    },
+    {
+      "id": "storage.maxFileSizeBytes",
+      "scope": "admin",
+      "groupId": "admin.storage.storage",
+      "section": "storage",
+      "sourceGroupId": "storage",
+      "path": "globalLimitCeilings.maxFileSizeBytes",
+      "type": "bytes",
+      "text": {
+        "fr": {
+          "title": "Plafond de taille par fichier",
+          "description": "Taille maximale d’un fichier qu’un profil peut autoriser.",
+          "tooltip": "Aucun profil ne peut dépasser ce plafond."
+        }
+      }
+    },
+    {
+      "id": "storage.maxFilesPerTransfer",
+      "scope": "admin",
+      "groupId": "admin.storage.storage",
+      "section": "storage",
+      "sourceGroupId": "storage",
+      "path": "globalLimitCeilings.maxFilesPerTransfer",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Plafond de fichiers par envoi",
+          "description": "Nombre maximal de fichiers dans un même envoi.",
+          "tooltip": "Au-delà, proposez le regroupement en ZIP."
+        }
+      }
+    },
+    {
+      "id": "storage.maxShareExpiryDays",
+      "scope": "admin",
+      "groupId": "admin.storage.storage",
+      "section": "storage",
+      "sourceGroupId": "storage",
+      "path": "globalLimitCeilings.maxShareExpiryDays",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Plafond de durée d’un partage",
+          "description": "Durée maximale, en jours, avant expiration d’un lien.",
+          "tooltip": "Après expiration, les fichiers sont supprimés du stockage."
+        }
+      }
+    },
+    {
+      "id": "storage.maxTransferBytes",
+      "scope": "admin",
+      "groupId": "admin.storage.storage",
+      "section": "storage",
+      "sourceGroupId": "storage",
+      "path": "globalLimitCeilings.maxTransferBytes",
+      "type": "bytes",
+      "text": {
+        "fr": {
+          "title": "Plafond de volume par envoi",
+          "description": "Volume total maximal d’un même envoi.",
+          "tooltip": "Somme de la taille de tous les fichiers du partage."
+        }
+      }
+    },
+    {
+      "id": "storage.monthlyCreditLimitMicros",
+      "scope": "admin",
+      "groupId": "admin.storage.storage",
+      "section": "storage",
+      "sourceGroupId": "storage",
+      "path": "globalLimitCeilings.monthlyCreditLimitMicros",
+      "type": "money",
+      "text": {
+        "fr": {
+          "title": "Plafond mensuel de crédits",
+          "description": "Consommation mensuelle maximale qu’un profil peut autoriser.",
+          "tooltip": "Aucun profil ne peut dépasser ce plafond, même personnalisé."
+        }
+      },
+      "nullable": true
+    },
+    {
+      "id": "storage.canRequestLimitIncrease",
+      "scope": "admin",
+      "groupId": "admin.storage.storage",
+      "section": "storage",
+      "sourceGroupId": "storage",
+      "path": "globalLimitCeilings.canRequestLimitIncrease",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Demandes d’augmentation autorisées",
+          "description": "Permet aux profils de proposer une demande d’augmentation de limite.",
+          "tooltip": "• Activé : les profils peuvent l’autoriser.\n• Désactivé : interdit pour tous les profils."
+        }
+      }
+    },
+    {
+      "id": "storage.canRotateShareTokens",
+      "scope": "admin",
+      "groupId": "admin.storage.storage",
+      "section": "storage",
+      "sourceGroupId": "storage",
+      "path": "globalLimitCeilings.canRotateShareTokens",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Renouvellement de lien autorisé",
+          "description": "Permet aux profils d’autoriser le renouvellement des jetons de partage.",
+          "tooltip": "Renouveler un lien invalide l’ancienne adresse partagée."
+        }
+      }
+    },
+    {
+      "id": "storage.storageQuotaBytes",
+      "scope": "admin",
+      "groupId": "admin.storage.storage",
+      "section": "storage",
+      "sourceGroupId": "storage",
+      "path": "globalLimitCeilings.storageQuotaBytes",
+      "type": "bytes",
+      "text": {
+        "fr": {
+          "title": "Plafond de stockage par compte",
+          "description": "Espace maximal qu’un profil peut attribuer à un compte.",
+          "tooltip": "Les fichiers expirés libèrent automatiquement leur espace."
+        }
+      }
+    },
+    {
+      "id": "storageQuotaBytes",
+      "scope": "profile",
+      "groupId": "profile.storage",
+      "section": "storage",
+      "sourceGroupId": "storage",
+      "path": "limits.storageQuotaBytes",
+      "type": "bytes",
+      "text": {
+        "fr": {
+          "title": "Espace de stockage total",
+          "description": "Espace disque alloué aux fichiers actifs de ce profil.",
+          "tooltip": "Contraint par le plafond global. La valeur effective est le minimum des deux."
+        }
+      }
+    },
+    {
+      "id": "maxFileSizeBytes",
+      "scope": "profile",
+      "groupId": "profile.storage",
+      "section": "storage",
+      "sourceGroupId": "storage",
+      "path": "limits.maxFileSizeBytes",
+      "type": "bytes",
+      "text": {
+        "fr": {
+          "title": "Taille maximale d'un fichier",
+          "description": "Taille maximale autorisée pour un seul fichier téléversé.",
+          "tooltip": "Contraint par le plafond global."
+        }
+      }
+    },
+    {
+      "id": "maxTransferBytes",
+      "scope": "profile",
+      "groupId": "profile.storage",
+      "section": "storage",
+      "sourceGroupId": "storage",
+      "path": "limits.maxTransferBytes",
+      "type": "bytes",
+      "text": {
+        "fr": {
+          "title": "Taille maximale d'un envoi",
+          "description": "Volume total cumulé de fichiers dans un même envoi.",
+          "tooltip": "Contraint par le plafond global."
+        }
+      }
+    },
+    {
+      "id": "maxFilesPerTransfer",
+      "scope": "profile",
+      "groupId": "profile.storage",
+      "section": "storage",
+      "sourceGroupId": "storage",
+      "path": "limits.maxFilesPerTransfer",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Fichiers par envoi",
+          "description": "Nombre maximum de fichiers dans un seul envoi.",
+          "tooltip": "Contraint par le plafond global."
+        }
+      }
+    },
+    {
+      "id": "maxActiveUploads",
+      "scope": "profile",
+      "groupId": "profile.activity",
+      "section": "activity",
+      "sourceGroupId": "activity",
+      "path": "limits.maxActiveUploads",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Envois simultanés",
+          "description": "Nombre maximum d'envois en cours en même temps pour un compte de ce profil.",
+          "tooltip": "Contraint par le plafond global."
+        }
+      }
+    },
+    {
+      "id": "maxActiveTransfers",
+      "scope": "profile",
+      "groupId": "profile.activity",
+      "section": "activity",
+      "sourceGroupId": "activity",
+      "path": "limits.maxActiveTransfers",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Liens de partage actifs",
+          "description": "Nombre maximum de liens de partage actifs simultanément.",
+          "tooltip": "Contraint par le plafond global."
+        }
+      }
+    },
+    {
+      "id": "maxShareExpiryDays",
+      "scope": "profile",
+      "groupId": "profile.activity",
+      "section": "activity",
+      "sourceGroupId": "activity",
+      "path": "limits.maxShareExpiryDays",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Durée maximale d'un lien",
+          "description": "Nombre de jours maximum avant expiration automatique d'un lien de partage.",
+          "tooltip": "Contraint par le plafond global."
+        }
+      }
+    },
+    {
+      "id": "maxDownloadsPerTransfer",
+      "scope": "profile",
+      "groupId": "profile.activity",
+      "section": "activity",
+      "sourceGroupId": "activity",
+      "path": "limits.maxDownloadsPerTransfer",
+      "type": "number|null",
+      "text": {
+        "fr": {
+          "title": "Téléchargements par lien",
+          "description": "Nombre maximum de téléchargements autorisés par lien. Laissez vide pour illimité, si les téléchargements illimités sont autorisés.",
+          "tooltip": "Le mode illimité demande d’activer « Téléchargements illimités » dans l’onglet Partage."
+        }
+      }
+    },
+    {
+      "id": "fundingMode",
+      "scope": "profile",
+      "groupId": "profile.credits",
+      "section": "credits",
+      "sourceGroupId": "credits",
+      "path": "defaultFinancialProfile.fundingMode",
+      "type": "select",
+      "defaultValue": "TRACK_ONLY",
+      "text": {
+        "fr": {
+          "title": "Mode de financement",
+          "description": "Règle le mode financier appliqué aux opérations de ce profil (téléversement, stockage, téléchargement).",
+          "tooltip": "• Suivi uniquement : calcule et affiche les coûts sans bloquer si le solde est nul.\n• Prépayé : bloque toute action si le solde du portefeuille est insuffisant.\n• Postpayé : autorise les actions dans la limite du plafond mensuel et génère une facture.\n• Allocation incluse : accorde un montant de crédits rechargé automatiquement chaque mois."
+        }
+      },
+      "options": [
+        {
+          "value": "TRACK_ONLY",
+          "label": {
+            "fr": "Suivi uniquement (sans blocage)"
+          }
+        },
+        {
+          "value": "PREPAID",
+          "label": {
+            "fr": "Prépayé (portefeuille)"
+          }
+        },
+        {
+          "value": "POSTPAID",
+          "label": {
+            "fr": "Postpayé (estimation périodique)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "monthlyCreditLimitMicros",
+      "scope": "profile",
+      "groupId": "profile.credits",
+      "section": "credits",
+      "sourceGroupId": "credits",
+      "path": "limits.monthlyCreditLimitMicros",
+      "type": "money",
+      "text": {
+        "fr": {
+          "title": "Limite mensuelle de dépense",
+          "description": "Plafond de dépense de crédits par mois pour ce profil. Laissez vide pour ne pas fixer de limite mensuelle.",
+          "tooltip": "Remis à zéro chaque mois. Contraint par le plafond global."
+        }
+      }
+    },
+    {
+      "id": "maxCreditHoldMicros",
+      "scope": "profile",
+      "groupId": "profile.credits",
+      "section": "credits",
+      "sourceGroupId": "credits",
+      "path": "limits.maxCreditHoldMicros",
+      "type": "money",
+      "text": {
+        "fr": {
+          "title": "Réservation maximale simultanée",
+          "description": "Montant maximum de crédits réservés simultanément pour les opérations en cours.",
+          "tooltip": "Contraint par le plafond global."
+        }
+      }
+    },
+    {
+      "id": "canRequestLimitIncrease",
+      "scope": "profile",
+      "groupId": "profile.permissions",
+      "section": "permissions",
+      "sourceGroupId": "permissions",
+      "path": "limits.canRequestLimitIncrease",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Demande de hausse de limite",
+          "description": "Autorise les comptes de ce profil à soumettre des demandes d'augmentation de limite.",
+          "tooltip": "Contraint par le plafond global."
+        }
+      }
+    },
+    {
+      "id": "canRotateShareTokens",
+      "scope": "profile",
+      "groupId": "profile.permissions",
+      "section": "permissions",
+      "sourceGroupId": "permissions",
+      "path": "limits.canRotateShareTokens",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Rotation des jetons de partage",
+          "description": "Autorise la rotation du jeton d'un lien de partage existant.",
+          "tooltip": "Soumis également à la politique de partage."
+        }
+      }
+    },
+    {
+      "id": "displayName",
+      "scope": "user",
+      "groupId": "user.account",
+      "section": "account",
+      "sourceGroupId": "account",
+      "path": "displayName",
+      "type": "string",
+      "text": {
+        "fr": {
+          "title": "Nom affiché",
+          "description": "Nom visible par les destinataires de vos partages.",
+          "tooltip": "Peut différer de votre identifiant de connexion."
+        }
+      }
+    },
+    {
+      "id": "email",
+      "scope": "user",
+      "groupId": "user.account",
+      "section": "account",
+      "sourceGroupId": "account",
+      "path": "email",
+      "type": "email|null",
+      "text": {
+        "fr": {
+          "title": "Adresse e-mail",
+          "description": "Adresse utilisée pour les notifications et la réinitialisation du mot de passe.",
+          "tooltip": "Facultative, mais nécessaire pour récupérer votre compte."
+        }
+      }
+    },
+    {
+      "id": "locale",
+      "scope": "user",
+      "groupId": "user.preferences",
+      "section": "preferences",
+      "sourceGroupId": "preferences",
+      "path": "preferences.locale",
+      "type": "locale",
+      "text": {
+        "fr": {
+          "title": "Langue",
+          "description": "Langue de l’interface et des e-mails.",
+          "tooltip": "Les liens partagés utilisent la langue choisie au moment de l’envoi."
+        }
+      }
+    },
+    {
+      "id": "theme",
+      "scope": "user",
+      "groupId": "user.preferences",
+      "section": "preferences",
+      "sourceGroupId": "preferences",
+      "path": "preferences.theme",
+      "type": "theme",
+      "component": "palette",
+      "text": {
+        "fr": {
+          "title": "Thème",
+          "description": "Apparence de l’interface.",
+          "tooltip": "« Système » suit le réglage clair/sombre de votre appareil."
+        }
+      }
+    },
+    {
+      "id": "timezone",
+      "scope": "user",
+      "groupId": "user.preferences",
+      "section": "preferences",
+      "sourceGroupId": "preferences",
+      "path": "preferences.timezone",
+      "type": "timezone",
+      "text": {
+        "fr": {
+          "title": "Fuseau horaire",
+          "description": "Fuseau utilisé pour afficher dates et échéances.",
+          "tooltip": "Par défaut, celui de votre navigateur."
+        }
+      }
+    },
+    {
+      "id": "notifyOnUpload",
+      "scope": "user",
+      "groupId": "user.notifications",
+      "section": "notifications",
+      "sourceGroupId": "notifications",
+      "path": "preferences.notifyOnUpload",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Notification après dépôt",
+          "description": "Vous prévient par e-mail quand quelqu’un dépose des fichiers dans vos demandes.",
+          "tooltip": "Nécessite une adresse e-mail."
+        }
+      }
+    },
+    {
+      "id": "notifyOnDownload",
+      "scope": "user",
+      "groupId": "user.notifications",
+      "section": "notifications",
+      "sourceGroupId": "notifications",
+      "path": "preferences.notifyOnDownload",
+      "type": "boolean",
+      "component": "generic",
+      "text": {
+        "fr": {
+          "title": "Notification après téléchargement",
+          "description": "Vous prévient par e-mail quand un destinataire télécharge vos fichiers.",
+          "tooltip": "Nécessite une adresse e-mail."
+        }
+      }
+    },
+    {
+      "id": "passwordRotation",
+      "scope": "user",
+      "groupId": "user.account",
+      "section": "account",
+      "sourceGroupId": "account",
+      "path": "password",
+      "type": "secret",
+      "component": "password-rotation",
+      "text": {
+        "fr": {
+          "title": "Modifier le mot de passe",
+          "description": "Remplace votre mot de passe actuel.",
+          "tooltip": "Les autres sessions ouvertes peuvent être déconnectées."
+        }
+      }
+    },
+    {
+      "id": "profile.interfacePolicy.navigation",
+      "scope": "profile",
+      "groupId": "profile.interface",
+      "section": "interface",
+      "sourceGroupId": "interfacePolicy",
+      "path": "interfacePolicy.navigation",
+      "type": "navigation",
+      "text": {
+        "fr": {
+          "title": "Ordre de navigation",
+          "description": "Ordre et visibilité des entrées du menu principal pour ce profil.",
+          "tooltip": "Chaque page peut être masquée ou réordonnée indépendamment."
+        }
+      },
+      "component": "navigation"
+    },
+    {
+      "id": "profile.interfacePolicy.allowDragAndDrop",
+      "scope": "profile",
+      "groupId": "profile.interface",
+      "section": "interface",
+      "sourceGroupId": "interfacePolicy",
+      "path": "interfacePolicy.allowDragAndDrop",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Glisser-déposer",
+          "description": "Autorise le dépôt de fichiers par glisser-déposer.",
+          "tooltip": "Autorise le glisser-déposer (Drag & Drop) de fichiers et dossiers directement dans la zone de dépôt."
+        }
+      }
+    },
+    {
+      "id": "profile.interfacePolicy.allowClipboardPaste",
+      "scope": "profile",
+      "groupId": "profile.interface",
+      "section": "interface",
+      "sourceGroupId": "interfacePolicy",
+      "path": "interfacePolicy.allowClipboardPaste",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Coller depuis le presse-papiers",
+          "description": "Autorise le collage de fichiers (Ctrl+V).",
+          "tooltip": "Autorise le collage direct de fichiers ou captures d'écran depuis le presse-papiers (Ctrl+V)."
+        }
+      }
+    },
+    {
+      "id": "profile.uploadPolicy.fileFilterMode",
+      "scope": "profile",
+      "groupId": "profile.uploadPolicy",
+      "section": "uploads",
+      "sourceGroupId": "uploadPolicy",
+      "path": "uploadPolicy.fileFilterMode",
+      "type": "select",
+      "text": {
+        "fr": {
+          "title": "Mode de filtrage des fichiers",
+          "description": "Mode de filtrage des fichiers téléversés par l’application.",
+          "tooltip": "• Aucun filtrage : tous les fichiers sont acceptés.\n• Autoriser uniquement la liste : seules les extensions et types MIME listés passent.\n• Bloquer uniquement la liste : les extensions et types MIME listés sont refusés."
+        }
+      },
+      "options": [
+        {
+          "value": "DISABLED",
+          "label": {
+            "fr": "Aucun filtrage"
+          }
+        },
+        {
+          "value": "ALLOW",
+          "label": {
+            "fr": "Autoriser uniquement la liste"
+          }
+        },
+        {
+          "value": "BLOCK",
+          "label": {
+            "fr": "Bloquer uniquement la liste"
+          }
+        }
+      ],
+      "component": "file-filter"
+    },
+    {
+      "id": "profile.uploadPolicy.allowedExtensions",
+      "scope": "profile",
+      "groupId": "profile.uploadPolicy",
+      "section": "uploads",
+      "sourceGroupId": "uploadPolicy",
+      "path": "uploadPolicy.allowedExtensions",
+      "type": "list",
+      "text": {
+        "fr": {
+          "title": "Extensions autorisées",
+          "description": "Extensions acceptées quand le filtrage est sur « Autoriser uniquement la liste ».",
+          "tooltip": "Exemple : ['.pdf', '.docx', '.png', '.zip']. Saisissez les extensions séparées par des virgules."
+        }
+      }
+    },
+    {
+      "id": "profile.uploadPolicy.blockedExtensions",
+      "scope": "profile",
+      "groupId": "profile.uploadPolicy",
+      "section": "uploads",
+      "sourceGroupId": "uploadPolicy",
+      "path": "uploadPolicy.blockedExtensions",
+      "type": "list",
+      "text": {
+        "fr": {
+          "title": "Extensions bloquées",
+          "description": "Extensions refusées quand le filtrage est sur « Bloquer uniquement la liste ».",
+          "tooltip": "Exemple : ['.exe', '.bat', '.cmd', '.scr', '.msi', '.sh', '.vbs'] pour des raisons de sécurité."
+        }
+      }
+    },
+    {
+      "id": "profile.uploadPolicy.allowedMimeTypes",
+      "scope": "profile",
+      "groupId": "profile.uploadPolicy",
+      "section": "uploads",
+      "sourceGroupId": "uploadPolicy",
+      "path": "uploadPolicy.allowedMimeTypes",
+      "type": "list",
+      "text": {
+        "fr": {
+          "title": "Types MIME autorisés",
+          "description": "Types MIME acceptés quand le filtrage est sur « Autoriser uniquement la liste ».",
+          "tooltip": "Exemple : ['application/pdf', 'image/png', 'image/jpeg']. Prise en charge des jokers (ex: 'image/*')."
+        }
+      }
+    },
+    {
+      "id": "profile.uploadPolicy.blockedMimeTypes",
+      "scope": "profile",
+      "groupId": "profile.uploadPolicy",
+      "section": "uploads",
+      "sourceGroupId": "uploadPolicy",
+      "path": "uploadPolicy.blockedMimeTypes",
+      "type": "list",
+      "text": {
+        "fr": {
+          "title": "Types MIME bloqués",
+          "description": "Types MIME refusés quand le filtrage est sur « Bloquer uniquement la liste ».",
+          "tooltip": "Exemple : ['application/x-msdownload', 'application/x-dosexec']."
+        }
+      }
+    },
+    {
+      "id": "profile.uploadPolicy.allowRelativePaths",
+      "scope": "profile",
+      "groupId": "profile.uploadPolicy",
+      "section": "uploads",
+      "sourceGroupId": "uploadPolicy",
+      "path": "uploadPolicy.allowRelativePaths",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Chemins relatifs (arborescence)",
+          "description": "Autorise les utilisateurs à conserver la structure des dossiers lors du téléversement.",
+          "tooltip": "Si activé, l’arborescence des sous-dossiers est préservée dans l’envoi."
+        }
+      }
+    },
+    {
+      "id": "profile.uploadPolicy.encryptionPolicy",
+      "scope": "profile",
+      "groupId": "profile.uploadPolicy",
+      "section": "uploads",
+      "sourceGroupId": "uploadPolicy",
+      "path": "uploadPolicy.encryptionPolicy",
+      "type": "select",
+      "text": {
+        "fr": {
+          "title": "Politique de chiffrement local",
+          "description": "Politique de chiffrement côté client (AES-256-GCM) avant envoi des fichiers.",
+          "tooltip": "• Activé : chacun choisit de chiffrer ou non ses fichiers.\n• Obligatoire : chaque envoi est chiffré dans le navigateur avant de partir.\n• Désactivé : le chiffrement n’est pas proposé."
+        }
+      },
+      "options": [
+        {
+          "value": "FORBIDDEN",
+          "label": {
+            "fr": "Désactivé"
+          }
+        },
+        {
+          "value": "ALLOWED",
+          "label": {
+            "fr": "Activé"
+          }
+        },
+        {
+          "value": "REQUIRED",
+          "label": {
+            "fr": "Obligatoire"
+          }
+        }
+      ]
+    },
+    {
+      "id": "profile.uploadPolicy.integrityPolicy",
+      "scope": "profile",
+      "groupId": "profile.uploadPolicy",
+      "section": "uploads",
+      "sourceGroupId": "uploadPolicy",
+      "path": "uploadPolicy.integrityPolicy",
+      "type": "select",
+      "text": {
+        "fr": {
+          "title": "Politique d'intégrité",
+          "description": "Politique de vérification d’intégrité des données téléversées.",
+          "tooltip": "• Activé : le contrôle d’intégrité est facultatif.\n• Obligatoire : une empreinte est toujours calculée puis vérifiée.\n• Désactivé : aucune vérification d’intégrité."
+        }
+      },
+      "options": [
+        {
+          "value": "FORBIDDEN",
+          "label": {
+            "fr": "Désactivé"
+          }
+        },
+        {
+          "value": "ALLOWED",
+          "label": {
+            "fr": "Activé"
+          }
+        },
+        {
+          "value": "REQUIRED",
+          "label": {
+            "fr": "Obligatoire"
+          }
+        }
+      ]
+    },
+    {
+      "id": "profile.uploadPolicy.requiredIntegrityMode",
+      "scope": "profile",
+      "groupId": "profile.uploadPolicy",
+      "section": "uploads",
+      "sourceGroupId": "uploadPolicy",
+      "path": "uploadPolicy.requiredIntegrityMode",
+      "type": "select|null",
+      "text": {
+        "fr": {
+          "title": "Algorithme d'intégrité imposé",
+          "description": "Algorithme d’intégrité requis lorsque la politique exige un contrôle d’intégrité.",
+          "tooltip": "• SHA256 : sécurité cryptographique maximale (SHA-256 complet).\n• CRC32C : contrôle ultra-rapide optimisé pour le haut débit.\n• Aucune sélection : laisse le choix de l’algorithme à l’utilisateur."
+        }
+      },
+      "nullable": true,
+      "options": [
+        {
+          "value": "",
+          "label": {
+            "fr": "Selon le choix"
+          }
+        },
+        {
+          "value": "sha256",
+          "label": {
+            "fr": "SHA-256"
+          }
+        },
+        {
+          "value": "crc32c",
+          "label": {
+            "fr": "CRC32C"
+          }
+        }
+      ]
+    },
+    {
+      "id": "profile.uploadPolicy.zipEnabled",
+      "scope": "profile",
+      "groupId": "profile.uploadPolicy",
+      "section": "uploads",
+      "sourceGroupId": "uploadPolicy",
+      "path": "uploadPolicy.zipEnabled",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Forcer le ZIP",
+          "description": "Exige que tous les fichiers d’un transfert soient automatiquement regroupés dans une archive ZIP unique.",
+          "tooltip": "• Activé : l’ensemble des fichiers est automatiquement compressé en un fichier .zip avant envoi.\n• Désactivé : les fichiers sont téléversés individuellement."
+        }
+      }
+    },
+    {
+      "id": "profile.uploadPolicy.maxZipSourceFiles",
+      "scope": "profile",
+      "groupId": "profile.uploadPolicy",
+      "section": "uploads",
+      "sourceGroupId": "uploadPolicy",
+      "path": "uploadPolicy.maxZipSourceFiles",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Fichiers max dans un ZIP",
+          "description": "Nombre maximal de fichiers pouvant être inclus au sein d’une même archive ZIP.",
+          "tooltip": "Exemple : 10000 fichiers max par archive ZIP. Limite les ressources mémoire utilisées par le navigateur."
+        }
+      }
+    },
+    {
+      "id": "profile.sharingPolicy.allowUnlimitedDownloads",
+      "scope": "profile",
+      "groupId": "profile.uploadPolicy",
+      "section": "uploads",
+      "sourceGroupId": "sharingPolicy",
+      "path": "sharingPolicy.allowUnlimitedDownloads",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Téléchargements illimités",
+          "description": "Autorise la création de liens de partage sans limite du nombre de téléchargements.",
+          "tooltip": "Si désactivé, tout lien de partage doit impérativement définir un nombre maximal de téléchargements."
+        }
+      }
+    },
+    {
+      "id": "profile.featureFlags.passwordManagementEnabled",
+      "scope": "profile",
+      "groupId": "profile.customization",
+      "section": "customization",
+      "sourceGroupId": "featureFlags",
+      "path": "featureFlags.passwordManagementEnabled",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Gestion du mot de passe",
+          "description": "Autorise le changement de mot de passe depuis l’espace personnel et la réinitialisation par e-mail pour ce profil.",
+          "tooltip": "• Activé : autorise les comptes de ce profil à modifier leur mot de passe et à demander une réinitialisation par e-mail.\n• Désactivé : verrouille le changement et la réinitialisation de mot de passe."
+        }
+      }
+    },
+    {
+      "id": "profile.uploadPolicy.maxFileNameLength",
+      "scope": "profile",
+      "groupId": "profile.uploadPolicy",
+      "section": "uploads",
+      "sourceGroupId": "uploadPolicy",
+      "path": "uploadPolicy.maxFileNameLength",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Longueur max d'un nom de fichier",
+          "description": "Longueur maximale du nom de fichier (en nombre de caractères).",
+          "tooltip": "Valeur standard : 255 caractères. Limite minimale : 16, maximale : 1024."
+        }
+      }
+    },
+    {
+      "id": "profile.uploadPolicy.maxRelativePathDepth",
+      "scope": "profile",
+      "groupId": "profile.uploadPolicy",
+      "section": "uploads",
+      "sourceGroupId": "uploadPolicy",
+      "path": "uploadPolicy.maxRelativePathDepth",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Profondeur max de l'arborescence",
+          "description": "Profondeur maximale des sous-dossiers lors du dépôt d’une arborescence de répertoires.",
+          "tooltip": "Exemple : 32 niveaux de sous-dossiers. Évite les récursions abusives ou infinies."
+        }
+      }
+    },
+    {
+      "id": "profile.sharingPolicy.downloadSessionTtlMinutes",
+      "scope": "profile",
+      "groupId": "profile.sharingPolicy",
+      "section": "sharing",
+      "sourceGroupId": "sharingPolicy",
+      "path": "sharingPolicy.downloadSessionTtlMinutes",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Durée de session de téléchargement",
+          "description": "Durée de validité d’un jeton de session de téléchargement public (en minutes).",
+          "tooltip": "Exemple : 60 minutes (1 heure). Une fois ce délai écoulé, le téléchargement doit être réinitialisé."
+        }
+      }
+    },
+    {
+      "id": "profile.sharingPolicy.allowEmailVerification",
+      "scope": "profile",
+      "groupId": "profile.sharingPolicy",
+      "section": "sharing",
+      "sourceGroupId": "sharingPolicy",
+      "path": "sharingPolicy.allowEmailVerification",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Réserver un lien à des adresses e-mail",
+          "description": "Permet de réserver une demande de fichiers ou un lien invité à des adresses choisies.",
+          "tooltip": "La personne reçoit un code à 6 chiffres sur son adresse avant d’ouvrir le lien. Demande un service d’e-mail actif ; sans lui, l’option n’est pas proposée."
+        }
+      }
+    },
+    {
+      "id": "profile.sharingPolicy.allowLinkEmails",
+      "scope": "profile",
+      "groupId": "profile.sharingPolicy",
+      "section": "sharing",
+      "sourceGroupId": "sharingPolicy",
+      "path": "sharingPolicy.allowLinkEmails",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Envoyer un lien par e-mail",
+          "description": "Permet à l’application d’envoyer elle-même un partage, une demande de fichiers ou un lien invité à ses destinataires, et les accusés de réception.",
+          "tooltip": "Jusqu’à 20 adresses par lien et 100 e-mails par compte et par jour. Demande un service d’e-mail actif ; sans lui, l’option n’est pas proposée."
+        }
+      }
+    },
+    {
+      "id": "profile.creditAutomation.allowLimitRequests",
+      "scope": "profile",
+      "groupId": "profile.creditPolicy",
+      "section": "credits",
+      "sourceGroupId": "creditAutomation",
+      "path": "creditAutomation.allowLimitRequests",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Demandes de hausse de limite",
+          "description": "Autorise les demandes d'augmentation de quota via l'interface.",
+          "tooltip": "Toujours contraint par le réglage global."
+        }
+      }
+    },
+    {
+      "id": "profile.creditAutomation.alertEnabled",
+      "scope": "profile",
+      "groupId": "profile.creditPolicy",
+      "section": "credits",
+      "sourceGroupId": "creditAutomation",
+      "path": "creditAutomation.alertEnabled",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Alertes de consommation",
+          "description": "Active les alertes e-mail de consommation de crédits.",
+          "tooltip": "Nécessite un SMTP configuré."
+        }
+      }
+    },
+    {
+      "id": "profile.creditAutomation.alertThresholdsPercent",
+      "scope": "profile",
+      "groupId": "profile.creditPolicy",
+      "section": "credits",
+      "sourceGroupId": "creditAutomation",
+      "path": "creditAutomation.alertThresholdsPercent",
+      "type": "list",
+      "text": {
+        "fr": {
+          "title": "Seuils d'alerte (%)",
+          "description": "Pourcentages de consommation déclenchant une alerte.",
+          "tooltip": "Ex: 80, 100 pour alertes à 80% et 100% du plafond."
+        }
+      }
+    },
+    {
+      "id": "profile.userCustomization.allowNotificationPreferences",
+      "scope": "profile",
+      "groupId": "profile.customization",
+      "section": "customization",
+      "sourceGroupId": "userCustomization",
+      "path": "userCustomization.allowNotificationPreferences",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Préférences de notifications",
+          "description": "Autorise l'utilisateur à régler ses alertes e-mail.",
+          "tooltip": "Autorise l'utilisateur à régler ses préférences de notifications par e-mail (alertes de téléchargement, rappels)."
+        }
+      }
+    },
+    {
+      "id": "profile.userCustomization.allowTimezoneChange",
+      "scope": "profile",
+      "groupId": "profile.customization",
+      "section": "customization",
+      "sourceGroupId": "userCustomization",
+      "path": "userCustomization.allowTimezoneChange",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Modification du fuseau horaire",
+          "description": "Autorise la personnalisation du fuseau horaire d'affichage.",
+          "tooltip": "Autorise l'utilisateur à personnaliser son fuseau horaire d'affichage pour l'horodatage des partages."
+        }
+      }
+    },
+    {
+      "id": "profile.userCustomization.allowedThemes",
+      "scope": "profile",
+      "groupId": "profile.customization",
+      "section": "customization",
+      "sourceGroupId": "userCustomization",
+      "path": "userCustomization.allowedThemes",
+      "type": "list",
+      "text": {
+        "fr": {
+          "title": "Thèmes autorisés",
+          "description": "Thèmes visuels autorisés pour ce profil.",
+          "tooltip": "Thèmes visuels autorisés pour ce profil :\n• herbier (thème naturel vert)\n• brume (thème sombre/bleuté)\n• peche (thème doux orangé)\n• lilas (thème violet)"
+        }
+      }
+    },
+    {
+      "id": "canCreateFileRequests",
+      "scope": "profile",
+      "groupId": "profile.receiving",
+      "section": "permissions",
+      "sourceGroupId": "permissions",
+      "path": "limits.canCreateFileRequests",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Demandes de fichiers",
+          "description": "Autorise à créer un lien où d’autres déposent des fichiers, sans compte.",
+          "tooltip": "Si vous l’interdisez, les demandes déjà envoyées n’acceptent plus de dépôt. Les fichiers déjà reçus restent."
+        }
+      }
+    },
+    {
+      "id": "maxActiveFileRequests",
+      "scope": "profile",
+      "groupId": "profile.receiving",
+      "section": "activity",
+      "sourceGroupId": "activity",
+      "path": "limits.maxActiveFileRequests",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Demandes ouvertes en même temps",
+          "description": "Nombre de demandes de fichiers actives par compte.",
+          "tooltip": "Une demande expirée ou supprimée libère sa place."
+        }
+      }
+    },
+    {
+      "id": "canCreateGuestPasses",
+      "scope": "profile",
+      "groupId": "profile.receiving",
+      "section": "permissions",
+      "sourceGroupId": "permissions",
+      "path": "limits.canCreateGuestPasses",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Liens d’envoi invité",
+          "description": "Autorise à prêter un envoi à quelqu’un sans compte.",
+          "tooltip": "Si vous l’interdisez, les liens déjà donnés cessent aussi de fonctionner."
+        }
+      }
+    },
+    {
+      "id": "maxActiveGuestPasses",
+      "scope": "profile",
+      "groupId": "profile.receiving",
+      "section": "activity",
+      "sourceGroupId": "activity",
+      "path": "limits.maxActiveGuestPasses",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Liens invités ouverts en même temps",
+          "description": "Nombre de liens d’envoi invité actifs par compte.",
+          "tooltip": "Un lien utilisé, révoqué ou expiré libère sa place."
+        }
+      }
+    },
+    {
+      "id": "canDisableIntegrity",
+      "scope": "profile",
+      "groupId": "profile.uploadPolicy",
+      "section": "permissions",
+      "sourceGroupId": "permissions",
+      "path": "limits.canDisableIntegrity",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Envoyer sans contrôle des fichiers",
+          "description": "Autorise à désactiver la vérification des fichiers à l’envoi.",
+          "tooltip": "Sans effet si le contrôle est obligatoire. Laissez interdit pour garantir que chaque fichier arrive intact."
+        }
+      }
+    },
+    {
+      "id": "security.publicMutationLimitPerMinute",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.publicMutationLimitPerMinute",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Actions publiques par minute",
+          "description": "Nombre d’actions par minute et par adresse IP sur les liens publics.",
+          "tooltip": "Dépôts et envois invités. Un dépôt de nombreux petits fichiers demande une valeur haute."
+        }
+      }
+    },
+    {
+      "id": "security.downloadStartLimitPerMinute",
+      "scope": "admin",
+      "groupId": "admin.security.security",
+      "section": "security",
+      "sourceGroupId": "security",
+      "path": "security.downloadStartLimitPerMinute",
+      "type": "number",
+      "text": {
+        "fr": {
+          "title": "Téléchargements lancés par minute",
+          "description": "Nombre de téléchargements qu’une même adresse IP peut lancer par minute.",
+          "tooltip": "Plusieurs personnes d’un même bureau partagent souvent la même adresse."
+        }
+      }
+    },
+    {
+      "id": "features.uploadsEnabled",
+      "scope": "admin",
+      "groupId": "admin.operations.features",
+      "section": "features",
+      "sourceGroupId": "features",
+      "path": "featureFlags.uploadsEnabled",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Envoi de fichiers",
+          "description": "Permet d’envoyer des fichiers vers le service.",
+          "tooltip": "Coupé : plus aucun fichier n’entre, même par un lien. Les téléchargements continuent."
+        }
+      }
+    },
+    {
+      "id": "features.transfersEnabled",
+      "scope": "admin",
+      "groupId": "admin.operations.features",
+      "section": "features",
+      "sourceGroupId": "features",
+      "path": "featureFlags.transfersEnabled",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Création de partages",
+          "description": "Permet de créer un lien de partage après un envoi.",
+          "tooltip": "Coupé : les partages existants restent en ligne."
+        }
+      }
+    },
+    {
+      "id": "features.publicDownloadsEnabled",
+      "scope": "admin",
+      "groupId": "admin.operations.features",
+      "section": "features",
+      "sourceGroupId": "features",
+      "path": "featureFlags.publicDownloadsEnabled",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Téléchargement par lien",
+          "description": "Permet d’ouvrir un partage et de télécharger ses fichiers.",
+          "tooltip": "Coupé : tous les liens de partage cessent de répondre, sans être supprimés."
+        }
+      }
+    },
+    {
+      "id": "features.fileRequestsEnabled",
+      "scope": "admin",
+      "groupId": "admin.operations.features",
+      "section": "features",
+      "sourceGroupId": "features",
+      "path": "featureFlags.fileRequestsEnabled",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Création de demandes de fichiers",
+          "description": "Permet de créer un lien où d’autres déposent des fichiers.",
+          "tooltip": "Pour l’interdire à certains comptes seulement, utilisez leur profil."
+        }
+      }
+    },
+    {
+      "id": "features.publicFileRequestSubmissionsEnabled",
+      "scope": "admin",
+      "groupId": "admin.operations.features",
+      "section": "features",
+      "sourceGroupId": "features",
+      "path": "featureFlags.publicFileRequestSubmissionsEnabled",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Dépôt dans une demande",
+          "description": "Permet à un visiteur de déposer dans une demande déjà envoyée.",
+          "tooltip": "Coupé : les demandes en cours sont suspendues, sans être supprimées."
+        }
+      }
+    },
+    {
+      "id": "features.guestPassesEnabled",
+      "scope": "admin",
+      "groupId": "admin.operations.features",
+      "section": "features",
+      "sourceGroupId": "features",
+      "path": "featureFlags.guestPassesEnabled",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Création de liens invités",
+          "description": "Permet de prêter un envoi à quelqu’un sans compte.",
+          "tooltip": "Pour l’interdire à certains comptes seulement, utilisez leur profil."
+        }
+      }
+    },
+    {
+      "id": "features.publicGuestPassClaimsEnabled",
+      "scope": "admin",
+      "groupId": "admin.operations.features",
+      "section": "features",
+      "sourceGroupId": "features",
+      "path": "featureFlags.publicGuestPassClaimsEnabled",
+      "type": "boolean",
+      "text": {
+        "fr": {
+          "title": "Envoi par lien invité",
+          "description": "Permet à un invité d’utiliser un lien déjà donné.",
+          "tooltip": "Coupé : les liens invités en cours sont suspendus, sans être supprimés."
+        }
+      }
+    },
+    {
+      "id": "profile.sharingPolicy.publicLinkFormat",
+      "scope": "profile",
+      "groupId": "profile.sharingPolicy",
+      "section": "sharingPolicy",
+      "sourceGroupId": "sharingPolicy",
+      "path": "sharingPolicy.publicLinkFormat",
+      "type": "select",
+      "text": {
+        "fr": {
+          "title": "Forme des liens",
+          "description": "Comment s’écrit la partie personnalisée des nouveaux liens (partages, demandes, liens invités).",
+          "tooltip": "• Mots : cinq mots lisibles, faciles à dicter.\n• Code court : 12 lettres et chiffres par groupes de quatre, sans caractères qui se confondent (0/o, 1/l).\nLes deux sont aussi difficiles à deviner. Les liens déjà créés ne changent pas."
+        }
+      },
+      "options": [
+        {
+          "value": "WORDS",
+          "label": {
+            "fr": "Mots (lune-cadre-orage-velours-pilote)"
+          }
+        },
+        {
+          "value": "CODE",
+          "label": {
+            "fr": "Code court (k7m2-x9qa-3fhp)"
+          }
+        }
+      ]
+    }
+  ]
+}
