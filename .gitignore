@@ -1,0 +1,68 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output and caches
+dist/
+release/
+apps/*/dist/
+packages/*/dist/
+coverage/
+.turbo/
+*.tsbuildinfo
+.vite/
+
+# Environment files and private keys
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Local databases and runtime data
+data/
+apps/api/data/
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+
+# Logs, temporary files, and verification artifacts
+*.log
+.s3aled-dev.log
+tmp/
+tmp-*
+output/
+.playwright-cli/
+test-results/
+playwright-report/
+
+# Local source images and private generated specs
+pictures_original/
+docs/specs/
+docs/interface-theory/
+docs/s3aled-current-system-map.md
+docs/s3aled-implementation-plan.md
+docs/s3aled-user-route-permission-matrix.md
+
+# Local agent configuration
+.agents/
+skills-lock.json
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local historical archives (kept outside version control)
+/backup/
+
+
+# Pages of the wiki, written by scripts/wiki.mjs
+wiki/
+
+# Settings of an assistant on this computer
+.claude/
