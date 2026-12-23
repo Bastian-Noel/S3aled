@@ -2,6 +2,56 @@
 
 Nearly everything is chosen on screen, in **Administration**. A small file, `.env`, holds what must be known before starting.
 
+Nearly 150 settings, all in [the full list](all-settings.md). First, the six that change everything.
+
+## 1. Profiles: one rule for a whole group
+
+<img src="../assets/en/settings-profiles.svg" alt="The size of a transfer goes from 10 to 100 GB in the profile: Lea and Karim follow, the exception of Ines stays at 50 GB" width="100%">
+
+Create one profile per team: space, size, encryption, shares, themes. Change it, and the whole group follows.
+
+**Where:** People, Account profiles · **In detail:** [the seven tabs](#profiles)
+
+## 2. Automations: when… then…
+
+<img src="../assets/en/settings-automations.svg" alt="When storage used reaches 80%, an alert goes to the account" width="100%">
+
+A limit gets close, an account opens, a month begins: S3aled warns or tops up on its own. A simulation shows who would be affected, without doing anything.
+
+**Where:** People, Account profiles, Automations · **In detail:** [conditions, actions and formulas](automations.md)
+
+## 3. Storages: one or several
+
+<img src="../assets/en/storage.svg" alt="When one storage is full, the next takes over" width="100%">
+
+Server disk, S3, R2 or MinIO, together if you like. One is full: the next carries on.
+
+**Where:** Storage, Storages · **In detail:** [add a storage](storage.md)
+
+## 4. Distribution: each file in its place
+
+<img src="../assets/en/settings-routing.svg" alt="Large files go to Archive, encrypted transfers to the server, the rest to the primary storage" width="100%">
+
+Choose by size, type, encryption, profile or origin. **Where would this file go?** tries your rules without sending anything.
+
+**Where:** Storage, Distribution · **In detail:** [several storages](storage.md#several-storages)
+
+## 5. Company sign-in (OIDC)
+
+<img src="../assets/en/settings-oidc.svg" alt="The person clicks, the company checks, S3aled opens the account with the right profile" width="100%">
+
+Microsoft, Google, Okta, Keycloak or another. Each e-mail domain has its rule, and a group can get its own profile. Google does not send groups.
+
+**Where:** People, Accounts, OIDC sign-in then Domains · **In detail:** [accounts](accounts.md)
+
+## 6. E-mails: your server, your words
+
+<img src="../assets/en/settings-email.svg" alt="The template fills in, goes through your provider and lands in Lea's inbox" width="100%">
+
+Choose your provider, test, then rewrite each message with a preview.
+
+**Where:** Service, Emails · **In detail:** [e-mail](email.md)
+
 ## Find a setting
 
 Open `/admin`. At the top, five groups. On the left, the pages of the group. On the page, tabs.

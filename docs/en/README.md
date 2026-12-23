@@ -13,6 +13,14 @@
 | **Understand before choosing** | [How it works](how-it-works.md) · [Security](security.md) · [Licence](../../LICENSE-EXCEPTIONS.md) |
 | **Solve a problem** | [Questions](faq.md) |
 
+## Nearly 150 settings, nothing to code
+
+[![Nearly 150 settings, nothing to code](../assets/en/settings-hero.svg)](settings.md)
+
+Rules for each team, automations, files sent to the right storage, sign-in with the company account. The full list is public: compare.
+
+**[See the settings](settings.md)** · **[The full list](all-settings.md)** · **[Automations](automations.md)**
+
 ## Run a service
 
 | Step | Page |

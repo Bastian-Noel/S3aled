@@ -216,5 +216,17 @@
    "Vertalingen nagekeken door moedertaalsprekers",
    "Externe beveiligingsaudit"
   ]
+ },
+ "settingsHero": {
+  "title": "Bijna 150 instellingen, niets te programmeren",
+  "sub": "Elk team krijgt eigen regels, gewoon op het scherm",
+  "tiles": [
+   "Profielen",
+   "Automatiseringen",
+   "Opslaglocaties",
+   "Verdeling",
+   "Bedrijfslogin",
+   "E-mails"
+  ]
  }
 }

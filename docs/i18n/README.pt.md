@@ -20,6 +20,7 @@
   <a href="#instalar"><b>Instalar</b></a> ·
   <a href="../en/using.md">Enviar e receber</a> ·
   <a href="../en/README.md">Documentação</a> ·
+  <a href="../en/settings.md">Ajustes</a> ·
   <a href="../en/security.md">Segurança</a> ·
   <a href="#licença">Licença</a>
 </p>
@@ -34,6 +35,14 @@
 | ⏳ **Links sob controle**<br>Data de validade, número de downloads, senha, QR code. | 🌍 **14 idiomas**<br>Cada visitante vê o do seu navegador. |
 
 <p align="center"><img src="../assets/pt/flow.svg" alt="Os arquivos vão direto do seu navegador para o seu armazenamento e depois para o destinatário. O S3aled só assina as autorizações." width="100%"></p>
+
+## Quase 150 ajustes, nada para programar
+
+<a href="../en/settings.md"><img src="../assets/pt/settings-hero.svg" alt="Quase 150 ajustes, nada para programar: Perfis, Automações, Armazenamentos, Distribuição, Login da empresa, E-mails" width="100%"></a>
+
+Regras para cada equipe, automações, arquivos guardados no lugar certo, login com a conta da empresa. A lista completa é pública: compare.
+
+<p align="center"><a href="../en/settings.md"><b>Ver os ajustes</b></a> · <a href="../en/all-settings.md"><b>A lista completa</b></a></p>
 
 ## Instalar
 

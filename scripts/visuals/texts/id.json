@@ -216,5 +216,17 @@
    "Terjemahan ditinjau penutur asli",
    "Audit keamanan pihak luar"
   ]
+ },
+ "settingsHero": {
+  "title": "Hampir 150 pengaturan, tanpa pemrograman",
+  "sub": "Setiap tim punya aturan sendiri, langsung dari layar",
+  "tiles": [
+   "Profil",
+   "Otomatisasi",
+   "Penyimpanan",
+   "Distribusi",
+   "Masuk perusahaan",
+   "Email"
+  ]
  }
 }

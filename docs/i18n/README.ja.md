@@ -20,6 +20,7 @@
   <a href="#インストール"><b>インストール</b></a> ·
   <a href="../en/using.md">送受信</a> ·
   <a href="../en/README.md">ドキュメント</a> ·
+  <a href="../en/settings.md">設定</a> ·
   <a href="../en/security.md">セキュリティ</a> ·
   <a href="#ライセンス">ライセンス</a>
 </p>
@@ -34,6 +35,14 @@
 | ⏳ **リンクを管理**<br>有効期限、ダウンロード回数、パスワード、QRコード。 | 🌍 **14の言語**<br>訪問者にはブラウザの言語で表示されます。 |
 
 <p align="center"><img src="../assets/ja/flow.svg" alt="ファイルはブラウザから直接ストレージへ送られ、そこから受信者に届きます。S3aled はアクセス許可に署名するだけです。" width="100%"></p>
+
+## 約150の設定、プログラミング不要
+
+<a href="../en/settings.md"><img src="../assets/ja/settings-hero.svg" alt="約150の設定、プログラミング不要：プロファイル、自動化、ストレージ、振り分け、会社アカウント、メール" width="100%"></a>
+
+チームごとのルール、自動化、適切なストレージへの保存、会社アカウントでのサインイン。全リストを公開しています。ぜひ比べてください。
+
+<p align="center"><a href="../en/settings.md"><b>設定を見る</b></a> · <a href="../en/all-settings.md"><b>全リスト</b></a></p>
 
 ## インストール
 

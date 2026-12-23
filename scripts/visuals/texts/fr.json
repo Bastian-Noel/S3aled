@@ -386,5 +386,139 @@
   "take": "Mettre ma valeur",
   "back": "Reprendre celle du serveur",
   "note": "L'écran le montre verrouillé. Vous pouvez le remplacer, puis revenir en arrière."
+ },
+ "settingsProfiles": {
+  "title": "Changez le profil, tout le groupe suit",
+  "profile": "Profil « Équipe vidéo »",
+  "size": "Taille maximale d'un envoi",
+  "before": "10 Go",
+  "after": "100 Go",
+  "rows": [
+   [
+    "Durée maximale d'un lien",
+    "30 jours"
+   ],
+   [
+    "Chiffrement",
+    "Obligatoire"
+   ],
+   [
+    "Thèmes autorisés",
+    "Tous"
+   ]
+  ],
+  "people": [
+   "Léa",
+   "Karim",
+   "Inès"
+  ],
+  "exception": "exception : 50 Go",
+  "kept": "50 Go",
+  "rule": "Une exception donnée à un compte ne bouge pas"
+ },
+ "settingsAutomations": {
+  "title": "Quand… alors…",
+  "when": "Quand",
+  "then": "Alors",
+  "condition": "Stockage utilisé",
+  "test": "au moins 80 %",
+  "action": "Envoyer une alerte",
+  "message": "Votre espace est presque plein",
+  "person": "Le compte",
+  "moreTitle": "D'autres règles prêtes à l'emploi",
+  "more": [
+   [
+    "Compte créé",
+    "E-mail de bienvenue"
+   ],
+   [
+    "Chaque mois",
+    "Ramener le solde à 20 €"
+   ],
+   [
+    "Solde bas",
+    "Ajouter au portefeuille"
+   ]
+  ]
+ },
+ "settingsRouting": {
+  "title": "La première règle qui correspond décide",
+  "files": [
+   "film.mp4 · 8 Go",
+   "contrat.pdf · chiffré",
+   "photo.jpg · 4 Mo"
+  ],
+  "when": "Quand",
+  "rules": [
+   [
+    "fichier d'au moins 1 Go",
+    "Archive"
+   ],
+   [
+    "envoi chiffré",
+    "Serveur"
+   ],
+   [
+    "Tous les autres envois",
+    "Principal"
+   ]
+  ],
+  "stores": [
+   "Archive",
+   "Serveur",
+   "Principal"
+  ],
+  "notes": [
+   "Amazon S3",
+   "disque local",
+   "Cloudflare R2"
+  ]
+ },
+ "settingsOidc": {
+  "title": "Entrer avec le compte de l'entreprise",
+  "button": "Continuer avec Microsoft",
+  "login": "Se connecter",
+  "provider": "Votre fournisseur",
+  "providerNote": "Microsoft, Google, Okta, Keycloak…",
+  "asks": "vérifie la personne",
+  "gets": "E-mail et groupes",
+  "email": "claire@example.com",
+  "group": "Groupe : Compta",
+  "account": "Compte ouvert",
+  "profile": "Profil « Compta »",
+  "steps": [
+   "La personne clique",
+   "L'entreprise vérifie",
+   "S3aled donne le bon profil"
+  ],
+  "rule": "S3aled ne voit jamais le mot de passe de l'entreprise"
+ },
+ "settingsEmail": {
+  "title": "Du modèle à la boîte de réception",
+  "template": "Modèle",
+  "subject": "{{user.name}}, un lien pour vous",
+  "filled": "Léa, un lien pour vous",
+  "button": "Ouvrir le partage",
+  "provider": "Votre fournisseur",
+  "ok": "Connexion testée",
+  "inbox": "Boîte de Léa",
+  "steps": [
+   "Choisir le fournisseur, puis tester",
+   "Adapter les messages",
+   "Ils partent tout seuls"
+  ],
+  "rule": "Les variables se remplissent seules : nom, lien, date, taille"
+ },
+ "settingsHero": {
+  "title": "Près de 150 réglages, rien à programmer",
+  "sub": "Chaque équipe a ses règles, directement à l'écran",
+  "tiles": [
+   "Profils",
+   "Automatisations",
+   "Stockages",
+   "Répartition",
+   "Accès entreprise",
+   "E-mails"
+  ]
  }
 }

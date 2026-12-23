@@ -7,7 +7,7 @@ import { join, posix } from "node:path";
 
 const REPOSITORY = process.env.GITHUB_REPOSITORY ?? "Bastian-Noel/S3aled";
 const out = "wiki";
-const ORDER = ["README", "install", "settings", "storage", "email", "accounts", "using", "admin", "maintain", "legal", "how-it-works", "security", "faq", "develop"];
+const ORDER = ["README", "install", "settings", "all-settings", "automations", "storage", "email", "accounts", "using", "admin", "maintain", "legal", "how-it-works", "security", "faq", "develop"];
 const folders = { "docs/en": "", "docs/fr": "FR-", "docs/project": "Project-" };
 const heading = (path) => readFileSync(path, "utf8").match(/^# (.+)$/mu)[1].trim();
 const pages = new Map();

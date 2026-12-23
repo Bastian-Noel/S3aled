@@ -386,5 +386,139 @@
   "take": "Set my own value",
   "back": "Use the server's value",
   "note": "The screen shows it locked. You can replace it, then go back."
+ },
+ "settingsProfiles": {
+  "title": "Change the profile, the whole group follows",
+  "profile": "« Video team » profile",
+  "size": "Maximum transfer size",
+  "before": "10 GB",
+  "after": "100 GB",
+  "rows": [
+   [
+    "Maximum link duration",
+    "30 days"
+   ],
+   [
+    "Encryption",
+    "Required"
+   ],
+   [
+    "Allowed themes",
+    "All"
+   ]
+  ],
+  "people": [
+   "Lea",
+   "Karim",
+   "Ines"
+  ],
+  "exception": "exception: 50 GB",
+  "kept": "50 GB",
+  "rule": "An exception given to one account does not move"
+ },
+ "settingsAutomations": {
+  "title": "When… then…",
+  "when": "When",
+  "then": "Then",
+  "condition": "Storage used",
+  "test": "at least 80%",
+  "action": "Send an alert",
+  "message": "Your space is almost full",
+  "person": "The account",
+  "moreTitle": "More rules, ready to use",
+  "more": [
+   [
+    "Account created",
+    "Welcome email"
+   ],
+   [
+    "Every month",
+    "Set the balance to €20"
+   ],
+   [
+    "Low balance",
+    "Add to wallet"
+   ]
+  ]
+ },
+ "settingsRouting": {
+  "title": "The first rule that matches decides",
+  "files": [
+   "film.mp4 · 8 GB",
+   "contract.pdf · encrypted",
+   "photo.jpg · 4 MB"
+  ],
+  "when": "When",
+  "rules": [
+   [
+    "file of at least 1 GB",
+    "Archive"
+   ],
+   [
+    "encrypted transfer",
+    "Server"
+   ],
+   [
+    "All other transfers",
+    "Primary"
+   ]
+  ],
+  "stores": [
+   "Archive",
+   "Server",
+   "Primary"
+  ],
+  "notes": [
+   "Amazon S3",
+   "local disk",
+   "Cloudflare R2"
+  ]
+ },
+ "settingsOidc": {
+  "title": "Get in with the company account",
+  "button": "Continue with Microsoft",
+  "login": "Sign in",
+  "provider": "Your provider",
+  "providerNote": "Microsoft, Google, Okta, Keycloak…",
+  "asks": "checks the person",
+  "gets": "Email and groups",
+  "email": "claire@example.com",
+  "group": "Group: Accounting",
+  "account": "Account opened",
+  "profile": "« Accounting » profile",
+  "steps": [
+   "The person clicks",
+   "The company checks",
+   "S3aled gives the right profile"
+  ],
+  "rule": "S3aled never sees the company password"
+ },
+ "settingsEmail": {
+  "title": "From the template to the inbox",
+  "template": "Template",
+  "subject": "{{user.name}}, a link for you",
+  "filled": "Lea, a link for you",
+  "button": "Open share",
+  "provider": "Your provider",
+  "ok": "Connection tested",
+  "inbox": "Lea's inbox",
+  "steps": [
+   "Choose the provider, then test",
+   "Adapt the messages",
+   "They leave on their own"
+  ],
+  "rule": "Variables fill in by themselves: name, link, date, size"
+ },
+ "settingsHero": {
+  "title": "Nearly 150 settings, nothing to code",
+  "sub": "Each team gets its own rules, straight from the screen",
+  "tiles": [
+   "Profiles",
+   "Automations",
+   "Storages",
+   "Distribution",
+   "Company sign-in",
+   "E-mails"
+  ]
  }
 }

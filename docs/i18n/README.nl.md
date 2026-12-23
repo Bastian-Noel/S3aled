@@ -20,6 +20,7 @@
   <a href="#installeren"><b>Installeren</b></a> ·
   <a href="../en/using.md">Versturen en ontvangen</a> ·
   <a href="../en/README.md">Documentatie</a> ·
+  <a href="../en/settings.md">Instellingen</a> ·
   <a href="../en/security.md">Beveiliging</a> ·
   <a href="#licentie">Licentie</a>
 </p>
@@ -34,6 +35,14 @@
 | ⏳ **Links onder controle**<br>Einddatum, aantal downloads, wachtwoord, QR-code. | 🌍 **14 talen**<br>Elke bezoeker krijgt de taal van zijn browser. |
 
 <p align="center"><img src="../assets/nl/flow.svg" alt="Bestanden gaan rechtstreeks van je browser naar je opslag en daarna naar je ontvanger. S3aled ondertekent alleen de toestemmingen." width="100%"></p>
+
+## Bijna 150 instellingen, niets te programmeren
+
+<a href="../en/settings.md"><img src="../assets/nl/settings-hero.svg" alt="Bijna 150 instellingen, niets te programmeren: Profielen, Automatiseringen, Opslaglocaties, Verdeling, Bedrijfslogin, E-mails" width="100%"></a>
+
+Regels per team, automatiseringen, bestanden op de juiste opslag, inloggen met het bedrijfsaccount. De volledige lijst is openbaar: vergelijk maar.
+
+<p align="center"><a href="../en/settings.md"><b>Bekijk de instellingen</b></a> · <a href="../en/all-settings.md"><b>De volledige lijst</b></a></p>
 
 ## Installeren
 

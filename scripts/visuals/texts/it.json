@@ -216,5 +216,17 @@
     ]
    }
   ]
+ },
+ "settingsHero": {
+  "title": "Quasi 150 impostazioni, niente da programmare",
+  "sub": "Ogni gruppo ha le sue regole, direttamente dallo schermo",
+  "tiles": [
+   "Profili",
+   "Automazioni",
+   "Archiviazioni",
+   "Distribuzione",
+   "Accesso aziendale",
+   "E-mail"
+  ]
  }
 }

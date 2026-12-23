@@ -20,6 +20,7 @@
   <a href="#安装"><b>安装</b></a> ·
   <a href="../en/using.md">发送与接收</a> ·
   <a href="../en/README.md">文档</a> ·
+  <a href="../en/settings.md">设置</a> ·
   <a href="../en/security.md">安全</a> ·
   <a href="#许可证">许可证</a>
 </p>
@@ -34,6 +35,14 @@
 | ⏳ **链接可控**<br>截止日期、下载次数、密码、二维码。 | 🌍 **14 种语言**<br>每位访客看到的是其浏览器的语言。 |
 
 <p align="center"><img src="../assets/zh-Hans/flow.svg" alt="文件从你的浏览器直接进入你的存储，再到收件人。S3aled 只负责签发访问许可。" width="100%"></p>
+
+## 近150项设置，无需编程
+
+<a href="../en/settings.md"><img src="../assets/zh-Hans/settings-hero.svg" alt="近150项设置，无需编程：配置档案、自动化、存储、分配、企业登录、邮件" width="100%"></a>
+
+为每个团队设定规则、自动化、将文件存到合适的位置、使用企业账户登录。完整列表公开，欢迎比较。
+
+<p align="center"><a href="../en/settings.md"><b>查看设置</b></a> · <a href="../en/all-settings.md"><b>完整列表</b></a></p>
 
 ## 安装
 

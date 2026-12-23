@@ -2,6 +2,56 @@
 
 Presque tout se choisit à l'écran, dans l'**Administration**. Un petit fichier, `.env`, contient ce qu'il faut savoir avant de démarrer.
 
+Près de 150 réglages, tous dans [la liste complète](all-settings.md). Voici d'abord les six qui changent tout.
+
+## 1. Les profils : une règle pour tout un groupe
+
+<img src="../assets/fr/settings-profiles.svg" alt="On passe la taille d'un envoi de 10 à 100 Go dans le profil : Léa et Karim suivent, l'exception d'Inès reste à 50 Go" width="100%">
+
+Créez un profil par équipe : place, taille, chiffrement, partages, thèmes. Changez-le, tout le groupe suit.
+
+**Où :** Personnes, Profils de comptes · **En détail :** [les sept onglets](#les-profils)
+
+## 2. Les automatisations : quand… alors…
+
+<img src="../assets/fr/settings-automations.svg" alt="Quand le stockage utilisé atteint 80 %, une alerte part au compte" width="100%">
+
+Une limite approche, un compte s'ouvre, un mois commence : S3aled prévient ou recharge tout seul. Une simulation montre qui serait touché, sans rien faire.
+
+**Où :** Personnes, Profils de comptes, Automatisations · **En détail :** [conditions, actions et formules](automations.md)
+
+## 3. Les stockages : un ou plusieurs
+
+<img src="../assets/fr/storage.svg" alt="Quand un stockage est plein, le suivant prend le relais" width="100%">
+
+Disque du serveur, S3, R2 ou MinIO, ensemble si vous voulez. L'un est plein : le suivant continue.
+
+**Où :** Stockage, Stockages · **En détail :** [ajouter un stockage](storage.md)
+
+## 4. La répartition : chaque fichier à sa place
+
+<img src="../assets/fr/settings-routing.svg" alt="Les gros fichiers vont dans Archive, les envois chiffrés sur le serveur, le reste dans le stockage principal" width="100%">
+
+Choisissez selon la taille, le type, le chiffrement, le profil ou l'origine. **Où irait ce fichier ?** essaie vos règles sans rien envoyer.
+
+**Où :** Stockage, Répartition · **En détail :** [plusieurs stockages](storage.md#plusieurs-stockages)
+
+## 5. La connexion d'entreprise (OIDC)
+
+<img src="../assets/fr/settings-oidc.svg" alt="La personne clique, l'entreprise vérifie, S3aled ouvre le compte avec le bon profil" width="100%">
+
+Microsoft, Google, Okta, Keycloak ou un autre. Chaque domaine d'e-mail a sa règle, et un groupe peut recevoir son propre profil. Google n'envoie pas les groupes.
+
+**Où :** Personnes, Comptes, Connexion OIDC puis Domaines · **En détail :** [comptes](accounts.md)
+
+## 6. Les e-mails : votre serveur, vos mots
+
+<img src="../assets/fr/settings-email.svg" alt="Le modèle se remplit, passe par votre fournisseur et arrive dans la boîte de Léa" width="100%">
+
+Choisissez votre fournisseur, testez, puis réécrivez chaque message avec un aperçu.
+
+**Où :** Service, E-mails · **En détail :** [e-mails](email.md)
+
 ## Trouver un réglage
 
 Ouvrez `/admin`. En haut, cinq groupes. À gauche, les pages du groupe. Sur la page, des onglets.

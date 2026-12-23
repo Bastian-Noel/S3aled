@@ -20,6 +20,7 @@
   <a href="#instalasi"><b>Instalasi</b></a> ·
   <a href="../en/using.md">Kirim dan terima</a> ·
   <a href="../en/README.md">Dokumentasi</a> ·
+  <a href="../en/settings.md">Pengaturan</a> ·
   <a href="../en/security.md">Keamanan</a> ·
   <a href="#lisensi">Lisensi</a>
 </p>
@@ -34,6 +35,14 @@
 | ⏳ **Tautan terkendali**<br>Tanggal berakhir, jumlah unduhan, kata sandi, kode QR. | 🌍 **14 bahasa**<br>Setiap pengunjung mendapat bahasa browsernya. |
 
 <p align="center"><img src="../assets/id/flow.svg" alt="File langsung berpindah dari browser Anda ke penyimpanan Anda, lalu ke penerima. S3aled hanya menandatangani izinnya." width="100%"></p>
+
+## Hampir 150 pengaturan, tanpa pemrograman
+
+<a href="../en/settings.md"><img src="../assets/id/settings-hero.svg" alt="Hampir 150 pengaturan, tanpa pemrograman: Profil, Otomatisasi, Penyimpanan, Distribusi, Masuk perusahaan, Email" width="100%"></a>
+
+Aturan untuk setiap tim, otomatisasi, file di penyimpanan yang tepat, masuk dengan akun perusahaan. Daftar lengkapnya terbuka: bandingkan.
+
+<p align="center"><a href="../en/settings.md"><b>Lihat pengaturan</b></a> · <a href="../en/all-settings.md"><b>Daftar lengkap</b></a></p>
 
 ## Instalasi
 

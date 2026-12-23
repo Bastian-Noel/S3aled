@@ -216,5 +216,17 @@
    "Von Muttersprachlern geprüfte Texte",
    "Externes Sicherheitsaudit"
   ]
+ },
+ "settingsHero": {
+  "title": "Fast 150 Einstellungen, nichts zu programmieren",
+  "sub": "Jedes Team bekommt eigene Regeln, direkt am Bildschirm",
+  "tiles": [
+   "Profile",
+   "Automatisierungen",
+   "Speicher",
+   "Verteilung",
+   "Firmenanmeldung",
+   "E-Mails"
+  ]
  }
 }

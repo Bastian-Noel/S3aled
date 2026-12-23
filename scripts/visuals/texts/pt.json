@@ -216,5 +216,17 @@
     ]
    }
   ]
+ },
+ "settingsHero": {
+  "title": "Quase 150 ajustes, nada para programar",
+  "sub": "Cada equipe tem suas regras, direto na tela",
+  "tiles": [
+   "Perfis",
+   "Automações",
+   "Armazenamentos",
+   "Distribuição",
+   "Login da empresa",
+   "E-mails"
+  ]
  }
 }

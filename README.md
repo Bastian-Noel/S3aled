@@ -20,6 +20,7 @@
   <a href="#install"><b>Install</b></a> ·
   <a href="docs/en/using.md">Send and receive</a> ·
   <a href="docs/en/README.md">Documentation</a> ·
+  <a href="docs/en/settings.md">Settings</a> ·
   <a href="docs/en/security.md">Security</a> ·
   <a href="#licence">Licence</a>
 </p>
@@ -34,6 +35,14 @@
 | ⏳ **Links under control**<br>End date, number of downloads, password, QR code. | 🌍 **14 languages**<br>Each visitor gets the one of their browser. |
 
 <p align="center"><img src="docs/assets/en/flow.svg" alt="Files go straight from your browser to your storage, then to your recipient. S3aled only signs the permissions." width="100%"></p>
+
+## Nearly 150 settings, nothing to code
+
+<a href="docs/en/settings.md"><img src="docs/assets/en/settings-hero.svg" alt="Nearly 150 settings, nothing to code: Profiles, Automations, Storages, Distribution, Company sign-in, E-mails" width="100%"></a>
+
+Rules for each team, automations, files sent to the right storage, sign-in with the company account. The full list is public: compare.
+
+<p align="center"><a href="docs/en/settings.md"><b>See the settings</b></a> · <a href="docs/en/all-settings.md"><b>The full list</b></a></p>
 
 ## Install
 

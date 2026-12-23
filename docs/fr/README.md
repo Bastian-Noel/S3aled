@@ -13,6 +13,14 @@
 | **Comprendre avant de choisir** | [Fonctionnement](how-it-works.md) · [Sécurité](security.md) · [Licence](../../LICENSE-EXCEPTIONS.md) |
 | **Régler un problème** | [Questions](faq.md) |
 
+## Près de 150 réglages, rien à programmer
+
+[![Près de 150 réglages, rien à programmer](../assets/fr/settings-hero.svg)](settings.md)
+
+Des règles par équipe, des automatisations, des fichiers rangés au bon endroit, la connexion avec le compte de l'entreprise. La liste complète est publique : comparez.
+
+**[Voir les réglages](settings.md)** · **[La liste complète](all-settings.md)** · **[Les automatisations](automations.md)**
+
 ## Tenir un service
 
 | Étape | Page |

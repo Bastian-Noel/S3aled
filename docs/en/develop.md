@@ -75,6 +75,8 @@ node scripts/visuals/build.mjs
 
 The look follows the [design charter](../project/design.md).
 
+The page [All settings](all-settings.md) comes from the application's catalogue. After adding a setting: `node scripts/settings-list.mjs`.
+
 ## Publish a version
 
 1. Complete the version in `CHANGELOG.md`, with its date.

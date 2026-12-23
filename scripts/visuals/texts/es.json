@@ -216,5 +216,17 @@
     ]
    }
   ]
+ },
+ "settingsHero": {
+  "title": "Casi 150 ajustes, nada que programar",
+  "sub": "Cada equipo tiene sus reglas, desde la pantalla",
+  "tiles": [
+   "Perfiles",
+   "Automatizaciones",
+   "Almacenamientos",
+   "Reparto",
+   "Acceso de empresa",
+   "Correos"
+  ]
  }
 }
