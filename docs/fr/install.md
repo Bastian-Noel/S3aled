@@ -10,6 +10,7 @@ Il faut une dizaine de minutes, et savoir copier une commande. Trouvez votre sit
 | Windows, sans vouloir installer Docker | [Windows, sans Docker](#windows-sans-docker) | Non |
 | Un serveur loué et un nom de domaine | [Sur un serveur, avec votre domaine](#sur-un-serveur-avec-votre-domaine) | Oui |
 | Une machine à la maison et un nom de domaine | [Chez vous, par un tunnel Cloudflare](#chez-vous-par-un-tunnel-cloudflare) | Oui |
+| Docker, et envie de tout régler vous-même | [Docker Compose, sans l'installateur](#docker-compose-sans-linstallateur) | Au choix |
 | Un NAS Synology, QNAP ou autre | [Sur un NAS](#sur-un-nas) | Au choix |
 | Un serveur web ou un proxy déjà en place | [Derrière votre proxy](#derrière-votre-proxy) | Oui |
 | Un serveur Linux sans Docker | [Linux, sans Docker](#linux-sans-docker) | Oui |
@@ -87,6 +88,82 @@ Aucun port à ouvrir sur la box, et l'adresse de votre domicile reste privée. I
 
 > [!WARNING]
 > Cloudflare limite la taille d'une requête dans son offre gratuite. Les fichiers gardés dans **S3 ou R2** ne passent pas par le tunnel : ils ne sont pas concernés. Si vous gardez les fichiers sur le disque de cette machine, préférez R2 pour les gros.
+
+## Docker Compose, sans l'installateur
+
+L'installateur ne fait qu'écrire deux fichiers et démarrer Docker. Vous pouvez le faire vous-même.
+
+1. Créez un dossier et prenez le fichier [`compose.yml`](../../compose.yml). Il n'y a rien à y modifier.
+   ```sh
+   mkdir s3aled && cd s3aled
+   curl -fsSLO https://raw.githubusercontent.com/Bastian-Noel/S3aled/main/compose.yml
+   ```
+2. À côté, créez un fichier nommé `.env` avec les lignes de votre situation :
+
+   | Situation | `.env` |
+   | --- | --- |
+   | Cet ordinateur seulement | Aucun fichier à créer |
+   | Un serveur et un domaine, `https://` compris | `PUBLIC_URL=https://fichiers.example.com`<br>`COMPOSE_PROFILES=https`<br>`S3ALED_DOMAIN=fichiers.example.com` |
+   | Un tunnel Cloudflare | `PUBLIC_URL=https://fichiers.example.com`<br>`COMPOSE_PROFILES=tunnel`<br>`TUNNEL_TOKEN=…` |
+   | Votre propre proxy | `PUBLIC_URL=https://fichiers.example.com` |
+3. Démarrez. La dernière commande montre le lien du premier compte.
+   ```sh
+   docker compose up -d
+   docker compose logs s3aled
+   ```
+
+Pour mettre à jour : `docker compose pull`, puis `docker compose up -d`. Les autres lignes possibles du `.env` (e-mails, PostgreSQL, disque…) sont dans [Réglages](settings.md).
+
+<details>
+<summary><b>Un seul fichier à coller, pour Portainer ou un serveur</b></summary>
+
+Avec un domaine et son certificat. Remplacez les deux `fichiers.example.com`. Le domaine doit déjà mener au serveur, avec les ports 80 et 443 ouverts.
+
+```yaml
+services:
+  s3aled:
+    image: ghcr.io/bastian-noel/s3aled:latest
+    restart: unless-stopped
+    environment:
+      PUBLIC_URL: https://fichiers.example.com
+      TRUST_PROXY: "true"
+    volumes:
+      - data:/data
+
+  https:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    command: caddy reverse-proxy --from fichiers.example.com --to s3aled:8080
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - certificates:/data
+    depends_on:
+      - s3aled
+
+volumes:
+  data:
+  certificates:
+```
+</details>
+
+<details>
+<summary><b>L'image seule, sans Compose</b></summary>
+
+Elle garde tout dans `/data` et écoute sur le port 8080 :
+
+```sh
+docker run -d --name s3aled --restart unless-stopped \
+  -p 127.0.0.1:8080:8080 -v s3aled-data:/data \
+  -e PUBLIC_URL=http://localhost:8080 \
+  ghcr.io/bastian-noel/s3aled:latest
+docker logs s3aled
+```
+
+Pour l'ouvrir à d'autres, placez-la derrière un proxy en `https://`, mettez cette adresse dans `PUBLIC_URL` et ajoutez `-e TRUST_PROXY=true`.
+</details>
 
 ## Sur un NAS
 
