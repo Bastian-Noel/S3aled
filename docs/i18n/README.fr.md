@@ -39,17 +39,18 @@
 
 <img src="../assets/fr/install.svg" alt="Sur un ordinateur, un serveur loué, un NAS, ou sans Docker" width="100%">
 
-> [!IMPORTANT]
-> Aucune version n'est encore publiée. D'ici là, construisez-le depuis le code source, avec [Docker](https://www.docker.com/products/docker-desktop) :
+Installez [Docker](https://www.docker.com/products/docker-desktop) et ouvrez-le une fois. Lancez ensuite la commande de votre système :
 
+**Windows** (PowerShell)
+```powershell
+irm https://raw.githubusercontent.com/Bastian-Noel/S3aled/main/install/install.ps1 | iex
+```
+**macOS, Linux**
 ```sh
-git clone https://github.com/Bastian-Noel/S3aled.git
-cd S3aled
-docker compose up -d --build
-docker compose logs s3aled
+curl -fsSL https://raw.githubusercontent.com/Bastian-Noel/S3aled/main/install/install.sh | sh
 ```
 
-La dernière commande montre un lien : ouvrez-le pour créer le premier compte. C'est tout.
+Répondez **1** pour l'essayer sur cet ordinateur. À la fin, un lien apparaît : ouvrez-le pour créer le premier compte. C'est tout.
 
 | Votre situation | Guide |
 | --- | --- |

@@ -14,9 +14,8 @@ You need about ten minutes, and to be able to copy a command. Find your situatio
 | A web server or proxy already running | [Behind your own proxy](#behind-your-own-proxy) | Yes |
 | A Linux server without Docker | [Linux, without Docker](#linux-without-docker) | Yes |
 
-> [!IMPORTANT]
-> **No version is published yet.** Until the first one, the ready-made image and the downloads below do not exist. Use
-> [From the source code](#from-the-source-code) instead. These methods were tried on Windows 11, Ubuntu 24.04 and Fedora 45, but not yet on macOS or a real NAS: tell us [what went wrong](https://github.com/Bastian-Noel/S3aled/issues).
+> [!NOTE]
+> These methods were tried on Windows 11, Ubuntu 24.04 and Fedora 45, but not yet on macOS or a real NAS: tell us [what went wrong](https://github.com/Bastian-Noel/S3aled/issues).
 
 > [!NOTE]
 > Anywhere but on your own computer, the site needs an address in `https://`. Without it, browsers refuse to encrypt files. The methods below take care of it, or say who does.

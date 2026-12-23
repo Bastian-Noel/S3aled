@@ -39,17 +39,18 @@
 
 <img src="../assets/id/install.svg" alt="Di komputer, server sewaan, NAS, atau tanpa Docker" width="100%">
 
-> [!IMPORTANT]
-> Belum ada versi yang diterbitkan. Sementara itu, bangun aplikasinya dari kode sumber, dengan [Docker](https://www.docker.com/products/docker-desktop):
+Pasang [Docker](https://www.docker.com/products/docker-desktop) dan buka sekali. Lalu jalankan perintah untuk sistem Anda:
 
+**Windows** (PowerShell)
+```powershell
+irm https://raw.githubusercontent.com/Bastian-Noel/S3aled/main/install/install.ps1 | iex
+```
+**macOS, Linux**
 ```sh
-git clone https://github.com/Bastian-Noel/S3aled.git
-cd S3aled
-docker compose up -d --build
-docker compose logs s3aled
+curl -fsSL https://raw.githubusercontent.com/Bastian-Noel/S3aled/main/install/install.sh | sh
 ```
 
-Perintah terakhir menampilkan sebuah tautan: buka tautan itu untuk membuat akun pertama. Selesai.
+Jawab **1** untuk mencobanya di komputer ini. Di akhir, sebuah tautan muncul: buka tautan itu untuk membuat akun pertama. Selesai.
 
 | Situasi Anda | Panduan |
 | --- | --- |

@@ -14,8 +14,8 @@ Il faut une dizaine de minutes, et savoir copier une commande. Trouvez votre sit
 | Un serveur web ou un proxy déjà en place | [Derrière votre proxy](#derrière-votre-proxy) | Oui |
 | Un serveur Linux sans Docker | [Linux, sans Docker](#linux-sans-docker) | Oui |
 
-> [!IMPORTANT]
-> **Aucune version n'est encore publiée.** D'ici la première, l'image toute prête et les téléchargements ci-dessous n'existent pas. Prenez [Depuis le code source](#depuis-le-code-source) à la place. Ces méthodes ont été essayées sur Windows 11, Ubuntu 24.04 et Fedora 45, mais pas encore sur macOS ni sur un vrai NAS : dites-nous [ce qui coince](https://github.com/Bastian-Noel/S3aled/issues).
+> [!NOTE]
+> Ces méthodes ont été essayées sur Windows 11, Ubuntu 24.04 et Fedora 45, mais pas encore sur macOS ni sur un vrai NAS : dites-nous [ce qui coince](https://github.com/Bastian-Noel/S3aled/issues).
 
 > [!NOTE]
 > Partout ailleurs que sur votre propre ordinateur, le site doit être en `https://`. Sinon, les navigateurs refusent de chiffrer les fichiers. Les méthodes ci-dessous s'en occupent, ou disent qui le fait.

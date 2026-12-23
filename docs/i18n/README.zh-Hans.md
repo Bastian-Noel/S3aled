@@ -39,17 +39,18 @@
 
 <img src="../assets/zh-Hans/install.svg" alt="装在电脑、租用的服务器或 NAS 上，也可以不用 Docker" width="100%">
 
-> [!IMPORTANT]
-> 目前还没有发布任何版本。在此之前，请使用 [Docker](https://www.docker.com/products/docker-desktop) 从源代码构建：
+安装 [Docker](https://www.docker.com/products/docker-desktop) 并打开一次。然后运行适用于您系统的命令：
 
+**Windows** (PowerShell)
+```powershell
+irm https://raw.githubusercontent.com/Bastian-Noel/S3aled/main/install/install.ps1 | iex
+```
+**macOS, Linux**
 ```sh
-git clone https://github.com/Bastian-Noel/S3aled.git
-cd S3aled
-docker compose up -d --build
-docker compose logs s3aled
+curl -fsSL https://raw.githubusercontent.com/Bastian-Noel/S3aled/main/install/install.sh | sh
 ```
 
-最后一条命令会显示一个链接：打开它创建第一个账户。这样就完成了。
+输入 **1** 即可在这台电脑上试用。最后会显示一个链接：打开它创建第一个账户。这样就完成了。
 
 | 你的情况 | 指南 |
 | --- | --- |

@@ -39,17 +39,18 @@
 
 <img src="../assets/ru/install.svg" alt="На компьютере, арендованном сервере, NAS или без Docker" width="100%">
 
-> [!IMPORTANT]
-> Ни одна версия пока не выпущена. До тех пор соберите проект из исходного кода с помощью [Docker](https://www.docker.com/products/docker-desktop):
+Установите [Docker](https://www.docker.com/products/docker-desktop) и откройте его один раз. Затем выполните команду для вашей системы:
 
+**Windows** (PowerShell)
+```powershell
+irm https://raw.githubusercontent.com/Bastian-Noel/S3aled/main/install/install.ps1 | iex
+```
+**macOS, Linux**
 ```sh
-git clone https://github.com/Bastian-Noel/S3aled.git
-cd S3aled
-docker compose up -d --build
-docker compose logs s3aled
+curl -fsSL https://raw.githubusercontent.com/Bastian-Noel/S3aled/main/install/install.sh | sh
 ```
 
-Последняя команда покажет ссылку: откройте её, чтобы создать первый аккаунт. Это всё.
+Ответьте **1**, чтобы попробовать на этом компьютере. В конце появится ссылка: откройте её, чтобы создать первый аккаунт. Это всё.
 
 | Ваша ситуация | Инструкция |
 | --- | --- |

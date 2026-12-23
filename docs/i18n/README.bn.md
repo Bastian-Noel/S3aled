@@ -41,17 +41,18 @@
 
 <img src="../assets/bn/install.svg" alt="কম্পিউটারে, ভাড়া করা সার্ভারে, NAS-এ, বা Docker ছাড়া" width="100%">
 
-> [!IMPORTANT]
-> এখনো কোনো সংস্করণ প্রকাশিত হয়নি। ততদিন সোর্স কোড থেকে [Docker](https://www.docker.com/products/docker-desktop) দিয়ে তৈরি করে নিন:
+[Docker](https://www.docker.com/products/docker-desktop) ইনস্টল করে একবার খুলুন। তারপর আপনার সিস্টেমের কমান্ডটি চালান:
 
+**Windows** (PowerShell)
+```powershell
+irm https://raw.githubusercontent.com/Bastian-Noel/S3aled/main/install/install.ps1 | iex
+```
+**macOS, Linux**
 ```sh
-git clone https://github.com/Bastian-Noel/S3aled.git
-cd S3aled
-docker compose up -d --build
-docker compose logs s3aled
+curl -fsSL https://raw.githubusercontent.com/Bastian-Noel/S3aled/main/install/install.sh | sh
 ```
 
-শেষ কমান্ডটি একটি লিংক দেখায়: প্রথম অ্যাকাউন্ট তৈরি করতে সেটি খুলুন। ব্যস।
+এই কম্পিউটারে চেষ্টা করতে **1** উত্তর দিন। শেষে একটি লিংক দেখা যায়: প্রথম অ্যাকাউন্ট তৈরি করতে সেটি খুলুন। ব্যস।
 
 | আপনার পরিস্থিতি | গাইড |
 | --- | --- |

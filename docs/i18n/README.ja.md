@@ -39,17 +39,18 @@
 
 <img src="../assets/ja/install.svg" alt="パソコン、レンタルサーバー、NAS、または Docker なしで" width="100%">
 
-> [!IMPORTANT]
-> 公開されているバージョンはまだありません。それまでは、[Docker](https://www.docker.com/products/docker-desktop) を使ってソースコードからビルドしてください。
+[Docker](https://www.docker.com/products/docker-desktop) をインストールし、一度開いてください。次に、お使いのシステム用のコマンドを実行します。
 
+**Windows** (PowerShell)
+```powershell
+irm https://raw.githubusercontent.com/Bastian-Noel/S3aled/main/install/install.ps1 | iex
+```
+**macOS, Linux**
 ```sh
-git clone https://github.com/Bastian-Noel/S3aled.git
-cd S3aled
-docker compose up -d --build
-docker compose logs s3aled
+curl -fsSL https://raw.githubusercontent.com/Bastian-Noel/S3aled/main/install/install.sh | sh
 ```
 
-最後のコマンドでリンクが表示されます。開いて最初のアカウントを作成してください。これで完了です。
+このパソコンで試すには **1** と答えてください。最後にリンクが表示されます。開いて最初のアカウントを作成してください。これで完了です。
 
 | 状況 | ガイド |
 | --- | --- |

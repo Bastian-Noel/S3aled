@@ -2,7 +2,7 @@
 
 Versions read `major.minor.patch`. A major version asks something of you. While the number starts with `0`, a minor one may too: it is then written under « To do ».
 
-## 0.2.0 (to be published)
+## 0.2.0 (23 December 2026)
 
 ### To do
 

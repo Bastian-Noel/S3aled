@@ -39,17 +39,18 @@
 
 <img src="../assets/nl/install.svg" alt="Op een computer, een gehuurde server, een NAS, of zonder Docker" width="100%">
 
-> [!IMPORTANT]
-> Er is nog geen versie gepubliceerd. Bouw het tot die tijd zelf vanuit de broncode, met [Docker](https://www.docker.com/products/docker-desktop):
+Installeer [Docker](https://www.docker.com/products/docker-desktop) en open het één keer. Voer daarna de opdracht voor uw systeem uit:
 
+**Windows** (PowerShell)
+```powershell
+irm https://raw.githubusercontent.com/Bastian-Noel/S3aled/main/install/install.ps1 | iex
+```
+**macOS, Linux**
 ```sh
-git clone https://github.com/Bastian-Noel/S3aled.git
-cd S3aled
-docker compose up -d --build
-docker compose logs s3aled
+curl -fsSL https://raw.githubusercontent.com/Bastian-Noel/S3aled/main/install/install.sh | sh
 ```
 
-Het laatste commando toont een link: open die om het eerste account aan te maken. Dat is alles.
+Antwoord **1** om het op deze computer te proberen. Aan het einde verschijnt een link: open die om het eerste account aan te maken. Dat is alles.
 
 | Je situatie | Handleiding |
 | --- | --- |

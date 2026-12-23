@@ -41,17 +41,18 @@
 
 <img src="../assets/hi/install.svg" alt="कंप्यूटर पर, किराए के सर्वर पर, NAS पर, या Docker के बिना" width="100%">
 
-> [!IMPORTANT]
-> अभी तक कोई संस्करण जारी नहीं हुआ है। तब तक इसे सोर्स कोड से, [Docker](https://www.docker.com/products/docker-desktop) के साथ बनाएँ:
+[Docker](https://www.docker.com/products/docker-desktop) इंस्टॉल करें और उसे एक बार खोलें। फिर अपने सिस्टम का कमांड चलाएँ:
 
+**Windows** (PowerShell)
+```powershell
+irm https://raw.githubusercontent.com/Bastian-Noel/S3aled/main/install/install.ps1 | iex
+```
+**macOS, Linux**
 ```sh
-git clone https://github.com/Bastian-Noel/S3aled.git
-cd S3aled
-docker compose up -d --build
-docker compose logs s3aled
+curl -fsSL https://raw.githubusercontent.com/Bastian-Noel/S3aled/main/install/install.sh | sh
 ```
 
-आखिरी कमांड एक लिंक दिखाता है: पहला अकाउंट बनाने के लिए उसे खोलें। बस इतना ही।
+इसी कंप्यूटर पर आज़माने के लिए **1** उत्तर दें। अंत में एक लिंक दिखता है: पहला अकाउंट बनाने के लिए उसे खोलें। बस इतना ही।
 
 | आपकी स्थिति | गाइड |
 | --- | --- |

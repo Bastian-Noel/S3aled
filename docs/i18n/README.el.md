@@ -39,17 +39,18 @@
 
 <img src="../assets/el/install.svg" alt="Σε υπολογιστή, νοικιασμένο διακομιστή, NAS ή χωρίς Docker" width="100%">
 
-> [!IMPORTANT]
-> Δεν έχει δημοσιευτεί ακόμη καμία έκδοση. Μέχρι τότε, φτιάξτε την από τον πηγαίο κώδικα, με το [Docker](https://www.docker.com/products/docker-desktop):
+Εγκαταστήστε το [Docker](https://www.docker.com/products/docker-desktop) και ανοίξτε το μία φορά. Έπειτα εκτελέστε την εντολή για το σύστημά σας:
 
+**Windows** (PowerShell)
+```powershell
+irm https://raw.githubusercontent.com/Bastian-Noel/S3aled/main/install/install.ps1 | iex
+```
+**macOS, Linux**
 ```sh
-git clone https://github.com/Bastian-Noel/S3aled.git
-cd S3aled
-docker compose up -d --build
-docker compose logs s3aled
+curl -fsSL https://raw.githubusercontent.com/Bastian-Noel/S3aled/main/install/install.sh | sh
 ```
 
-Η τελευταία εντολή εμφανίζει έναν σύνδεσμο: ανοίξτε τον για να δημιουργήσετε τον πρώτο λογαριασμό. Αυτό είναι όλο.
+Απαντήστε **1** για να το δοκιμάσετε σε αυτόν τον υπολογιστή. Στο τέλος εμφανίζεται ένας σύνδεσμος: ανοίξτε τον για να δημιουργήσετε τον πρώτο λογαριασμό. Αυτό είναι όλο.
 
 | Η περίπτωσή σας | Οδηγός |
 | --- | --- |
