@@ -76,7 +76,7 @@ else
   mv .env.new .env
 fi
 
-docker compose pull || stop "The image could not be downloaded. Check the internet connection, then run this command again."
+docker compose pull || stop "The image could not be downloaded. Check the internet connection. If the message above says « denied », an old sign-in to GitHub is saved in Docker: run docker logout ghcr.io. Then run this command again."
 docker compose up -d || stop "Docker could not start S3aled. If the port is already used, write another one in $DIR/.env, in S3ALED_PORT and in PUBLIC_URL, then run this command again."
 
 say "Starting…"

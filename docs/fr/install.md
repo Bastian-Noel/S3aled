@@ -305,6 +305,7 @@ Il est dans le journal. Il change à chaque démarrage, et sert une fois.
 | Ce que vous voyez | Que faire |
 | --- | --- |
 | « Docker is not started » | Ouvrez Docker Desktop, attendez qu'il indique *running*, relancez la commande |
+| « denied », au téléchargement de l'image | Un ancien identifiant GitHub est resté dans Docker. Lancez `docker logout ghcr.io`, puis recommencez |
 | La page ne s'ouvre pas, sur un serveur | Vérifiez que le domaine mène au serveur, et que les ports 80 et 443 sont ouverts |
 | « port is already allocated » | Un autre programme l'utilise. Écrivez `S3ALED_PORT=8081` dans `.env`, et le même port dans `PUBLIC_URL` |
 | La page s'ouvre, mais l'envoi échoue aussitôt | `PUBLIC_URL` doit être exactement l'adresse de votre navigateur. Avec S3 ou R2, vérifiez la [règle CORS](storage.md#autoriser-le-site-cors) |

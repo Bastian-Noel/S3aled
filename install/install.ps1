@@ -58,7 +58,7 @@ function Install-S3aled {
     }
 
     docker compose pull
-    if ($LASTEXITCODE -ne 0) { throw 'The image could not be downloaded. Check the internet connection.' }
+    if ($LASTEXITCODE -ne 0) { throw 'The image could not be downloaded. Check the internet connection. If the message above says denied, an old sign-in to GitHub is saved in Docker: run docker logout ghcr.io, then this command again.' }
     docker compose up -d
     if ($LASTEXITCODE -ne 0) { throw "Docker could not start S3aled. If the port is already used, write another one in $folder\.env, in S3ALED_PORT and in PUBLIC_URL, then run this command again." }
 

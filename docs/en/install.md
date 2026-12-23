@@ -305,6 +305,7 @@ It is in the log. It changes at every start, and works once.
 | What you see | What to do |
 | --- | --- |
 | « Docker is not started » | Open Docker Desktop, wait until it says *running*, run the command again |
+| « denied », when downloading the image | An old sign-in to GitHub is saved in Docker. Run `docker logout ghcr.io`, then start again |
 | The page does not open, on a server | Check that the domain points to the server, and that ports 80 and 443 are open |
 | « port is already allocated » | Another program uses it. Write `S3ALED_PORT=8081` in `.env`, and the same port in `PUBLIC_URL` |
 | The page opens, but sending fails at once | `PUBLIC_URL` must be exactly the address in your browser. With S3 or R2, check the [CORS rule](storage.md#allow-the-site-cors) |
