@@ -207,12 +207,12 @@
    "S3, R2, dan disk server",
    "Akun, domain, login perusahaan",
    "Peringatan, statistik, cadangan",
-   "14 bahasa"
+   "14 bahasa",
+   "Versi pertama diterbitkan"
   ],
   "nextTitle": "Lanjutan",
   "next": [
-   "Versi pertama diterbitkan",
-   "Docker diuji di Linux, macOS, dan NAS",
+   "Docker diuji di macOS dan NAS",
    "Terjemahan ditinjau penutur asli",
    "Audit keamanan pihak luar"
   ]

@@ -118,12 +118,12 @@
    "S3, R2 et disque du serveur",
    "Comptes, domaines, connexion d'entreprise",
    "Alertes, statistiques, sauvegardes",
-   "14 langues"
+   "14 langues",
+   "Première version publiée"
   ],
   "nextTitle": "Ensuite",
   "next": [
-   "Première version publiée",
-   "Docker essayé sur Linux, macOS et NAS",
+   "Docker essayé sur macOS et NAS",
    "Traductions relues par des natifs",
    "Audit de sécurité extérieur"
   ]
@@ -216,5 +216,175 @@
     ]
    }
   ]
+ },
+ "settingsMap": {
+  "title": "Cinq groupes, dix-sept pages",
+  "search": "Rechercher un réglage",
+  "groups": [
+   {
+    "name": "Suivi",
+    "hint": "Ce qui se passe sur le service.",
+    "pages": [
+     [
+      "Vue d'ensemble",
+      "Activité et état du service"
+     ],
+     [
+      "Statistiques",
+      "L'usage dans le temps"
+     ],
+     [
+      "Alertes",
+      "Ce qui demande votre attention"
+     ],
+     [
+      "Demandes de limites",
+      "Validation des demandes"
+     ],
+     [
+      "Signalements",
+      "Liens signalés et blocage"
+     ],
+     [
+      "Journal",
+      "Qui a fait quoi, et quand"
+     ]
+    ]
+   },
+   {
+    "name": "Personnes",
+    "hint": "Qui entre, et avec quels droits.",
+    "pages": [
+     [
+      "Comptes",
+      "Créer, modifier, désactiver"
+     ],
+     [
+      "Profils de comptes",
+      "Limites et droits communs"
+     ],
+     [
+      "Connexion et mots de passe",
+      "Sessions, règles, phrases secrètes"
+     ]
+    ]
+   },
+   {
+    "name": "Stockage",
+    "hint": "Où vont les fichiers, et combien de temps.",
+    "pages": [
+     [
+      "Stockages",
+      "Principal, secondaires, connexion"
+     ],
+     [
+      "Répartition",
+      "Quel fichier va où"
+     ],
+     [
+      "Limites",
+      "Place du service et de chacun"
+     ],
+     [
+      "Nettoyage",
+      "Durées de conservation"
+     ]
+    ]
+   },
+   {
+    "name": "Service",
+    "hint": "Ce qui fait tourner l'application.",
+    "pages": [
+     [
+      "Tarification",
+      "Prix, monnaie et jetons"
+     ],
+     [
+      "E-mails",
+      "Serveur d'envoi et modèles"
+     ],
+     [
+      "Exploitation",
+      "Sauvegardes, configuration, fonctions"
+     ],
+     [
+      "Application installée",
+      "Installation, icône, hors connexion"
+     ]
+    ]
+   },
+   {
+    "name": "Public",
+    "hint": "Ce que voient vos visiteurs.",
+    "pages": [
+     [
+      "Identité",
+      "Nom, thème, logo et favicon"
+     ],
+     [
+      "Pages légales",
+      "Mentions, confidentialité, contact"
+     ],
+     [
+      "Données personnelles",
+      "Demandes et modèles de documents"
+     ]
+    ]
+   }
+  ]
+ },
+ "settingsOrder": {
+  "title": "Du général au particulier",
+  "steps": [
+   "Le service",
+   "Le profil « Équipe »",
+   "Le compte de Léa",
+   "L'envoi de Léa"
+  ],
+  "notes": [
+   "la limite de tous",
+   "plus strict pour un groupe",
+   "une exception",
+   "le choix du jour"
+  ],
+  "values": [
+   "90 jours",
+   "30 jours",
+   "60 jours",
+   "7 jours"
+  ],
+  "what": "Durée d'un lien",
+  "rule": "Le compte passe avant le profil, et rien ne dépasse le service"
+ },
+ "settingsSearch": {
+  "title": "Ctrl K trouve un réglage par son nom",
+  "typed": "session",
+  "results": [
+   [
+    "Sessions par utilisateur",
+    "Connexion et mots de passe · Sécurité"
+   ],
+   [
+    "Durée maximale de session",
+    "Connexion et mots de passe · Sécurité"
+   ]
+  ],
+  "page": "Connexion et mots de passe",
+  "fields": [
+   "Durée maximale de session",
+   "Inactivité maximale",
+   "Sessions par utilisateur"
+  ]
+ },
+ "settingsLock": {
+  "title": "Un réglage écrit dans .env",
+  "field": "Nom de l'application",
+  "server": "Envois Martin",
+  "own": "Studio Martin",
+  "from": "Défini sur le serveur par APP_NAME",
+  "mine": "Remplace APP_NAME, défini sur le serveur",
+  "take": "Mettre ma valeur",
+  "back": "Reprendre celle du serveur",
+  "note": "L'écran le montre verrouillé. Vous pouvez le remplacer, puis revenir en arrière."
  }
 }

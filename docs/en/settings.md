@@ -2,12 +2,121 @@
 
 Nearly everything is chosen on screen, in **Administration**. A small file, `.env`, holds what must be known before starting.
 
-## Where a setting comes from
+## Find a setting
 
-1. **`.env`**, if it is written there. The screen then shows it locked, and **Set my own value** replaces it.
-2. **Administration**, for the whole service.
-3. **The account profile**, which can be stricter or more generous for some people.
-4. **The account itself**, for an exception.
+Open `/admin`. At the top, five groups. On the left, the pages of the group. On the page, tabs.
+
+<img src="../assets/en/settings-map.svg" alt="The five groups of the administration and their pages: Monitoring, People, Storage, Service, Public" width="100%">
+
+Faster: press `Ctrl K` and type a word. The setting you pick opens and lights up.
+
+<img src="../assets/en/settings-search.svg" alt="Type « session », pick a result, and the page opens on the right setting" width="100%">
+
+| I want to… | I open |
+| --- | --- |
+| Change the name or the logo | **Public, Identity** |
+| Allow larger files | **People, Account profiles, Limits** |
+| Make links last longer | **People, Account profiles, Limits** |
+| Add a storage | **Storage, Storages** |
+| Let a team create its accounts | **People, Accounts, Domains** |
+| Make encryption compulsory | **People, Account profiles, Upload** |
+| Send e-mails | **Service, Emails** |
+| Be told about a problem | **Monitoring, Alerts, Settings** |
+| Close the site for a while | **Service, Operations, Maintenance** |
+
+An administrator sees only the pages their rights allow. At the bottom of a page, **Also set elsewhere** leads to the settings that go with it.
+
+## What each page holds
+
+### Monitoring: what is happening
+
+| Page | What you find |
+| --- | --- |
+| **Overview** | The state of the service and what is waiting for you |
+| **Statistics** | Activity, files, shares, accounts, and the state right now |
+| **Alerts** | Alerts in progress and archived. The **Settings** tab chooses which ones reach you, and at which addresses |
+| **Limit requests** | Requests for space or credits, to accept or refuse |
+| **Reports** | Links reported by visitors, and how to block them |
+| **Activity log** | Who did what, and when |
+
+### People: who gets in, with what rights
+
+| Page | Tab | What you set |
+| --- | --- | --- |
+| **Accounts** | List | Create, edit, deactivate an account. Give it a role, a profile, an exception |
+| | Domains | Who may open an account, from their e-mail address |
+| | OIDC sign-in | Sign-in with the company account |
+| **Account profiles** | | Everything a group of people can do: see [Profiles](#profiles) |
+| **Sign-in and passwords** | Sign-in | Length of a session, inactivity, number of devices, attempts before blocking |
+| | Passwords | Length, required characters, forced change, reset |
+| | Passphrases | Number of words, dictionaries, separator |
+
+### Storage: where files go, for how long
+
+| Page | What you set |
+| --- | --- |
+| **Storages** | Add S3, R2 or a disk, test, pause, choose the primary one |
+| **Distribution** | Which file goes where: size, type, profile or origin |
+| **Limits** | The space of the whole service, and of each storage |
+| **Cleanup** | How long to keep details, history and received files. Cleaning of leftovers |
+
+### Service: what keeps the app running
+
+| Page | Tab | What you set |
+| --- | --- | --- |
+| **Pricing** | Display, Prices, Downloads, Advanced | Currency or tokens, the price of sending, storing and downloading, discounts |
+| **Emails** | | The mail server, the sender, the message templates |
+| **Operations** | Maintenance | Close the site with a message. How long the log is kept |
+| | Backups | The encrypted copy of each day, and where it goes |
+| | Features | Turn off sending, shares, requests or guest links for everyone |
+| | Technical limits | Actions and downloads per minute, how long an upload may take |
+| | Configuration | Export and import the settings |
+| | Server values | What was read from `.env` |
+| **Installed app** | Installation, Name and icon, Display | S3aled as an app, on a phone or a computer |
+
+### Public: what your visitors see
+
+| Page | Tab | What you set |
+| --- | --- | --- |
+| **Identity** | Name and themes, Logo, Favicon | The name, the default theme, the images |
+| **Legal pages** | Contact and countries, then one page per tab | The texts the law asks for: see [Legal pages](legal.md) |
+| **Personal data** | Requests, Handled, Countries and templates | The requests of your users, and the documents you keep |
+
+## Profiles
+
+A profile sets a whole group at once. The **Default** profile is for everyone; the others change only what differs.
+
+| Tab | What you set |
+| --- | --- |
+| **Limits** | Space, size of a file and of a transfer, how long links last, number of transfers and downloads |
+| **Upload** | File types allowed or refused, folders, ZIP, encryption, file checks, unlimited downloads |
+| **Share** | Link style, links by e-mail or reserved for addresses, file requests, guest links |
+| **Credits and quotas** | Free, a monthly budget or credits. Usage alerts. The right to ask for more |
+| **Interface** | The menu and its order, drag and drop, paste |
+| **Account and notifications** | Themes to choose from, time zone, notifications, password |
+| **Automations** | « When… then… » rules, for this group |
+
+## What people set for themselves
+
+In **Settings**, each person chooses for themselves, within what their profile allows:
+
+| Group | Pages |
+| --- | --- |
+| **My account** | Overview, profile, appearance and language, notifications |
+| **Security and data** | Password and two-step sign-in, connected devices, credits and limits, copy and deletion of their data |
+
+## Which value wins
+
+<img src="../assets/en/settings-order.svg" alt="How long a link lasts: 90 days for the service, 30 for the profile, 60 for Lea's account, 7 for her transfer" width="100%">
+
+1. **The service** sets a ceiling: nothing exceeds it.
+2. **The profile** gives the value for a whole group.
+3. **The account** can have an exception, wider or stricter.
+4. **The transfer**: each person chooses, within what they are allowed.
+
+A service value written in `.env` comes before the screen. You can replace it, then go back to it:
+
+<img src="../assets/en/settings-lock.svg" alt="The name written in .env shows locked. « Set my own value » replaces it, « Use the server's value » goes back" width="100%">
 
 After a change in `.env`: `docker compose up -d`, or `sudo systemctl restart s3aled`.
 

@@ -118,12 +118,12 @@
    "S3, R2 y disco del servidor",
    "Cuentas, dominios, acceso de empresa",
    "Alertas, estadísticas, copias",
-   "14 idiomas"
+   "14 idiomas",
+   "Primera versión publicada"
   ],
   "nextTitle": "Próximamente",
   "next": [
-   "Primera versión publicada",
-   "Docker probado en Linux, macOS y NAS",
+   "Docker probado en macOS y NAS",
    "Traducciones revisadas por nativos",
    "Auditoría de seguridad externa"
   ]

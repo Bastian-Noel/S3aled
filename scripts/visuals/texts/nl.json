@@ -207,12 +207,12 @@
    "S3, R2 en serverschijf",
    "Accounts, domeinen, bedrijfslogin",
    "Waarschuwingen, statistieken, back-ups",
-   "14 talen"
+   "14 talen",
+   "Eerste gepubliceerde versie"
   ],
   "nextTitle": "Hierna",
   "next": [
-   "Eerste gepubliceerde versie",
-   "Docker getest op Linux, macOS en NAS",
+   "Docker getest op macOS en NAS",
    "Vertalingen nagekeken door moedertaalsprekers",
    "Externe beveiligingsaudit"
   ]

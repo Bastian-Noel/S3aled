@@ -207,12 +207,12 @@
    "S3, R2 und Serverfestplatte",
    "Konten, Domains, Firmenanmeldung",
    "Warnungen, Statistiken, Backups",
-   "14 Sprachen"
+   "14 Sprachen",
+   "Erste veröffentlichte Version"
   ],
   "nextTitle": "Danach",
   "next": [
-   "Erste veröffentlichte Version",
-   "Docker-Test auf Linux, macOS und NAS",
+   "Docker-Test auf macOS und NAS",
    "Von Muttersprachlern geprüfte Texte",
    "Externes Sicherheitsaudit"
   ]

@@ -176,6 +176,64 @@ ${[[t.done, t.doneTitle, C.sage, C.sageDeep, 72], [t.next, t.nextTitle, C.peach,
     }).join("");
     return svg(1100, y + 44, t.title, LOGO, `${sheet(30, 26, 1040, y - 8)}${title(t.title, 72, 88, 780)}<g>${logo(1012, 40, 0.8)}</g>${body}`);
   },
+  settingsMap(t) {
+    const tones = [[C.mist, C.blueDeep], [C.sage, C.sageDeep], [C.peach, "#94703f"], [C.rose, C.roseDeep], [C.blueSoft, C.blueDeep]];
+    const seconds = 20;
+    const step = 100 / t.groups.length;
+    const moves = t.groups.map((_, index) => `${index ? `${(index * step).toFixed(1)}%,` : "0%,"}${((index + 1) * step - 3).toFixed(1)}%{transform:translateX(${index * 142}px)}`).join("");
+    const phases = t.groups.map((_, index) => {
+      const from = index * step;
+      const to = from + step;
+      return `.g${index}{opacity:${index ? 0 : 1};animation:g${index} ${seconds}s linear infinite}@keyframes g${index}{${index ? `0%,${(from - 1.5).toFixed(1)}%{opacity:0}${from.toFixed(1)}%` : "0%"},${(to - 3).toFixed(1)}%{opacity:1}${(to - 1.5).toFixed(1)}%,100%{opacity:${index ? 0 : 0}}${index ? "" : "99%{opacity:0}"}}`;
+    }).join("");
+    const control = (index, dark) => [
+      `<rect y="8" width="150" height="10" rx="5" fill="${C.line}"/><rect x="344" width="48" height="26" rx="13" fill="${dark}"/><circle class="sw" cx="379" cy="13" r="9" fill="${C.card}"/>`,
+      `<rect width="120" height="10" rx="5" fill="${C.line}"/><rect y="26" width="392" height="8" rx="4" fill="${C.line}"/><clipPath id="k${index}"><rect y="16" width="392" height="28" rx="4"/></clipPath><g clip-path="url(#k${index})"><g class="sl"><rect x="-392" y="26" width="392" height="8" rx="4" fill="${dark}"/><circle cy="30" r="10" fill="${C.card}" stroke="${dark}" stroke-width="4"/></g></g>`,
+      `<rect y="12" width="130" height="10" rx="5" fill="${C.line}"/>${[0, 1, 2].map((item) => `<rect x="${260 + item * 46}" width="40" height="32" rx="9" fill="${item === index % 3 ? dark : C.paper}" stroke="${C.line}" stroke-width="1.5"/>`).join("")}`,
+    ];
+    return svg(1100, 640, `${t.title}. ${t.groups.map((group) => `${group.name}: ${group.pages.map(([name]) => name).join(", ")}`).join(". ")}`, `.tab{animation:tab ${seconds}s ease-in-out infinite}@keyframes tab{${moves}}${phases}.sw{animation:sw 4s ease-in-out infinite}@keyframes sw{0%,40%,100%{transform:none}55%,85%{transform:translateX(-22px)}}.sl{animation:sl 5s ease-in-out infinite;transform:translateX(250px)}@keyframes sl{0%,100%{transform:translateX(250px)}50%{transform:translateX(130px)}}`, `${sheet(30, 26, 1040, 580)}${title(t.title, 72, 84, 900)}
+<g transform="translate(72 112)"><g filter="url(#lift)">${screen(956, 454)}</g>
+<rect x="22" y="44" width="716" height="46" rx="14" fill="${C.paper}"/><g class="tab"><rect x="25" y="47" width="142" height="40" rx="12" fill="${C.ink}"/></g>
+${t.groups.map((group, index) => `${text(group.name, 96 + index * 142, 73, { size: 16, weight: 600, anchor: "middle", width: 128, max: 1, fill: C.soft })}<g class="g${index}">${text(group.name, 96 + index * 142, 73, { size: 16, weight: 600, anchor: "middle", width: 128, max: 1, fill: C.paper })}</g>`).join("")}
+<rect x="754" y="44" width="180" height="46" rx="14" fill="${C.card}" stroke="${C.line}" stroke-width="1.5"/><circle cx="777" cy="65" r="7" fill="none" stroke="${C.soft}" stroke-width="2.4"/><path d="M782 70l6 6" stroke="${C.soft}" stroke-width="2.4" stroke-linecap="round"/>${text(t.search, 797, 72, { size: 13.5, width: 128, max: 1, fill: C.soft })}
+${t.groups.map((group, index) => `<g class="g${index}">${group.pages.map(([name, hint], row) => `<g transform="translate(22 ${108 + row * 55})"><rect width="430" height="48" rx="13" fill="${row ? "none" : tones[index][0]}" opacity="${row ? 1 : 0.6}"/><circle cx="25" cy="24" r="6" fill="${tones[index][1]}"/>${text(name, 46, 21, { size: 16, weight: 600, width: 370, max: 1 })}${text(hint, 46, 39, { size: 13, width: 370, max: 1, fill: C.soft })}</g>`).join("")}
+<g transform="translate(486 108)"><rect width="448" height="322" rx="18" fill="${C.paper}" stroke="${C.line}" stroke-width="1.5"/><path d="M0 18a18 18 0 0 1 18-18H430a18 18 0 0 1 18 18V26H0Z" fill="${tones[index][0]}"/>${text(group.pages[0][0], 28, 66, { size: 25, serif: true, width: 390, max: 1 })}${text(group.hint, 28, 94, { size: 15, width: 390, max: 1, fill: C.soft })}${control(index, tones[index][1]).map((item, row) => `<g transform="translate(28 ${134 + row * 62})">${item}</g>`).join("")}</g></g>`).join("")}</g>`);
+  },
+  settingsOrder(t) {
+    const tones = [[C.mist, C.blueDeep], [C.sage, C.sageDeep], [C.peach, "#94703f"], [C.rose, C.roseDeep]];
+    const art = [
+      `<g transform="translate(8 0)">${[0, 1, 2].map((index) => `<g transform="translate(0 ${index * 25})"><rect width="90" height="20" rx="6" fill="${[C.blue, C.sage, C.rose][index]}"/><path d="M12 10h28" stroke="${C.card}" stroke-width="3.5" stroke-linecap="round"/><circle cx="76" cy="10" r="3.500" fill="${C.card}"/></g>`).join("")}</g>`,
+      `<g transform="translate(-2 6)"><g transform="translate(0 4) scale(.85)">${person(C.mist, C.blue)}</g><g transform="translate(64 4) scale(.85)">${person(C.rose, C.roseDeep)}</g><g transform="translate(29 0)">${person(C.sage, C.sageDeep)}</g></g>`,
+      `<g transform="translate(24 2) scale(1.06)">${person(C.peach, "#c39c68")}</g>`,
+      `<g transform="translate(24 0)">${file(C.roseDeep)}</g>`,
+    ];
+    return svg(1100, 440, `${t.title}. ${t.what}: ${t.steps.map((step, index) => `${step}, ${t.values[index]}`).join("; ")}. ${t.rule}`, `${FLOAT}.v{animation:v 8s ease-in-out infinite}@keyframes v{0%,18%,100%{transform:none}6%{transform:scale(1.12)}}`, `${sheet(30, 26, 1040, 382)}${title(t.title, 72, 84, 900)}${text(t.what, 72, 112, { size: 16, width: 900, max: 1, fill: C.soft })}
+${[0, 1, 2].map((index) => road(`M${286 + index * 243} 236H${309 + index * 243}`, C.soft, { count: 1, seconds: 1.6, radius: 4.5 })).join("")}
+${t.steps.map((step, index) => `<g transform="translate(${72 + index * 243} 142)"><rect width="211" height="200" rx="22" fill="${C.card}" stroke="${C.line}" stroke-width="1.5"/><g transform="translate(52 -10)"><g class="${["f", "f2", "f3", "f"][index]}" filter="url(#lift)">${art[index]}</g></g>${text(step, 105, 102, { size: 17, weight: 600, anchor: "middle", width: 194, max: 1 })}${text(t.notes[index], 105, 123, { size: 13.5, anchor: "middle", width: 194, max: 1, fill: C.soft })}<g transform="translate(105 162)"><g class="v" style="animation-delay:${index * 2}s"><rect x="-56" y="-18" width="112" height="36" rx="18" fill="${tones[index][0]}"/>${text(t.values[index], 0, 6, { size: 17, weight: 700, anchor: "middle", width: 100, max: 1, fill: C.ink })}</g></g></g>`).join("")}
+${text(t.rule, 550, 380, { size: 15, anchor: "middle", width: 940, max: 1, fill: C.blueDeep, weight: 600 })}`);
+  },
+  settingsSearch(t) {
+    const seconds = 10;
+    const typed = Math.round(widthOf(t.typed, 20));
+    const steps = [...t.typed].length;
+    return svg(1100, 480, `${t.title}. ${t.results.map((row) => row.join(", ")).join(". ")}`, `.ty{animation:ty ${seconds}s steps(${steps}) infinite}@keyframes ty{0%,6%{transform:translateX(-${typed}px)}22%,100%{transform:none}}.ca{animation:ca ${seconds}s steps(${steps}) infinite}@keyframes ca{0%,6%{transform:translateX(-${typed}px)}22%,100%{transform:none}}.r0,.r1{animation:rr ${seconds}s ease-out infinite}.r1{animation-name:rs}@keyframes rr{0%,22%{opacity:0;transform:translateY(-8px)}27%,100%{opacity:1;transform:none}}@keyframes rs{0%,25%{opacity:0;transform:translateY(-8px)}30%,100%{opacity:1;transform:none}}.pick{animation:pick ${seconds}s linear infinite}@keyframes pick{0%,44%{opacity:0}47%,100%{opacity:1}}.mouse{animation:mouse ${seconds}s ease-in-out infinite}@keyframes mouse{0%,30%{transform:translate(90px,56px)}44%,49%{transform:none}47%{transform:scale(.86)}60%,100%{transform:translate(40px,60px)}}.go{animation:go ${seconds}s ease-out infinite}@keyframes go{0%,50%{opacity:.25}56%,100%{opacity:1}}.hit{animation:hit ${seconds}s ease-in-out infinite}@keyframes hit{0%,55%{opacity:0}60%{opacity:1}68%{opacity:.35}76%,96%{opacity:1}100%{opacity:0}}`, `${sheet(30, 26, 1040, 420)}${title(t.title, 72, 84, 900)}
+<g transform="translate(72 122)"><rect width="440" height="58" rx="16" fill="${C.card}" stroke="${C.blue}" stroke-width="2.5" filter="url(#lift)"/><circle cx="31" cy="27" r="9" fill="none" stroke="${C.soft}" stroke-width="3"/><path d="M38 34l8 8" stroke="${C.soft}" stroke-width="3" stroke-linecap="round"/><clipPath id="s"><rect x="62" y="8" width="280" height="42"/></clipPath><g clip-path="url(#s)"><clipPath id="s2"><rect class="ty" x="62" y="8" width="${typed}" height="42"/></clipPath><g clip-path="url(#s2)">${text(t.typed, 62, 36, { size: 20, extra: `textLength="${typed}"` })}</g><rect class="ca" x="${62 + typed}" y="17" width="2.5" height="25" fill="${C.blueDeep}"/></g><rect x="364" y="14" width="60" height="30" rx="8" fill="${C.paper}" stroke="${C.line}" stroke-width="1.5"/>${text("Ctrl K", 394, 34, { size: 13.5, weight: 600, anchor: "middle", fill: C.soft })}
+<rect y="74" width="440" height="${24 + t.results.length * 80}" rx="18" fill="${C.card}" stroke="${C.line}" stroke-width="1.5"/>
+${t.results.map(([name, where], index) => `<g class="r${index}"><g transform="translate(12 ${86 + index * 80})">${index ? `<rect class="pick" width="416" height="72" rx="13" fill="${C.blueSoft}"/>` : ""}${text(name, 20, 31, { size: 18, weight: 600, width: 370, max: 1 })}${text(where, 20, 54, { size: 14, width: 370, max: 1, fill: C.soft })}</g></g>`).join("")}</g>
+${road("M530 300H588", C.blueDeep, { count: 1, seconds: 1.8, radius: 5 })}
+<g transform="translate(606 122)"><g class="go"><g filter="url(#lift)">${screen(422, 280)}</g>${text(t.page, 26, 66, { size: 22, serif: true, width: 370, max: 1 })}
+${t.fields.map((field, index) => `<g transform="translate(26 ${90 + index * 58})">${index ? "" : `<rect class="hit" x="-10" y="-4" width="390" height="56" rx="13" fill="${C.peach}" opacity=".7"/>`}${text(field, 4, 30, { size: 15.5, weight: 600, width: 230, max: 1 })}<rect x="258" y="7" width="108" height="34" rx="9" fill="${C.paper}" stroke="${C.line}" stroke-width="1.5"/><rect x="272" y="20" width="${[52, 38, 26][index]}" height="8" rx="4" fill="${C.soft}" opacity=".5"/></g>`).join("")}</g></g>
+<g transform="translate(410 330)"><g class="mouse"><path d="M0 0v30l8-7 6 13 6-3-6-12h11Z" fill="${C.ink}" stroke="${C.card}" stroke-width="2" stroke-linejoin="round"/></g></g>`);
+  },
+  settingsLock(t) {
+    const seconds = 10;
+    const state = (value, line, action, locked) => `<rect x="26" y="78" width="428" height="46" rx="11" fill="${locked ? C.paper : C.card}" stroke="${locked ? C.line : C.blue}" stroke-width="${locked ? 1.5 : 2.5}"/>${text(value, 44, 108, { size: 18, width: 380, max: 1, fill: locked ? C.soft : C.ink })}<g transform="translate(26 146)"><g transform="scale(.42)">${locked ? lock(C.peach, C.ink) : `<path d="M11 22v-8a13 13 0 0 1 25-5" fill="none" stroke="${C.sageDeep}" stroke-width="6" stroke-linecap="round"/><rect y="20" width="48" height="38" rx="9" fill="${C.sage}"/><circle cx="24" cy="39" r="5" fill="${C.sageDeep}"/>`}</g>${text(line, 32, 19, { size: 14.5, width: 390, max: 1, fill: C.soft })}</g><g transform="translate(26 186)"><rect width="${widthOf(action, 15) + 40}" height="38" rx="19" fill="${locked ? C.ink : C.blueSoft}"/>${text(action, 20, 25, { size: 15, weight: 600, fill: locked ? C.paper : C.ink })}</g>`;
+    return svg(1100, 470, `${t.title}. ${t.from}. ${t.take}. ${t.mine}. ${t.back}.`, `.a{animation:a ${seconds}s linear infinite}@keyframes a{0%,46%{opacity:1}50%,94%{opacity:0}98%,100%{opacity:1}}.b{opacity:0;animation:b ${seconds}s linear infinite}@keyframes b{0%,46%{opacity:0}50%,94%{opacity:1}98%,100%{opacity:0}}.mouse{animation:mouse ${seconds}s ease-in-out infinite}@keyframes mouse{0%,22%{transform:translate(200px,-8px)}38%,54%{transform:none}46%{transform:scale(.86)}70%{transform:translate(200px,-8px)}86%,93%{transform:none}94%{transform:scale(.86)}100%{transform:translate(200px,-8px)}}${FLOAT}`, `${sheet(30, 26, 1040, 410)}${title(t.title, 72, 84, 900)}
+<g transform="translate(84 136)"><g class="f" filter="url(#lift)"><rect width="330" height="196" rx="18" fill="${C.ink}"/>${text(".env", 26, 40, { size: 17, weight: 600, fill: C.peach })}<g font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="16"><text x="26" y="82" fill="${C.mist}" opacity=".6">PUBLIC_URL=https://…</text><rect x="14" y="98" width="302" height="34" rx="9" fill="${C.card}" opacity=".12"/><text x="26" y="121" fill="${C.sage}">APP_NAME=<tspan fill="${C.card}">${esc(t.server)}</tspan></text><text x="26" y="160" fill="${C.mist}" opacity=".6">CURRENCY=EUR</text></g></g></g>
+${road("M434 240H532", C.blueDeep, { count: 2, seconds: 2.6, radius: 5 })}
+<g transform="translate(548 120)"><g filter="url(#lift)">${screen(480, 248)}</g>${text(t.field, 26, 62, { size: 16, weight: 600, width: 420, max: 1 })}<g class="a">${state(t.server, t.from, t.take, true)}</g><g class="b">${state(t.own, t.mine, t.back, false)}</g><g transform="translate(128 210)"><g class="mouse"><path d="M0 0v30l8-7 6 13 6-3-6-12h11Z" fill="${C.ink}" stroke="${C.card}" stroke-width="2" stroke-linejoin="round"/></g></g></g>
+${text(t.note, 550, 410, { size: 15, anchor: "middle", width: 940, max: 1, fill: C.blueDeep, weight: 600 })}`);
+  },
 };
 const KEYS = { banner: (t) => t, encryption: (t) => t.crypto };
 
@@ -183,6 +241,7 @@ for (const name of readdirSync(join(here, "texts"))) {
   const code = name.replace(".json", "");
   const texts = JSON.parse(readFileSync(join(here, "texts", name), "utf8"));
   mkdirSync(join(out, code), { recursive: true });
-  for (const [id, draw] of Object.entries(pictures)) writeFileSync(join(out, code, `${id}.svg`), draw((KEYS[id] ?? ((t) => t[id]))(texts)));
+  // The guides exist in two languages: a picture made for them has no text elsewhere.
+  for (const [id, draw] of Object.entries(pictures)) if (id in KEYS || texts[id]) writeFileSync(join(out, code, `${id.replace(/[A-Z]/gu, (letter) => `-${letter.toLowerCase()}`)}.svg`), draw((KEYS[id] ?? ((t) => t[id]))(texts)));
 }
-console.log(`${readdirSync(join(here, "texts")).length} language(s), ${Object.keys(pictures).length} pictures each`);
+console.log(`${readdirSync(join(here, "texts")).length} language(s), ${Object.keys(pictures).length} pictures at most each`);

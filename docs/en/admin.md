@@ -34,7 +34,7 @@ A problem closes when it is solved, a request when you answer. By default, only 
 
 ![Each limit inside the one before](../assets/en/limits.svg)
 
-Four places, from the widest to the narrowest: the service, the profile, the account, the transfer. The narrowest wins, and never exceeds the one above.
+Four places, from the widest to the narrowest: the service, the profile, the account, the transfer. The most specific one wins, and nothing exceeds the service.
 
 People can ask for more, if their profile allows it. You answer in **Limit requests**.
 

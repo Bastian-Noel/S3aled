@@ -2,12 +2,121 @@
 
 Presque tout se choisit à l'écran, dans l'**Administration**. Un petit fichier, `.env`, contient ce qu'il faut savoir avant de démarrer.
 
-## D'où vient un réglage
+## Trouver un réglage
 
-1. **`.env`**, s'il y est écrit. L'écran le montre alors verrouillé, et **Mettre ma valeur** le remplace.
-2. **L'administration**, pour tout le service.
-3. **Le profil du compte**, plus strict ou plus large pour certaines personnes.
-4. **Le compte lui-même**, pour une exception.
+Ouvrez `/admin`. En haut, cinq groupes. À gauche, les pages du groupe. Sur la page, des onglets.
+
+<img src="../assets/fr/settings-map.svg" alt="Les cinq groupes de l'administration et leurs pages : Suivi, Personnes, Stockage, Service, Public" width="100%">
+
+Plus rapide : appuyez sur `Ctrl K` et tapez un mot. Le réglage choisi s'ouvre et s'éclaire.
+
+<img src="../assets/fr/settings-search.svg" alt="On tape « session », on choisit un résultat, la page s'ouvre sur le bon réglage" width="100%">
+
+| Je veux… | J'ouvre |
+| --- | --- |
+| Changer le nom ou le logo | **Public, Identité** |
+| Permettre de plus gros fichiers | **Personnes, Profils de comptes, Limites** |
+| Faire durer les liens plus longtemps | **Personnes, Profils de comptes, Limites** |
+| Ajouter un stockage | **Stockage, Stockages** |
+| Laisser une équipe créer ses comptes | **Personnes, Comptes, Domaines** |
+| Rendre le chiffrement obligatoire | **Personnes, Profils de comptes, Dépôt** |
+| Envoyer des e-mails | **Service, E-mails** |
+| Être prévenu d'un problème | **Suivi, Alertes, Réglages** |
+| Fermer le site un moment | **Service, Exploitation, Maintenance** |
+
+Un administrateur ne voit que les pages permises par ses droits. En bas d'une page, **À régler aussi ailleurs** mène aux réglages qui vont avec.
+
+## Ce que contient chaque page
+
+### Suivi : ce qui se passe
+
+| Page | On y trouve |
+| --- | --- |
+| **Vue d'ensemble** | L'état du service et ce qui vous attend |
+| **Statistiques** | Activité, fichiers, partages, comptes, et l'état du moment |
+| **Alertes** | Les alertes en cours et rangées. L'onglet **Réglages** choisit lesquelles vous préviennent, et à quelles adresses |
+| **Demandes de limites** | Les demandes de place ou de crédits, à accepter ou refuser |
+| **Signalements** | Les liens signalés par des visiteurs, et leur blocage |
+| **Journal** | Qui a fait quoi, et quand |
+
+### Personnes : qui entre, avec quels droits
+
+| Page | Onglet | On y règle |
+| --- | --- | --- |
+| **Comptes** | Liste | Créer, modifier, désactiver un compte. Lui donner un rôle, un profil, une exception |
+| | Domaines | Qui peut ouvrir un compte selon son adresse e-mail |
+| | Connexion OIDC | La connexion avec le compte de l'entreprise |
+| **Profils de comptes** | | Tout ce qu'un groupe de personnes peut faire : voir [Les profils](#les-profils) |
+| **Connexion et mots de passe** | Connexion | Durée d'une session, inactivité, nombre d'appareils, essais avant blocage |
+| | Mots de passe | Longueur, caractères exigés, changement imposé, réinitialisation |
+| | Phrases secrètes | Nombre de mots, dictionnaires, séparateur |
+
+### Stockage : où vont les fichiers, combien de temps
+
+| Page | On y règle |
+| --- | --- |
+| **Stockages** | Ajouter S3, R2 ou un disque, tester, mettre en pause, choisir le principal |
+| **Répartition** | Quel fichier va où : taille, type, profil ou origine |
+| **Limites** | La place de tout le service, et celle de chaque stockage |
+| **Nettoyage** | Combien de temps garder les détails, l'historique et les fichiers reçus. Le nettoyage des restes |
+
+### Service : ce qui fait tourner l'application
+
+| Page | Onglet | On y règle |
+| --- | --- | --- |
+| **Tarification** | Affichage, Prix, Téléchargements, Avancé | La devise ou les jetons, le prix de l'envoi, du stockage et des téléchargements, les remises |
+| **E-mails** | | Le serveur d'envoi, l'expéditeur, les modèles de messages |
+| **Exploitation** | Maintenance | Fermer le site avec un message. Durée du journal |
+| | Sauvegardes | La copie chiffrée de chaque jour, et où elle part |
+| | Fonctions | Couper l'envoi, les partages, les demandes ou les liens invités pour tout le monde |
+| | Limites techniques | Le nombre d'actions et de téléchargements par minute, la durée d'un envoi |
+| | Configuration | Exporter et importer les réglages |
+| | Valeurs du serveur | Ce qui a été lu dans `.env` |
+| **Application installée** | Installation, Nom et icône, Affichage | S3aled comme une application, sur téléphone ou ordinateur |
+
+### Public : ce que voient vos visiteurs
+
+| Page | Onglet | On y règle |
+| --- | --- | --- |
+| **Identité** | Nom et thèmes, Logo, Favicon | Le nom, le thème par défaut, les images |
+| **Pages légales** | Contact et pays, puis une page par onglet | Les textes que la loi demande : voir [Pages légales](legal.md) |
+| **Données personnelles** | Demandes, Traitées, Pays et modèles | Les demandes de vos utilisateurs, et vos documents à garder |
+
+## Les profils
+
+Un profil règle tout un groupe d'un coup. Le profil **Par défaut** vaut pour tous ; les autres ne changent que ce qui diffère.
+
+| Onglet | On y règle |
+| --- | --- |
+| **Limites** | Place, taille d'un fichier et d'un envoi, durée des liens, nombre d'envois et de téléchargements |
+| **Dépôt** | Types de fichiers permis ou refusés, dossiers, ZIP, chiffrement, contrôle des fichiers, téléchargements illimités |
+| **Partage** | Forme des liens, liens par e-mail ou réservés à des adresses, demandes de fichiers, liens invités |
+| **Crédits et quotas** | Gratuit, budget par mois ou crédits. Alertes de consommation. Droit de demander plus |
+| **Interface** | Le menu et son ordre, glisser-déposer, coller |
+| **Compte et notifications** | Les thèmes au choix, le fuseau horaire, les notifications, le mot de passe |
+| **Automatisations** | Des règles « quand… alors… », pour ce groupe |
+
+## Ce que chacun règle pour soi
+
+Dans **Paramètres**, une personne choisit pour elle seule, dans ce que son profil permet :
+
+| Groupe | Pages |
+| --- | --- |
+| **Mon compte** | Vue d'ensemble, profil, apparence et langue, notifications |
+| **Sécurité et données** | Mot de passe et double authentification, appareils connectés, crédits et limites, copie et suppression de ses données |
+
+## Quelle valeur gagne
+
+<img src="../assets/fr/settings-order.svg" alt="Durée d'un lien : 90 jours pour le service, 30 pour le profil, 60 pour le compte de Léa, 7 pour son envoi" width="100%">
+
+1. **Le service** fixe un plafond : rien ne le dépasse.
+2. **Le profil** donne la valeur de tout un groupe.
+3. **Le compte** peut avoir une exception, plus large ou plus stricte.
+4. **L'envoi** : chacun choisit, dans ce qui lui est permis.
+
+Une valeur du service écrite dans `.env` passe avant l'écran. Vous pouvez la remplacer, puis y revenir :
+
+<img src="../assets/fr/settings-lock.svg" alt="Le nom écrit dans .env s'affiche verrouillé. « Mettre ma valeur » le remplace, « Reprendre celle du serveur » revient en arrière" width="100%">
 
 Après un changement dans `.env` : `docker compose up -d`, ou `sudo systemctl restart s3aled`.
 

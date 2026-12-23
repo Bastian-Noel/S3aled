@@ -207,14 +207,184 @@
    "S3, R2 and server disk",
    "Accounts, domains, company sign-in",
    "Alerts, statistics, backups",
-   "14 languages"
+   "14 languages",
+   "First published version"
   ],
   "nextTitle": "Next",
   "next": [
-   "First published version",
-   "Docker tested on Linux, macOS and NAS",
+   "Docker tested on macOS and NAS",
    "Translations reviewed by native speakers",
    "Outside security audit"
   ]
+ },
+ "settingsMap": {
+  "title": "Five groups, seventeen pages",
+  "search": "Search settings",
+  "groups": [
+   {
+    "name": "Monitoring",
+    "hint": "What's happening on the service.",
+    "pages": [
+     [
+      "Overview",
+      "Activity and service status"
+     ],
+     [
+      "Statistics",
+      "Usage over time"
+     ],
+     [
+      "Alerts",
+      "What needs your attention"
+     ],
+     [
+      "Limit requests",
+      "Request approval"
+     ],
+     [
+      "Reports",
+      "Reported links and blocking"
+     ],
+     [
+      "Activity log",
+      "Who did what, and when"
+     ]
+    ]
+   },
+   {
+    "name": "People",
+    "hint": "Who gets in, and with what permissions.",
+    "pages": [
+     [
+      "Accounts",
+      "Create, edit, deactivate"
+     ],
+     [
+      "Account profiles",
+      "Shared limits and permissions"
+     ],
+     [
+      "Sign-in and passwords",
+      "Sessions, rules, passphrases"
+     ]
+    ]
+   },
+   {
+    "name": "Storage",
+    "hint": "Where files go, and for how long.",
+    "pages": [
+     [
+      "Storages",
+      "Primary, secondary, connection"
+     ],
+     [
+      "Distribution",
+      "Which file goes where"
+     ],
+     [
+      "Limits",
+      "Space for the service and each person"
+     ],
+     [
+      "Cleanup",
+      "Retention periods"
+     ]
+    ]
+   },
+   {
+    "name": "Service",
+    "hint": "What keeps the app running.",
+    "pages": [
+     [
+      "Pricing",
+      "Prices, currency, and tokens"
+     ],
+     [
+      "Emails",
+      "Mail server and templates"
+     ],
+     [
+      "Operations",
+      "Backups, configuration, features"
+     ],
+     [
+      "Installed app",
+      "Installation, icon, offline use"
+     ]
+    ]
+   },
+   {
+    "name": "Public",
+    "hint": "What your visitors see.",
+    "pages": [
+     [
+      "Identity",
+      "Name, theme, logo, and favicon"
+     ],
+     [
+      "Legal pages",
+      "Legal notice, privacy, contact"
+     ],
+     [
+      "Personal data",
+      "Requests and document templates"
+     ]
+    ]
+   }
+  ]
+ },
+ "settingsOrder": {
+  "title": "From everyone to one person",
+  "steps": [
+   "The service",
+   "The « Team » profile",
+   "Lea's account",
+   "Lea's transfer"
+  ],
+  "notes": [
+   "the limit for all",
+   "stricter for a group",
+   "an exception",
+   "today's choice"
+  ],
+  "values": [
+   "90 days",
+   "30 days",
+   "60 days",
+   "7 days"
+  ],
+  "what": "How long a link lasts",
+  "rule": "The account comes before the profile, and nothing exceeds the service"
+ },
+ "settingsSearch": {
+  "title": "Ctrl K finds a setting by its name",
+  "typed": "session",
+  "results": [
+   [
+    "Sessions per user",
+    "Sign-in and passwords · Security"
+   ],
+   [
+    "Maximum session length",
+    "Sign-in and passwords · Security"
+   ]
+  ],
+  "page": "Sign-in and passwords",
+  "fields": [
+   "Maximum session length",
+   "Maximum inactivity",
+   "Sessions per user"
+  ]
+ },
+ "settingsLock": {
+  "title": "A setting written in .env",
+  "field": "App name",
+  "server": "Martin Files",
+  "own": "Martin Studio",
+  "from": "Set on the server by APP_NAME",
+  "mine": "Replaces APP_NAME, set on the server",
+  "take": "Set my own value",
+  "back": "Use the server's value",
+  "note": "The screen shows it locked. You can replace it, then go back."
  }
 }
